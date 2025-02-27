@@ -103,3 +103,13 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 - - Informatie over planten zoals afkomst, leuke weetjes, ...
 - Resultaten pagina
 - Favorieten pagina
+
+### Wireframes 
+
+[favorieten.pdf](https://github.com/user-attachments/files/19012859/favorieten.pdf)
+[filteren.pd
+[quiz.pdf](https://github.com/user-attachments/files/19012868/quiz.pdf)
+f](https://github.com/user-attachments/files/19012862/filteren.pdf)
+[resultaten.pdf](https://github.co
+[zoekbalk.pdf](https://github.com/user-attachments/files/19012875/zoekbalk.pdf)
+m/user-attachments/files/19012870/resultaten.pdf)
