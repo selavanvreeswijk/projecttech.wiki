@@ -106,6 +106,8 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 
 ### Wireframes 
 
+![Favorieten wireframe](https://github.com/user-attachments/files/19012859/favorieten.pdf)
+
 [favorieten.pdf](https://github.com/user-attachments/files/19012859/favorieten.pdf)
 [quiz.pdf](https://github.com/user-attachments/files/19012888/quiz.pdf)
 [filteren.pdf](https://github.com/user-attachments/files/19012891/filteren.pdf)
