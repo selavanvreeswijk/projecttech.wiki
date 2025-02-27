@@ -22,16 +22,21 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 ## Fase 2: Conceptualiseren
 ideeën voor ons concept:
-- zoeken naar de beste film voor jou
-- zoeken naar jouw ideale reisbestemming
-- zoeken naar goedkope, snelle, met dieetvoorkeuren recepten
-- zoeken naar nieuwe muziek die past bij jou
-- zoeken naar boeken
-- zoeken naar een kapper in amsterdam
-- zoeken naar een leuk restaurant in amsterdam
-- zoeken naar een leuk café in amsterdam
-- zoeken naar leuke studieplekken
-- zoeken naar de geschikte kamperplant voor jou
+- Zoeken naar de beste film voor jou
+- Zoeken naar jouw ideale reisbestemming
+- Zoeken naar goedkope, snelle, met dieetvoorkeuren recepten
+- Zoeken naar nieuwe muziek die past bij jou
+- Zoeken naar boeken
+- Zoeken naar een kapper in amsterdam
+- Zoeken naar een leuk restaurant in amsterdam
+- Zoeken naar een leuk café in amsterdam
+- Zoeken naar leuke studieplekken
+- Zoeken naar de geschikte kamperplant voor jou
+
+Doelgroep specificatie
+- Mensen die interesse hebben in planten, maar hier nog niet veel over weten
+- Mensen die hun leefomgeving groener willen maken
+
 
 
 
