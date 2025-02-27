@@ -71,7 +71,7 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 4. **Wanneer** ik geen ervaring heb met planten verzorgen, **wil ik** kunnen zoeken naar beginnersvriendelijke planten, **zodat ik** een plant kan kiezen die ik zonder moeite in leven houd.
 5. **Wanneer** ik een mooie plant zoek die past bij mijn interieur, **wil ik** kunnen filteren op kleur en vorm van de bladeren, **zodat ik** een plant kan kiezen die bij mijn woonstijl past
 
-##### Dit vinden we de vijf belangrijkste uit al onze job stories:
+#### Dit vinden we de vijf belangrijkste uit al onze job stories:
 1. **Wanneer ik** niet weet welke plant bij mij past, **wil ik** een paar vragen kunnen beantwoorden, **zodat** de app mij een geschikte plant kan aanraden.
 2. **Wanneer ik** een plant heb gekozen, **wil ik** deze kunnen opslaan in mijn favorieten, **zodat ik** de plant makkelijk terug kan vinden.
 3. **Wanneer ik** een plant heb op mijn kamer, **wil ik** geholpen worden met de verzorging van de plant, **zodat ik** de plant niet dood laat gaan.
@@ -79,3 +79,11 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
 
 
+### Requierements list
+- Inloggen
+- Account aanmaken
+- Quiz maken over plant die het beste bij jou past
+- Plant aan favorieten toevoegen, maar ook verwijderen
+- Filteren:
+- - Zonlicht
+- - Normaal licht
