@@ -37,8 +37,20 @@ Doelgroep specificatie:
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
+### Job Stories 
+
+We hebben allemaal vijf job stories bedacht voor ons concept: een matching website voor mensen die een nieuwe plant willen.
+
+#### Sela 
+
+
+#### Luna Jay 
+
+
+#### Iris 
 
 
 
+#### Camiel 
 
 
