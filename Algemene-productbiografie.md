@@ -79,7 +79,7 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
 
 
-### Requierements list
+### Requirements list
 - Inloggen
 - Account aanmaken
 - Quiz maken over plant die het beste bij jou past
@@ -101,3 +101,5 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 - - Soort aarde
 - - Hoe te verzorgen
 - - Informatie over planten zoals afkomst, leuke weetjes, ...
+- Resultaten pagina
+- Favorieten pagina
