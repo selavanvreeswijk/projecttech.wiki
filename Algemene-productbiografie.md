@@ -33,9 +33,11 @@ ideeën voor ons concept:
 - Zoeken naar leuke studieplekken
 - Zoeken naar de geschikte kamperplant voor jou
 
-Doelgroep specificatie
+Doelgroep specificatie:
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
+
+
 
 
 
