@@ -3,8 +3,8 @@
 Zoeken naar geschikte planten op basis van verzorgingseisen
 
 -When ik op zoek ben naar een kamerplant die weinig onderhoud nodig heeft
--I want to filter op planten die weinig water en schaduw nodig hebben
--So I can een plant kiezen die past bij mijn drukke levensstijl.
+ -I want to filter op planten die weinig water en schaduw nodig hebben
+ -So I can een plant kiezen die past bij mijn drukke levensstijl.
 
 Planten vinden die geschikt zijn voor een specifieke ruimte
 
