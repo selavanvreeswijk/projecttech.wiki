@@ -4,7 +4,7 @@ Zodat ik [uitkomst: wat wil de gebruiker bereiken?]
 
 # Job stories concept 
 
-1. Wanneer ik op zoek ben naar een nieuwe plant voor mijn kamer, wil ik de juiste plant kunnen vinden zodat die in leven blijft. 
+1. Wanneer ik op zoek ben naar een nieuwe plant voor mijn kamer, wil ik de juiste plant kunnen vinden zodat die de juiste omstandigheden heeft. 
 2. Wanneer ik een nieuwe plant voor mijn kamer heb, wil ik dat ik weet wanneer en hoe vaak ik die water moet geven zodat ik hem niet laat uitdrogen. 
 3. Wanneer ik een nieuwe plant voor mijn kamer heb, wil ik weten hoe ik de plant moet verzorgen qua plantenvoeding, zodat hij niet plots over een jaar dood gaat.
 4. Wanneer ik een nieuwe plant voor mijn kamer heb, wil ik weten hoeveel licht de plant nodig heeft zodat hij fotosynthese kan uitvoeren en in leven blijft. 
