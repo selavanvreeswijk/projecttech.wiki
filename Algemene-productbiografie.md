@@ -87,3 +87,17 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 - Filteren:
 - - Zonlicht
 - - Normaal licht
+- - Water geven
+- - Makkelijk stekken
+- - Speciale voeding
+- - Niveau plantenexpert
+- - Binnen of buiten
+- - Grootte
+- - Huisdiervriendelijk
+- - Kindvriendelijk
+- - Verpotten
+- Detailpagina van planten:
+- - Zelfde informatie als filteropties
+- - Soort aarde
+- - Hoe te verzorgen
+- - Informatie over planten zoals afkomst, leuke weetjes, ...
