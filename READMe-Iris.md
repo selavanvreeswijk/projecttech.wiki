@@ -1,4 +1,4 @@
-## Jobstories
+### Jobstories
 1. Wanneer ik niet weet welke plant bij mij past, wil ik een paar vragen kunnen beantwoorden, zodat de app mij een geschikte plant kan aanraden.
 2. Wanneer ik milieubewust wil kiezen, wil ik kunnen zien welke planten duurzaam gekweekt zijn, zodat ik een bewuste keuze maak.
 3. Wanneer ik een nieuwe plant heb, wil ik automatische herinneringen krijgen voor water en voeding, zodat ik hem goed verzorg.
