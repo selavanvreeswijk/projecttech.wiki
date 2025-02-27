@@ -107,5 +107,8 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 ### Wireframes 
 
 ![favorieten](https://github.com/user-attachments/assets/810a846e-fb45-4ae4-8908-3b8b8ad25235)
-
+![filteren](https://github.com/user-attachments/assets/54b3977e-57f1-4243-ad82-77c9066d7a0d)
+![quiz](https://github.com/user-attachments/assets/60ac5ec9-6238-4e7b-8e5b-9bc2bbb25872)
+![resultaten](https://github.com/user-attachments/assets/3a042f59-1036-428b-9619-df757e81964c)
+![zoekbalk](https://github.com/user-attachments/assets/4e041e2b-3fb7-454c-942b-58551554d449)
 
