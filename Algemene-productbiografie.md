@@ -53,22 +53,22 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Quiz maken over plant die het beste bij jou past
 - Plant aan favorieten toevoegen, maar ook verwijderen
 - Filteren:
-- - Zonlicht
+  - Zonlicht
   - Normaal licht
-- - Water geven
-- - Makkelijk stekken
-- - Speciale voeding
-- - Niveau plantenexpert
-- - Binnen of buiten
-- - Grootte
-- - Huisdiervriendelijk
-- - Kindvriendelijk
-- - Verpotten
+  - Water geven
+  - Makkelijk stekken
+  - Speciale voeding
+  - Niveau plantenexpert
+  - Binnen of buiten
+  - Grootte plant
+  - Huisdiervriendelijk
+  - Kindvriendelijk
+  - Verpotten
 - Detailpagina van planten:
-- - Zelfde informatie als filteropties
-- - Soort aarde
-- - Hoe te verzorgen
-- - Informatie over planten zoals afkomst, leuke weetjes, ...
+  - Zelfde informatie als filteropties
+  - Soort aarde
+  - Hoe te verzorgen
+  - Informatie over planten zoals afkomst, leuke weetjes, ...
 - Resultaten pagina
 - Favorieten pagina
 
