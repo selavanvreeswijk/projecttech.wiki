@@ -1,14 +1,14 @@
-## Fase 1: Oriënteren
+# Fase 1: Oriënteren
 
-### Gebruikersbelangen​
+## Gebruikersbelangen​
 
-Vereisten en gebruikersbelangen die vanuit de opdracht zijn bepaald
+Vereisten en gebruikersbelangen die vanuit de opdracht zijn bepaald:
 - Matching website
 - Account aanmaken en inloggen
 - Selecteren, filteren en/of sorteren
 - Voorkeuren en selecties worden gekoppeld aan profiel en opgeslagen
 
-### Technische analyse​
+## Technische analyse​
 
 Evaluatie van libraries, technische toepassingen, etc. in wiki​
 Welke technieken maken het mogelijk om aan deze eisen te voldoen?
@@ -20,8 +20,8 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 - Github
 - Visual studio code
 
-## Fase 2: Conceptualiseren
-ideeën voor ons concept:
+# Fase 2: Conceptualiseren
+Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
 - Zoeken naar jouw ideale reisbestemming
 - Zoeken naar goedkope, snelle, met dieetvoorkeuren recepten
@@ -37,7 +37,7 @@ Doelgroep specificatie:
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
-### Job Stories 
+## Job Stories 
 
 We hebben allemaal vijf job stories bedacht voor ons concept: een matching website voor mensen die een nieuwe plant willen. Uit die job stories hebben we de vijf belangrijkste gehaald:
 1. **Wanneer ik** niet weet welke plant bij mij past, **wil ik** een paar vragen kunnen beantwoorden, **zodat** de app mij een geschikte plant kan aanraden.
@@ -46,7 +46,7 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 4. **Wanneer** ik op zoek ben naar een kamerplant die weinig onderhoud nodig heeft, **wil ik** kunnen filteren op planten die weinig water en schaduw nodig hebben, **zodat ik** een plant kan kiezen die past bij mijn drukke levensstijl.
 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
 
-### Requirements list
+## Requirements list
 Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Inloggen
 - Account aanmaken
@@ -72,7 +72,7 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Resultaten pagina
 - Favorieten pagina
 
-### Wireframes 
+## Wireframes 
 
 ![favorieten](https://github.com/user-attachments/assets/810a846e-fb45-4ae4-8908-3b8b8ad25235)
 ![filteren](https://github.com/user-attachments/assets/54b3977e-57f1-4243-ad82-77c9066d7a0d)
@@ -80,12 +80,12 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 ![resultaten](https://github.com/user-attachments/assets/3a042f59-1036-428b-9619-df757e81964c)
 ![zoekbalk](https://github.com/user-attachments/assets/4e041e2b-3fb7-454c-942b-58551554d449)
 
-### Mogelijke API's die we kunnen gebruiken
+## Mogelijke API's die we kunnen gebruiken
 - Trefle API (voor een breed aanbod en filteropties)
 - Plant.id API (voor AI ondersteuning met foto's)
 - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
-## Feedback sessie 28/02
+# Feedback sessie 28/02
 Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dingen waar we aan mogen werken:
 - Bij de validatie moeten we gestructureerd laten zien hoe we dit willen doen. Staat in de rubric. Toelichten voor gebruikers onderzoeken. Beter onderbouwen
 - De wireframes moeten duidelijker en geannoteerd
