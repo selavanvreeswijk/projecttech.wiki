@@ -6,6 +6,7 @@
 
 <details>
 <summary>Fase 1: Oriënteren</summary>
+# Fase 1: Oriënteren
 
 ## Gebruikersbelangen​
 
@@ -31,6 +32,7 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 <details>
 <summary>Fase 2: Conceptualiseren</summary>
+# Fase 2: Conceptualiseren
 
 Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
