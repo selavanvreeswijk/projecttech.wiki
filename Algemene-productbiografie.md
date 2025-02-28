@@ -80,3 +80,8 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 ![resultaten](https://github.com/user-attachments/assets/3a042f59-1036-428b-9619-df757e81964c)
 ![zoekbalk](https://github.com/user-attachments/assets/4e041e2b-3fb7-454c-942b-58551554d449)
 
+### Mogelijke API's die we kunnen gebruiken
+- Trefle API (voor een breed aanbod en filteropties)
+- Plant.id API (voor AI ondersteuning met foto's)
+- Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
+
