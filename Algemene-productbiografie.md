@@ -4,7 +4,8 @@
 - [ ] Codeer afspraken maken en verwerken
 - [ ] Github pull request afspraken maken en verwerken
 
-# Fase 1: Oriënteren
+<details>
+<summary># Fase 1: Oriënteren</summary>
 
 ## Gebruikersbelangen​
 
@@ -25,6 +26,8 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 - Git
 - Github
 - Visual studio code
+
+</details>
 
 # Fase 2: Conceptualiseren
 Ideeën voor ons concept:
