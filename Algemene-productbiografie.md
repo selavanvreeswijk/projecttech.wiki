@@ -5,7 +5,7 @@
 - [ ] Github pull request afspraken maken en verwerken
 
 <details>
-<summary># Fase 1: Oriënteren</summary>
+<summary>Fase 1: Oriënteren</summary>
 
 ## Gebruikersbelangen​
 
@@ -29,7 +29,9 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 </details>
 
-# Fase 2: Conceptualiseren
+<details>
+<summary>Fase 2: Conceptualiseren</summary>
+
 Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
 - Zoeken naar jouw ideale reisbestemming
@@ -94,10 +96,16 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Plant.id API (voor AI ondersteuning met foto's)
 - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
-# Feedback sessie 28/02
+</details>
+
+<details>
+
+<summary>Feedback sessie 28/02</summary>
 Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dingen waar we aan mogen werken:
 - Bij de validatie moeten we gestructureerd laten zien hoe we dit willen doen. Staat in de rubric. Toelichten voor gebruikers onderzoeken. Beter onderbouwen
 - De wireframes moeten duidelijker en geannoteerd
 - De tweede homepagina moet anders genoemd worden/ was onduidelijk 
 - Op de homepagina moet ook nog een knop voor de quiz
 - De job stories moeten in onze eigen wiki en niet in de algemene
+
+</details>
