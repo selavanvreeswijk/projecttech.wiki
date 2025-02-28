@@ -33,6 +33,7 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 <details>
 <summary>Fase 2: Conceptualiseren</summary>
+
 # Fase 2: Conceptualiseren
 
 Ideeën voor ons concept:
@@ -104,6 +105,9 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 <details>
 
 <summary>Feedback sessie 28/02</summary>
+
+# Feedback sessie 28/02
+
 Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dingen waar we aan mogen werken:
 - Bij de validatie moeten we gestructureerd laten zien hoe we dit willen doen. Staat in de rubric. Toelichten voor gebruikers onderzoeken. Beter onderbouwen
 - De wireframes moeten duidelijker en geannoteerd
