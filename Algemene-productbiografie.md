@@ -6,6 +6,7 @@
 
 <details>
 <summary>Fase 1: Oriënteren</summary>
+
 # Fase 1: Oriënteren
 
 ## Gebruikersbelangen​
