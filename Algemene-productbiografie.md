@@ -1,3 +1,9 @@
+### To do
+- [x] Concept bedenken
+- [ ] Feedback verwerken
+- [ ] Codeer afspraken maken en verwerken
+- [ ] Github pull request afspraken maken en verwerken
+
 # Fase 1: Oriënteren
 
 ## Gebruikersbelangen​
@@ -92,8 +98,3 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 - De tweede homepagina moet anders genoemd worden/ was onduidelijk 
 - Op de homepagina moet ook nog een knop voor de quiz
 - De job stories moeten in onze eigen wiki en niet in de algemene
-
-### To do
-- [x] Write the press release
-- [ ] Update the website
-- [ ] Contact the media
