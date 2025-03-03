@@ -151,6 +151,16 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 </details>
 
 <details>
+<summary>Onze afspraken</summery>
+# Onze team afspraken 
+
+## Coderen
+
+## GitHub
+
+</details>
+
+<details>
 <summary>Fase 3: Prototyping</summary>
 
 # Fase 3: Prototyping
