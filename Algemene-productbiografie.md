@@ -1,6 +1,6 @@
 ## To do
 - [x] Concept bedenken
-- [ ] Feedback verwerken
+- [x] Feedback verwerken
 - [ ] Technische analyse
 - [ ] Storyboard
 - [ ] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
