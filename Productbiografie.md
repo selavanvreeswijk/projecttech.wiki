@@ -45,6 +45,13 @@ Onze app richt zich op mensen met een interesse in planten, maar die nog weinig 
 
 Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of dat nu in een appartement, huis of tuin is. Of het gaat om esthetiek, duurzaamheid of een gezondere leefomgeving – onze app biedt een eenvoudige en toegankelijke manier om de juiste planten te kiezen en te verzorgen.
 
+#### Interviews
+
+##### Interview 1 - Maria
+Heb je momenteel planten in huis? Zo ja, welke?
+_Ja, ik heb een paar kamerplanten, zoals een Monstera, een Pilea en een paar vetplanten. Ik heb ook een kruidenplantje in de keuken._
+
+
 #### User Persona
 ![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
 Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
