@@ -11,7 +11,6 @@
 
 ## Gebruikersbelangen​
 
-Vereisten en gebruikersbelangen die vanuit de opdracht zijn bepaald:
 - Matching website
 - Account aanmaken en inloggen
 - Selecteren, filteren en/of sorteren
@@ -19,7 +18,6 @@ Vereisten en gebruikersbelangen die vanuit de opdracht zijn bepaald:
 
 ## Technische analyse​
 
-Evaluatie van libraries, technische toepassingen, etc. in wiki​
 Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 - API
 - NodeJS
