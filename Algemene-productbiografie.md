@@ -17,7 +17,7 @@ _Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve metho
 - Selecteren, filteren en/of sorteren
 - Voorkeuren en selecties worden gekoppeld aan profiel en opgeslagen
 
-### Ideeën voor ons concept:
+### Ideeën voor ons concept
 - Zoeken naar de beste film voor jou
 - Zoeken naar jouw ideale reisbestemming
 - Zoeken naar goedkope, snelle, met dieet voorkeuren recepten
@@ -29,7 +29,7 @@ _Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve metho
 - Zoeken naar leuke studieplekken
 - Zoeken naar de geschikte kamerplant
 
-### Doelgroep specificatie:
+### Doelgroep specificatie
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
