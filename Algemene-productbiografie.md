@@ -89,6 +89,11 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Resultaten pagina
 - Favorieten pagina
 
+## Mogelijke API's die we kunnen gebruiken
+- Trefle API (voor een breed aanbod en filteropties)
+- Plant.id API (voor AI ondersteuning met foto's)
+- Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
+
 ## Visuele communicatie
 ### Eerste schetsen
 ![home](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
@@ -118,11 +123,6 @@ _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ### Visueel communiceren
 _Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
-
-## Mogelijke API's die we kunnen gebruiken
-- Trefle API (voor een breed aanbod en filteropties)
-- Plant.id API (voor AI ondersteuning met foto's)
-- Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
 </details>
 
