@@ -1,4 +1,4 @@
-### To do
+## To do
 - [x] Concept bedenken
 - [ ] Feedback verwerken
 - [ ] Codeer afspraken maken en verwerken
@@ -20,7 +20,7 @@ _Wat we al hadden:_
 
 ## Technische analyse​
 
-_Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp. _
+_Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
 
 _Wat we al hadden:_
 - API
@@ -37,7 +37,6 @@ _Wat we al hadden:_
 <summary>Fase 2: Conceptualiseren</summary>
 
 # Fase 2: Conceptualiseren
-
 ## Conceptontwikkeling
 ### Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
@@ -55,6 +54,7 @@ _Wat we al hadden:_
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
+## Ontwerpprobleem 
 ### Job Stories
 We hebben allemaal vijf job stories bedacht voor ons concept: een matching website voor mensen die een nieuwe plant willen. Uit die job stories hebben we de vijf belangrijkste gehaald:
 1. **Wanneer ik** niet weet welke plant bij mij past, **wil ik** een paar vragen kunnen beantwoorden, **zodat** de app mij een geschikte plant kan aanraden.
@@ -88,9 +88,6 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
   - Informatie over planten zoals afkomst, leuke weetjes, ...
 - Resultaten pagina
 - Favorieten pagina
-
-## Ontwerpprobleem 
-_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ## Visuele communicatie
 ### Eerste schetsen
