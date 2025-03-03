@@ -45,6 +45,13 @@ Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of
 
 #### User Persona
 ![simone](https://github.com/user-attachments/assets/73f38a66-3db2-4232-8b9a-0fe5bbc75e3c)
+![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
+
+[(Inglés).pdf](https://github.com/user-attachments/files/19054485/Ingles.pdf)
+![(Inglés) 1](https://github.com/user-attachments/assets/71568b43-c69c-494b-b56d-6925028f34b6)
+
+
+De PNG is helaas niet 
 
 Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
 
