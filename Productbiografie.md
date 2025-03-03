@@ -48,34 +48,34 @@ Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of
 #### Interviews
 
 ##### Interview 1 - Maria
-*Heb je momenteel planten in huis? Zo ja, welke?*
+**Heb je momenteel planten in huis? Zo ja, welke?**
 _"Ja, ik heb een paar kamerplanten, zoals een Monstera, een Pilea en een paar vetplanten. Ik heb ook een kruidenplantje in de keuken."_
 
-*Hoe heb je je planten uitgekozen?*
+**Hoe heb je je planten uitgekozen?**
 _"Eerlijk gezegd vooral op basis van uiterlijk. Ik vond ze mooi en had geen idee hoeveel onderhoud ze nodig hadden. Achteraf bleek dat sommige meer verzorging nodig hebben dan ik had verwacht."_
 
-*Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?*
+**Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?**
 _"Ik vind het fijn dat planten mijn huis gezelliger maken en het voelt goed om iets te verzorgen. Wat lastig is: soms weet ik niet precies hoeveel water of licht een plant nodig heeft, en dan gaat het mis."_
 
-*Waar zoek je meestal informatie over planten?*
+**Waar zoek je meestal informatie over planten?**
 _"Meestal zoek ik op Google of kijk ik YouTube-video’s. Soms vraag ik advies aan vrienden die er meer vanaf weten."_
 
-*Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?*
+**Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?**
 _"Het inschatten van hoeveel water en licht een plant nodig heeft. Ook vergeet ik soms water te geven, of ik geef juist te veel."_
 
-*Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?*
+**Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?**
 _"Ja, helaas wel. Ik denk dat sommige te weinig licht kregen en dat ik andere te veel water heb gegeven."_
 
-*Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?*
+**Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?**
 _"Zeker! Ik zou graag een makkelijke manier hebben om te weten welke plant het beste bij mijn huis past. Ook zou ik meldingen willen krijgen voor water geven en verzorgingstips."_
 
-*Welke functies zouden jou écht helpen?*
+**Welke functies zouden jou écht helpen?**
 _"Een quiz om te bepalen welke plant bij me past, een verzorgingsschema met herinneringen en een functie waarmee ik een foto kan maken om een plant te herkennen."_
 
-*Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?*
+**Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?**
 _"Ja, maar die was vrij basic en niet echt persoonlijk. Ik moest zelf alles invoeren en dat werd uiteindelijk te veel gedoe."_
 
-*Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?*
+**Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?**
 _"De app moet makkelijk te gebruiken zijn en niet te veel moeite kosten. Automatische herinneringen en een plantendatabase met duidelijke info zouden me helpen."_
 
 ##### Belangrijke inzichten uit dit interview:
@@ -84,77 +84,77 @@ _"De app moet makkelijk te gebruiken zijn en niet te veel moeite kosten. Automat
 - Een quiz voor plantadvies, herinneringen en plantherkenning via foto zijn functies waar veel behoefte aan is.
 - Maria wil een gebruiksvriendelijke en niet te ingewikkelde app die haar helpt bij de verzorging.
 
-#### Interview 2 - Manon
+##### Interview 2 - Manon
 
 **Heb je momenteel planten in huis? Zo ja, welke?**
 _"Ja, ik heb een paar kamerplanten."_
 
-##### Hoe heb je je planten uitgekozen?
+**Hoe heb je je planten uitgekozen?**
 _"Ik heb planten gekocht die weinig onderhoud nodig hebben, omdat ik bang was dat ik ze anders zou laten doodgaan."_
 
-##### Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?
+**Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?**
 _"Het leukste vind ik dat ze mijn appartement een gezellige uitstraling geven. Maar ik vind het lastig om te onthouden wanneer ik water moet geven en hoeveel."_
 
-##### Waar zoek je meestal informatie over planten?
+**Waar zoek je meestal informatie over planten?**
 _"Als ik iets moet weten, zoek ik het op Google. Ik heb een paar keer een plantenforum bekeken, maar dat voelde soms overweldigend."_
 
-##### Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?
+**Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?**
 _"Het is lastig om te weten of een plant genoeg licht krijgt. Mijn appartement heeft niet overal evenveel daglicht, en ik weet niet goed welke plant waar het beste kan staan."_
 
-##### Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?
+**Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?**
 _"Ja, vooral planten die meer water nodig hadden. Ik denk dat ik niet consequent genoeg was met water geven."_
 
-##### Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?
+**Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?**
 _"Ja, vooral iets dat mij helpt met de basis: wanneer en hoeveel water, hoeveel licht een plant nodig heeft en waar ik hem het beste kan neerzetten."_
 
-##### Welke functies zouden jou écht helpen?
+**Welke functies zouden jou écht helpen?**
 _"Een soort slimme herinneringen voor water geven, afhankelijk van het type plant en het seizoen. En misschien een lichtadvies: een functie waarmee je de camera op een plek richt en de app vertelt of het daar goed genoeg is voor een bepaalde plant."_
 
-##### Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?
+**Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?**
 _"Nee, ik wist niet dat zulke apps bestonden. Maar als het goed werkt en niet te veel gedoe is, zou ik het wel proberen."_
 
-##### Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?
+**Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?**
 _"Het moet simpel en visueel zijn, zonder dat ik te veel moet invullen. Misschien met notificaties die me op een niet-opdringerige manier herinneren aan plantenzorg."_
 
-#### Belangrijke inzichten uit dit interview
+##### Belangrijke inzichten uit dit interview
 - Manon kan zich overweldigd voelen door te veel informatie en wil vooral de basis leren.
 - Lichtbehoefte is een grote onzekerheid bij het kiezen van een plek voor een plant.
 - Een functie om via de camera lichtomstandigheden te analyseren zou waardevol kunnen zijn.
 - Manon wil slimme herinneringen die rekening houden met planttype en seizoensveranderingen.
 
-#### Interview 3 - Lisa
+##### Interview 3 - Lisa
 
-##### Heb je momenteel planten in huis? Zo ja, welke?
+**Heb je momenteel planten in huis? Zo ja, welke?**
 _"Ja, ik heb verschillende planten, waar ik de naam eigenlijk niet van zou weten."_
 
-##### Hoe heb je je planten uitgekozen?
+**Hoe heb je je planten uitgekozen?**
 _"Sommige heb ik gekregen als cadeau, anderen heb ik zelf gekocht omdat ik ze mooi vond of omdat ze werden aangeraden als ‘makkelijk’."_
 
-##### Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?
+**Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?**
 _"Ik vind het rustgevend om planten te verzorgen, maar ik vind het frustrerend als een plant opeens slecht gaat zonder dat ik weet waarom."_
 
-##### Waar zoek je meestal informatie over planten?
+**Waar zoek je meestal informatie over planten?**
 _"Ik volg een paar Instagram-accounts over plantenverzorging en zoek soms dingen op via Google of Pinterest."_
 
-##### Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?
+**Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?**
 _"Sommige planten zijn echt gevoelig. Ik heb een plant die bijvoorbeeld bruine randjes heeft en ik weet niet of dat door te veel of te weinig water komt."_
 
-##### Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?
+**Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?**
 _"Ja, vooral planten die meer specifieke verzorging nodig hadden, zoals luchtvochtigheid en speciale voeding."_
 
-##### Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?
+**Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?**
 _"Ja, vooral een manier om per plant te zien welke problemen veel voorkomen en hoe je die kunt oplossen."_
 
-##### Welke functies zouden jou écht helpen?
+**Welke functies zouden jou écht helpen?**
 _"Misschien een soort ‘plantendokter’ waarbij je een foto van je plant maakt en de app suggesties geeft over wat er mis kan zijn en hoe je het oplost."_
 
-##### Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?
+**Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?**
 _"Ja, maar ik vond dat ik zelf te veel moest bijhouden. Ik zou liever een app hebben die mij proactief helpt zonder dat ik alles handmatig moet invullen."_
 
-##### Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?
+**Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?**
 _"Handige tips en een manier om problemen snel op te lossen. Misschien ook een community of een plek waar je vragen kunt stellen aan andere plantenliefhebbers."_
 
-#### Belangrijke inzichten uit dit interview:
+##### Belangrijke inzichten uit dit interview:
 - Lisa zoekt informatie via sociale media zoals Instagram en Pinterest.
 - Veelvoorkomende problemen zoals bruine bladpunten en verkleurde bladeren zijn frustrerend.
 - Een ‘plantendokter’ functie, waarbij gebruikers een foto maken en advies krijgen over mogelijke problemen, zou waardevol kunnen zijn.
