@@ -9,7 +9,7 @@
 - [ ] Fase 2: Moscow methode na requirements list 
 - [ ] Codeer afspraken maken en verwerken
 - [ ] Github pull request afspraken maken en verwerken
-- [ ] Fase 1: Interviews 
+- [x] Fase 1: Interviews 
 - [x] Fase 1: Persona maken 
 - [ ] Fase 1: Concurrentie analyse 
 
@@ -160,47 +160,6 @@ _"Handige tips en een manier om problemen snel op te lossen. Misschien ook een c
 - Een ‘plantendokter’ functie, waarbij gebruikers een foto maken en advies krijgen over mogelijke problemen, zou waardevol kunnen zijn.
 - Lisa wil een app die hen actief ondersteunt, zonder dat ze alles handmatig moeten bijhouden.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #### User Persona
 ![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
 Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
@@ -216,12 +175,26 @@ Helix Sleep is een website voor matrassen. Om het optimale matras te vinden, kun
 
 Bron: [Helix Sleep](https://helixsleep.com/).
 
+### Skyscanner
+![skyscanner](https://github.com/user-attachments/assets/9ad948a7-cc8e-4333-9493-e9bdb14343d7)
+Skyscanner is een website waarmee je goedkope vluchten kunt vinden. Wanneer je op hun homepagina bent kun je goedkope vluchten vinden door middel van een zoekbalk. Zo'n zoekbalk willen wij ook in ons ontwerp gaan doen.
+
+Bron: [skyscanner](https://www.skyscanner.nl/). 
+
 ### Planta
 ![Screenshot 2025-03-03 at 15 16 19 1](https://github.com/user-attachments/assets/49b4c2fa-91e0-4baf-a2fa-2d096f4e77b0)
 
 Planta is een app waarin gebruikers advies kunnen krijgen, het licht kunnen meten in de ruimte waar ze de plant willen. Voornamelijke en app om je planten in leven te houden. De looks van Planta lijken erg op de stijl die wij ook in ons eigen ontwerp willen gaan meenemen, alleen met andere functies. 
 
 Bron: [planta](https://getplanta.com/).
+
+### De Melkweg
+![melkweg1](https://github.com/user-attachments/assets/397ffd26-e9f4-442c-aa2b-e10b0c875d4a)
+![melkweg](https://github.com/user-attachments/assets/7a6cf76f-6eeb-46e1-bed0-6be38971f570)
+
+De melkweg is een plek met feesten. Op hun website kun je via een zoekbalk evenementen vinden. Deze zullen we als inspiratie gebruiken.
+
+Bron: [melkweg](https://www.melkweg.nl/nl/). 
 
 ## Technische analyse​
 _Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
