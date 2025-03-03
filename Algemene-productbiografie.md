@@ -111,11 +111,11 @@ _Visualiseert ideeën effectief om interactie en gebruikerservaring over te bren
 
 ## Wireframes 
 
-![favorieten](https://github.com/user-attachments/assets/810a846e-fb45-4ae4-8908-3b8b8ad25235)
-![filteren](https://github.com/user-attachments/assets/54b3977e-57f1-4243-ad82-77c9066d7a0d)
-![quiz](https://github.com/user-attachments/assets/60ac5ec9-6238-4e7b-8e5b-9bc2bbb25872)
-![resultaten](https://github.com/user-attachments/assets/3a042f59-1036-428b-9619-df757e81964c)
-![zoekbalk](https://github.com/user-attachments/assets/4e041e2b-3fb7-454c-942b-58551554d449)
+![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
+![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
+![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
+![resultaten](https://github.com/user-attachments/assets/d82cb004-2f3e-4a87-9fd7-ed26ff03eaad)
+![zoekbalk](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
 
 ## Mogelijke API's die we kunnen gebruiken
 - Trefle API (voor een breed aanbod en filteropties)
