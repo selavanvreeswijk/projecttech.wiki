@@ -33,6 +33,33 @@ _Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve metho
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
+Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
+](https://lindseyruns.medium.com/5-things-ive-learned-about-plant-care-as-a-new-plant-mom-f22c4f34dc1b).
+
+## Technische analyse​
+
+_Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
+
+_Wat we al hadden:_
+- Mogelijke API's die we kunnen gebruiken
+  - Trefle API (voor een breed aanbod en filteropties)
+  - Plant.id API (voor AI ondersteuning met foto's)
+  - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
+
+- NodeJS
+- Express
+- MongoDB
+- Git
+- Github
+- Visual studio code
+
+</details>
+
+<details>
+<summary>Fase 2: Conceptualiseren</summary>
+
+# Fase 2: Conceptualiseren
+## Conceptontwikkeling
 ### Job Stories
 We hebben allemaal vijf job stories bedacht voor ons concept: een matching website voor mensen die een nieuwe plant willen. Uit die job stories hebben we de vijf belangrijkste gehaald:
 1. **Wanneer ik** niet weet welke plant bij mij past, **wil ik** een paar vragen kunnen beantwoorden, **zodat** de app mij een geschikte plant kan aanraden.
@@ -66,36 +93,6 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
   - Informatie over planten zoals afkomst, leuke weetjes, ...
 - Resultaten pagina
 - Favorieten pagina
-
-Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
-](https://lindseyruns.medium.com/5-things-ive-learned-about-plant-care-as-a-new-plant-mom-f22c4f34dc1b).
-
-## Technische analyse​
-
-_Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
-
-_Wat we al hadden:_
-- Mogelijke API's die we kunnen gebruiken
-  - Trefle API (voor een breed aanbod en filteropties)
-  - Plant.id API (voor AI ondersteuning met foto's)
-  - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
-
-- NodeJS
-- Express
-- MongoDB
-- Git
-- Github
-- Visual studio code
-
-</details>
-
-<details>
-<summary>Fase 2: Conceptualiseren</summary>
-
-# Fase 2: Conceptualiseren
-## Conceptontwikkeling
-
-## Ontwerpprobleem
 
 ## Visuele communicatie
 ### Eerste schetsen
