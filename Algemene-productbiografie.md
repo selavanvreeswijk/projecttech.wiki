@@ -75,10 +75,10 @@ Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@na
 _Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
 
 _Wat we al hadden:_
-### Mogelijke API's die we kunnen gebruiken
- - Trefle API (voor een breed aanbod en filteropties)
- - Plant.id API (voor AI ondersteuning met foto's)
- - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
+- Mogelijke API's die we kunnen gebruiken
+  - Trefle API (voor een breed aanbod en filteropties)
+  - Plant.id API (voor AI ondersteuning met foto's)
+  - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
 - NodeJS
 - Express
