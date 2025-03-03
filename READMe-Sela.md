@@ -6,6 +6,8 @@ In de fase oriënteren en conceptualiseren heb ik het volgende gedaan:
 - User Persona maken
 - Onderzoek naar concurrentie en hoe we die willen implementeren in ons ontwerp 
 - Job stories  
+
+Mijn job stories:
  1. **Wanneer ik** op zoek ben naar een nieuwe plant voor mijn kamer, **wil ik** de juiste plant kunnen vinden **zodat** die de juiste omstandigheden heeft. 
  2. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** dat ik weet wanneer en hoe vaak ik die water moet geven **zodat** ik hem 
  niet laat uitdrogen. 
