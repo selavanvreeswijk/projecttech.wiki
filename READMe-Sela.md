@@ -1,4 +1,13 @@
-# Job stories concept 
+# Inleiding 
+
+# Oriënteren en conceptualiseren
+- Document qua inhoud goed maken en met markdown leren werken. De drop-downs zijn een verademing! 
+- User Persona
+- Concurrentie 
+- 
+
+
+## Job stories mijn uitwerkingen 
 
 1. **Wanneer ik** op zoek ben naar een nieuwe plant voor mijn kamer, **wil ik** de juiste plant kunnen vinden **zodat** die de juiste omstandigheden heeft. 
 2. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** dat ik weet wanneer en hoe vaak ik die water moet geven **zodat** ik hem niet laat uitdrogen. 
