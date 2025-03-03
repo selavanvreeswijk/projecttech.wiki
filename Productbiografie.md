@@ -2,14 +2,14 @@
 - [x] Concept bedenken
 - [x] Feedback verwerken 28/02
 - [ ] Fase 1: Technische analyse
-- [ ] Fase 2: Storyboard
-- [ ] Fase 2: Wireframes
-- [ ] Fase 2: Wireflow
+- [ ] Fase 2: Storyboard (Sela)
+- [ ] Fase 2: Wireframes (Luna & Iris)
+- [ ] Fase 2: Wireflow (Luna & Iris)
 - [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
-- [ ] Fase 2: Stijlgids 
-- [ ] Fase 2: Moscow methode na requirements list 
-- [ ] Codeer afspraken maken en verwerken
-- [ ] Github pull request afspraken maken en verwerken
+- [ ] Fase 2: Stijlgids (allemaal, volgende les)
+- [ ] Fase 2: Moscow methode na requirements list (Camiel)
+- [ ] Codeer afspraken maken en verwerken (volgende les)
+- [ ] Github pull request afspraken maken en verwerken (volgende les)
 - [x] Fase 1: Interviews 
 - [x] Fase 1: Persona maken 
 - [x] Fase 1: Concurrentie analyse 
