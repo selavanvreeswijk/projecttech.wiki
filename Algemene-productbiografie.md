@@ -151,7 +151,7 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 </details>
 
 <details>
-<summary>Onze afspraken</summery>
+<summary>Onze afspraken</summary>
 # Onze team afspraken 
 
 ## Coderen
