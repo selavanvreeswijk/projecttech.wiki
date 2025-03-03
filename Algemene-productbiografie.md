@@ -1,6 +1,10 @@
 ## To do
 - [x] Concept bedenken
 - [ ] Feedback verwerken
+- [ ] Technische analyse
+- [ ] Storyboard
+- [ ] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
+- [ ] Stijlgids 
 - [ ] Codeer afspraken maken en verwerken
 - [ ] Github pull request afspraken maken en verwerken
 
