@@ -11,7 +11,7 @@
 - [ ] Github pull request afspraken maken en verwerken
 - [x] Fase 1: Interviews 
 - [x] Fase 1: Persona maken 
-- [ ] Fase 1: Concurrentie analyse 
+- [x] Fase 1: Concurrentie analyse 
 
 <details>
 <summary>Fase 1: Oriënteren</summary>
