@@ -51,7 +51,7 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
-## Job Stories
+### Job Stories
 
 We hebben allemaal vijf job stories bedacht voor ons concept: een matching website voor mensen die een nieuwe plant willen. Uit die job stories hebben we de vijf belangrijkste gehaald:
 1. **Wanneer ik** niet weet welke plant bij mij past, **wil ik** een paar vragen kunnen beantwoorden, **zodat** de app mij een geschikte plant kan aanraden.
@@ -60,7 +60,7 @@ We hebben allemaal vijf job stories bedacht voor ons concept: een matching websi
 4. **Wanneer** ik op zoek ben naar een kamerplant die weinig onderhoud nodig heeft, **wil ik** kunnen filteren op planten die weinig water en schaduw nodig hebben, **zodat ik** een plant kan kiezen die past bij mijn drukke levensstijl.
 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
 
-## Requirements list
+### Requirements list
 Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Inloggen
 - Account aanmaken
@@ -86,11 +86,11 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Resultaten pagina
 - Favorieten pagina
 
-### Ontwerpprobleem 
+## Ontwerpprobleem 
 _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
-### Visuele communicatie
-#### Wireframes
+## Visuele communicatie
+### Wireframes
 ![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
 ![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
 ![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
