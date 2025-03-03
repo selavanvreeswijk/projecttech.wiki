@@ -36,19 +36,19 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 # Fase 2: Conceptualiseren
 
-## Conceptontwikkeling
-Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
-Visueel communiceren
-Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+_## Conceptontwikkeling_
+_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+_Visueel communiceren_
+_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
-## Stijlgids
-Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc).
-Interactie ontwerp
-Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen
-Conceptontwikkeling
-Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
-Visueel communiceren
-Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+_## Stijlgids_
+_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
+_Interactie ontwerp_
+_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
+_Conceptontwikkeling_
+_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+_Visueel communiceren_
+_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
 Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
@@ -136,11 +136,11 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 
 # Fase 3: Prototyping
 
-## Prototypeontwikkeling
-Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
+_## Prototypeontwikkeling_
+_Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren_
 
-## Documentatie
-Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
+_## Documentatie_
+_Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling_
 
 </details>
 
@@ -149,7 +149,7 @@ Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties 
 
 # Fase 4: Evalueren
 
-## Productfeedback
-Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren
+_## Productfeedback_
+_Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren_
 
 </details>
