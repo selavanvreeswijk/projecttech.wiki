@@ -40,7 +40,7 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ### Visuele communicatie
-## Wireframes 
+#### Wireframes 
 
 ![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
 ![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
