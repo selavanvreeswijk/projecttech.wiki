@@ -43,6 +43,11 @@ Onze app richt zich op mensen met een interesse in planten, maar die nog weinig 
 
 Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of dat nu in een appartement, huis of tuin is. Of het gaat om esthetiek, duurzaamheid of een gezondere leefomgeving – onze app biedt een eenvoudige en toegankelijke manier om de juiste planten te kiezen en te verzorgen.
 
+#### User Persona
+![simone](https://github.com/user-attachments/assets/73f38a66-3db2-4232-8b9a-0fe5bbc75e3c)
+
+Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
+
 ## Technische analyse​
 _Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
 
