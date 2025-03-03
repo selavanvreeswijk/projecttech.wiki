@@ -51,6 +51,9 @@ Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of
 ##### Heb je momenteel planten in huis? Zo ja, welke?
 _"Ja, ik heb een paar kamerplanten, zoals een Monstera, een Pilea en een paar vetplanten. Ik heb ook een kruidenplantje in de keuken."_
 
+##### Hoe heb je je planten uitgekozen?
+"Eerlijk gezegd vooral op basis van uiterlijk. Ik vond ze mooi en had geen idee hoeveel onderhoud ze nodig hadden. Achteraf bleek dat sommige meer verzorging nodig hebben dan ik had verwacht."
+
 
 #### User Persona
 ![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
