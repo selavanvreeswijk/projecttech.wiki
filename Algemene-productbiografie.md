@@ -40,7 +40,16 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ### Visuele communicatie
-_Visueel communiceren_
+## Wireframes 
+
+![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
+![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
+![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
+![resultaten](https://github.com/user-attachments/assets/d82cb004-2f3e-4a87-9fd7-ed26ff03eaad)
+![zoekbalk](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
+
+### Beargumentatie schermformaat
+Ons team heeft unaniem besloten om de app te ontwerpen voor mobiele telefoons. Dit sluit het beste aan bij de context en het gebruiksgemak van onze applicatie. Gebruikers willen snel een quiz doen om te ontdekken welke plant bij hen past of eenvoudig de details van een specifieke plant opzoeken. Door te starten met een ontwerp voor kleinere schermen, behouden we bovendien de flexibiliteit om de app in de toekomst responsief uit te breiden naar iPads of desktops.
 
 ### Ideeën
 _Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
@@ -60,7 +69,6 @@ _Visualiseert ideeën effectief om interactie en gebruikerservaring over te bren
 #### Doelgroep specificatie:
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
-
 
 ## Job Stories 
 
@@ -108,14 +116,6 @@ _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ### Visueel communiceren
 _Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
-
-## Wireframes 
-
-![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
-![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
-![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
-![resultaten](https://github.com/user-attachments/assets/d82cb004-2f3e-4a87-9fd7-ed26ff03eaad)
-![zoekbalk](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
 
 ## Mogelijke API's die we kunnen gebruiken
 - Trefle API (voor een breed aanbod en filteropties)
