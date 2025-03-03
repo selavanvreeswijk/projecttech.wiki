@@ -104,7 +104,7 @@ De flow tussen de schermen gaat als volgt: de gebruiker is op de homepagina, kie
 ### Beargumentatie schermformaat
 Ons team heeft unaniem besloten om de app te ontwerpen voor mobiele telefoons. Dit sluit het beste aan bij de context en het gebruiksgemak van onze applicatie. Gebruikers willen snel een quiz doen om te ontdekken welke plant bij hen past of eenvoudig de details van een specifieke plant opzoeken. Door te starten met een ontwerp voor kleinere schermen, behouden we bovendien de flexibiliteit om de app in de toekomst responsief uit te breiden naar iPads of desktops.
 
-### Ideeën
+## Ideeën
 _Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
 ## Stijlgids
