@@ -16,7 +16,9 @@ _Wat we al hadden:_
 - Matching website
 - Account aanmaken en inloggen
 - Selecteren, filteren en/of sorteren
-- Voorkeuren en selecties worden gekoppeld aan profiel en opgeslagen
+- Voorkeuren en selecties worden gekoppeld aan [profiel](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779) en opgeslagen
+
+
 
 ## Technische analyse​
 
