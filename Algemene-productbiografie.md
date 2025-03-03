@@ -132,9 +132,9 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 </details>
 
 <details>
-<summary>Prototyping</summary>
+<summary>Fase 3:Prototyping</summary>
 
-# Prototyping
+# Fase 3: Prototyping
 
 ## Prototypeontwikkeling
 Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
