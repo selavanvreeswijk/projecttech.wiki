@@ -51,8 +51,8 @@ Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van 
 Er zijn apps en webshops die een soortgelijk concept hebben. 
 
 ### Helix Sleep
-![Screenshot 2025-03-03 at 15 21 43](https://github.com/user-attachments/assets/2a363acc-8d1d-411c-b3b9-1a97fb2887db)
 ![Screenshot 2025-03-03 at 15 22 04](https://github.com/user-attachments/assets/66cd5669-4a79-4e48-953a-961e76e9954e)
+![Screenshot 2025-03-03 at 15 21 43](https://github.com/user-attachments/assets/2a363acc-8d1d-411c-b3b9-1a97fb2887db)
 
 Helix Sleep is een website voor matrassen. Om het optimale matras te vinden, kun je hier een quiz uitvoeren die je helpt met het vinden van het geschikte matras voor jou. Dit quiz-element willen wij ook implementeren in ons ontwerp.
 
