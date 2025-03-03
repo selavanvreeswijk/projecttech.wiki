@@ -4,6 +4,7 @@
 - [ ] Fase 1: Technische analyse
 - [ ] Fase 2: Storyboard
 - [ ] Fase 2: Wireframes
+- [ ] Fase 2: Wireflow
 - [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
 - [ ] Fase 2: Stijlgids 
 - [ ] Fase 2: Moscow methode na requirements list 
