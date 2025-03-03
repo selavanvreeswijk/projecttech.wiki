@@ -50,6 +50,11 @@ Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van 
 ## Concurrentie analyse
 Er zijn apps en webshops die een soortgelijk concept hebben. 
 
+### Helix Sleep
+
+
+Bron: [Helix Sleep](https://helixsleep.com/).
+
 ### Planta
 ![Screenshot 2025-03-03 at 15 16 19 1](https://github.com/user-attachments/assets/49b4c2fa-91e0-4baf-a2fa-2d096f4e77b0)
 
