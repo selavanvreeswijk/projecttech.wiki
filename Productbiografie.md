@@ -47,6 +47,15 @@ Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of
 ![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
 Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
 
+## Concurrentie analyse
+Er zijn apps en webshops die een soortgelijk concept hebben. 
+
+### Planta
+![Screenshot 2025-03-03 at 15 16 19 1](https://github.com/user-attachments/assets/49b4c2fa-91e0-4baf-a2fa-2d096f4e77b0)
+Planta is een app waarin gebruikers advies kunnen krijgen, het licht kunnen meten in de ruimte waar ze de plant willen. Voornamelijke en app om je planten in leven te houden. De looks van Planta lijken erg op de stijl die wij ook in ons eigen ontwerp willen gaan meenemen, alleen met andere functies. 
+
+Bron: [planta](https://getplanta.com/).
+
 ## Technische analyse​
 _Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
 
