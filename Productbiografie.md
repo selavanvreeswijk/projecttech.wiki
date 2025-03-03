@@ -52,6 +52,7 @@ Er zijn apps en webshops die een soortgelijk concept hebben.
 
 ### Planta
 ![Screenshot 2025-03-03 at 15 16 19 1](https://github.com/user-attachments/assets/49b4c2fa-91e0-4baf-a2fa-2d096f4e77b0)
+
 Planta is een app waarin gebruikers advies kunnen krijgen, het licht kunnen meten in de ruimte waar ze de plant willen. Voornamelijke en app om je planten in leven te houden. De looks van Planta lijken erg op de stijl die wij ook in ons eigen ontwerp willen gaan meenemen, alleen met andere functies. 
 
 Bron: [planta](https://getplanta.com/).
