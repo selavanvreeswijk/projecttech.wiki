@@ -38,6 +38,8 @@ _Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve metho
 - Zoeken naar leuke studieplekken
 - Zoeken naar de geschikte kamerplant
 
+Allereerst wilden we een app ontwerpen dat een soort Tinder voor muziek was. Je kon swipen en matchen om nieuwe nummers te vinden en je muzieksmaak te verbreden. Als feedback kregen we te horen dat dit idee niet origineel genoeg is, omdat Spotify soortgelijke functies heeft. We hebben hierna geprobeerd ons idee uit te breiden en origineler te maken maar dat is niet gelukt. Daarom zijn we uiteindelijk over een ander onderwerp gaan brainstormen. 
+
 ### Doelgroep specificatie
 Onze app richt zich op mensen met een interesse in planten, maar die nog weinig kennis hebben over verzorging, soorten en eigenschappen. Dit zijn zowel beginners die net hun eerste plant willen aanschaffen als mensen die graag meer willen leren over hoe ze hun planten gezond en mooi kunnen houden.
 
