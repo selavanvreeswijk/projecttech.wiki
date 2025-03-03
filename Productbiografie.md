@@ -47,38 +47,38 @@ Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of
 
 #### Interviews
 
-#### Interview 1 - Maria
-##### Heb je momenteel planten in huis? Zo ja, welke?
+##### Interview 1 - Maria
+*Heb je momenteel planten in huis? Zo ja, welke?*
 _"Ja, ik heb een paar kamerplanten, zoals een Monstera, een Pilea en een paar vetplanten. Ik heb ook een kruidenplantje in de keuken."_
 
-##### Hoe heb je je planten uitgekozen?
+*Hoe heb je je planten uitgekozen?*
 _"Eerlijk gezegd vooral op basis van uiterlijk. Ik vond ze mooi en had geen idee hoeveel onderhoud ze nodig hadden. Achteraf bleek dat sommige meer verzorging nodig hebben dan ik had verwacht."_
 
-##### Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?
+*Wat vind je het leukste aan het hebben van planten? En wat is lastig of frustrerend?*
 _"Ik vind het fijn dat planten mijn huis gezelliger maken en het voelt goed om iets te verzorgen. Wat lastig is: soms weet ik niet precies hoeveel water of licht een plant nodig heeft, en dan gaat het mis."_
 
-##### Waar zoek je meestal informatie over planten?
+*Waar zoek je meestal informatie over planten?*
 _"Meestal zoek ik op Google of kijk ik YouTube-video’s. Soms vraag ik advies aan vrienden die er meer vanaf weten."_
 
-##### Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?
+*Wat zijn voor jou de grootste struikelblokken bij het verzorgen van planten?*
 _"Het inschatten van hoeveel water en licht een plant nodig heeft. Ook vergeet ik soms water te geven, of ik geef juist te veel."_
 
-##### Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?
+*Heb je weleens planten gehad die doodgingen? Wat denk je dat daarvan de oorzaak was?*
 _"Ja, helaas wel. Ik denk dat sommige te weinig licht kregen en dat ik andere te veel water heb gegeven."_
 
-##### Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?
+*Zou je het handig vinden om een app te hebben die helpt bij plantverzorging? Wat zou je daar specifiek in willen zien?*
 _"Zeker! Ik zou graag een makkelijke manier hebben om te weten welke plant het beste bij mijn huis past. Ook zou ik meldingen willen krijgen voor water geven en verzorgingstips."_
 
-##### Welke functies zouden jou écht helpen?
+*Welke functies zouden jou écht helpen?*
 _"Een quiz om te bepalen welke plant bij me past, een verzorgingsschema met herinneringen en een functie waarmee ik een foto kan maken om een plant te herkennen."_
 
-##### Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?
+*Heb je weleens een app gebruikt voor plantenverzorging? Wat vond je daarvan?*
 _"Ja, maar die was vrij basic en niet echt persoonlijk. Ik moest zelf alles invoeren en dat werd uiteindelijk te veel gedoe."_
 
-##### Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?
+*Wat zou een app moeten hebben om ervoor te zorgen dat je deze blijft gebruiken?*
 _"De app moet makkelijk te gebruiken zijn en niet te veel moeite kosten. Automatische herinneringen en een plantendatabase met duidelijke info zouden me helpen."_
 
-#### Belangrijke inzichten uit dit interview:
+##### Belangrijke inzichten uit dit interview:
 - Maria kiest vaak planten op basis van uiterlijk, zonder goed te weten wat de verzorging inhoudt.
 - Water geven en lichtbehoefte inschatten zijn de grootste uitdagingen.
 - Een quiz voor plantadvies, herinneringen en plantherkenning via foto zijn functies waar veel behoefte aan is.
@@ -86,7 +86,7 @@ _"De app moet makkelijk te gebruiken zijn en niet te veel moeite kosten. Automat
 
 #### Interview 2 - Manon
 
-##### Heb je momenteel planten in huis? Zo ja, welke?
+**Heb je momenteel planten in huis? Zo ja, welke?**
 _"Ja, ik heb een paar kamerplanten."_
 
 ##### Hoe heb je je planten uitgekozen?
