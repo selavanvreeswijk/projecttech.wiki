@@ -34,35 +34,44 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 # Fase 2: Conceptualiseren
 
-_## Conceptontwikkeling_
+## Conceptontwikkeling
+
+### Ontwerpprobleem 
 _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+
+### Visuele communicatie
 _Visueel communiceren_
+
+### Ideeën
 _Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
-_## Stijlgids_
-_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
-_Interactie ontwerp_
-_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
-_Conceptontwikkeling_
-_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
-_Visueel communiceren_
-_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
-
-Ideeën voor ons concept:
+#### Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
 - Zoeken naar jouw ideale reisbestemming
-- Zoeken naar goedkope, snelle, met dieetvoorkeuren recepten
+- Zoeken naar goedkope, snelle, met dieet voorkeuren recepten
 - Zoeken naar nieuwe muziek die past bij jou
 - Zoeken naar boeken
-- Zoeken naar een kapper in amsterdam
-- Zoeken naar een leuk restaurant in amsterdam
-- Zoeken naar een leuk café in amsterdam
+- Zoeken naar een kapper in Amsterdam
+- Zoeken naar een leuk restaurant in Amsterdam
+- Zoeken naar een leuk café in Amsterdam
 - Zoeken naar leuke studieplekken
-- Zoeken naar de geschikte kamperplant voor jou
+- Zoeken naar de geschikte kamerplant voor jou
 
-Doelgroep specificatie:
+#### Doelgroep specificatie:
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
+
+## Stijlgids
+_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
+
+### Interactie ontwerp
+_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
+
+### Conceptontwikkeling
+_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+
+### Visueel communiceren
+_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
 ## Job Stories 
 
