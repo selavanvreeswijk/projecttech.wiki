@@ -61,17 +61,6 @@ _Visualiseert ideeën effectief om interactie en gebruikerservaring over te bren
 - Mensen die interesse hebben in planten, maar hier nog niet veel over weten
 - Mensen die hun leefomgeving groener willen maken
 
-## Stijlgids
-_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
-
-### Interactie ontwerp
-_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
-
-### Conceptontwikkeling
-_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
-
-### Visueel communiceren
-_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
 ## Job Stories 
 
@@ -107,6 +96,18 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
   - Informatie over planten zoals afkomst, leuke weetjes, ...
 - Resultaten pagina
 - Favorieten pagina
+
+## Stijlgids
+_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
+
+### Interactie ontwerp
+_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
+
+### Conceptontwikkeling
+_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+
+### Visueel communiceren
+_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
 ## Wireframes 
 
