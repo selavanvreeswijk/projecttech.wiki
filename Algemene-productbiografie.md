@@ -130,3 +130,16 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 - De job stories moeten in onze eigen wiki en niet in de algemene
 
 </details>
+
+<details>
+<summary Prototyping</summary>
+
+# Prototyping
+
+## Prototypeontwikkeling
+Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
+
+## Documentatie
+Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
+
+</details>
