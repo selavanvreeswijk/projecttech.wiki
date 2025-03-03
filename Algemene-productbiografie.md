@@ -35,13 +35,27 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 # Fase 2: Conceptualiseren
 
 ## Conceptontwikkeling
+### Ideeën voor ons concept:
+- Zoeken naar de beste film voor jou
+- Zoeken naar jouw ideale reisbestemming
+- Zoeken naar goedkope, snelle, met dieet voorkeuren recepten
+- Zoeken naar nieuwe muziek die past bij jou
+- Zoeken naar boeken
+- Zoeken naar een kapper in Amsterdam
+- Zoeken naar een leuk restaurant in Amsterdam
+- Zoeken naar een leuk café in Amsterdam
+- Zoeken naar leuke studieplekken
+- Zoeken naar de geschikte kamerplant voor jou
+
+### Doelgroep specificatie:
+- Mensen die interesse hebben in planten, maar hier nog niet veel over weten
+- Mensen die hun leefomgeving groener willen maken
 
 ### Ontwerpprobleem 
 _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ### Visuele communicatie
-#### Wireframes 
-
+#### Wireframes
 ![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
 ![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
 ![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
@@ -54,23 +68,7 @@ Ons team heeft unaniem besloten om de app te ontwerpen voor mobiele telefoons. D
 ### Ideeën
 _Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
-#### Ideeën voor ons concept:
-- Zoeken naar de beste film voor jou
-- Zoeken naar jouw ideale reisbestemming
-- Zoeken naar goedkope, snelle, met dieet voorkeuren recepten
-- Zoeken naar nieuwe muziek die past bij jou
-- Zoeken naar boeken
-- Zoeken naar een kapper in Amsterdam
-- Zoeken naar een leuk restaurant in Amsterdam
-- Zoeken naar een leuk café in Amsterdam
-- Zoeken naar leuke studieplekken
-- Zoeken naar de geschikte kamerplant voor jou
-
-#### Doelgroep specificatie:
-- Mensen die interesse hebben in planten, maar hier nog niet veel over weten
-- Mensen die hun leefomgeving groener willen maken
-
-## Job Stories 
+## Job Stories
 
 We hebben allemaal vijf job stories bedacht voor ons concept: een matching website voor mensen die een nieuwe plant willen. Uit die job stories hebben we de vijf belangrijkste gehaald:
 1. **Wanneer ik** niet weet welke plant bij mij past, **wil ik** een paar vragen kunnen beantwoorden, **zodat** de app mij een geschikte plant kan aanraden.
