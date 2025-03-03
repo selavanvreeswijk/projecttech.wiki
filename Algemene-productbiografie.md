@@ -94,8 +94,6 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 
 Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
 ](https://lindseyruns.medium.com/5-things-ive-learned-about-plant-care-as-a-new-plant-mom-f22c4f34dc1b).
-Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
-](https://lindseyruns.medium.com/5-things-ive-learned-about-plant-care-as-a-new-plant-mom-f22c4f34dc1b).
 
 ## Visuele communicatie
 ### Eerste schetsen
