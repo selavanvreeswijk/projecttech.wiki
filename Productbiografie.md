@@ -10,7 +10,7 @@
 - [ ] Codeer afspraken maken en verwerken
 - [ ] Github pull request afspraken maken en verwerken
 - [ ] Fase 1: Interviews 
-- [ ] Fase 1: Persona maken 
+- [x] Fase 1: Persona maken 
 - [ ] Fase 1: Concurrentie analyse 
 
 <details>
