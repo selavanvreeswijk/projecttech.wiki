@@ -1,7 +1,7 @@
 ## To do
 - [x] Concept bedenken
 - [x] Feedback verwerken 28/02
-- [ ] Fase 1: Technische analyse
+- [ ] Fase 1: Technische analyse (Luna & Iris)
 - [ ] Fase 2: Storyboard (Sela)
 - [ ] Fase 2: Wireframes (Luna & Iris)
 - [ ] Fase 2: Wireflow (Luna & Iris)
