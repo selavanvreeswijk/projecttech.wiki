@@ -36,6 +36,20 @@ Welke technieken maken het mogelijk om aan deze eisen te voldoen?
 
 # Fase 2: Conceptualiseren
 
+## Conceptontwikkeling
+Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
+Visueel communiceren
+Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+
+## Stijlgids
+Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc).
+Interactie ontwerp
+Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen
+Conceptontwikkeling
+Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
+Visueel communiceren
+Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+
 Ideeën voor ons concept:
 - Zoeken naar de beste film voor jou
 - Zoeken naar jouw ideale reisbestemming
