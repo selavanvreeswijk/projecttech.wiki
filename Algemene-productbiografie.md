@@ -36,8 +36,9 @@ _Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve metho
 - Zoeken naar de geschikte kamerplant
 
 ### Doelgroep specificatie
-- Mensen die interesse hebben in planten, maar hier nog niet veel over weten
-- Mensen die hun leefomgeving groener willen maken
+Onze app richt zich op mensen met een interesse in planten, maar die nog weinig kennis hebben over verzorging, soorten en eigenschappen. Dit zijn zowel beginners die net hun eerste plant willen aanschaffen als mensen die graag meer willen leren over hoe ze hun planten gezond en mooi kunnen houden.
+
+Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of dat nu in een appartement, huis of tuin is. Of het gaat om esthetiek, duurzaamheid of een gezondere leefomgeving – onze app biedt een eenvoudige en toegankelijke manier om de juiste planten te kiezen en te verzorgen.
 
 ## Technische analyse​
 _Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
