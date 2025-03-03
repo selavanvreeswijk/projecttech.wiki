@@ -143,3 +143,13 @@ Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volled
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
 
 </details>
+
+<details>
+<summary>Fase 4: Evalueren</summary>
+
+# Fase 4: Evalueren
+
+## Productfeedback
+Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren
+
+</details>
