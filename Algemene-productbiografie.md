@@ -152,6 +152,7 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 
 <details>
 <summary>Onze afspraken</summary>
+
 # Onze team afspraken 
 
 ## Coderen
