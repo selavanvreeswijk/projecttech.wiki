@@ -5,6 +5,7 @@
 - [ ] Storyboard
 - [ ] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
 - [ ] Stijlgids 
+- [ ] Moscow methode na requirements list 
 - [ ] Codeer afspraken maken en verwerken
 - [ ] Github pull request afspraken maken en verwerken
 
@@ -13,7 +14,7 @@
 
 # Fase 1: Oriënteren
 ## Gebruikersbelangen​
-_Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve methoden, gedetailleerd rapport met alle wensen en behoeften van de gebruikers. Bijvoorbeeld interviews en deskresearch, moscow methode._
+_Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve methoden, gedetailleerd rapport met alle wensen en behoeften van de gebruikers._
 
 ### Vereisten
 - Matching website
