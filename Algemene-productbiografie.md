@@ -3,6 +3,7 @@
 - [x] Feedback verwerken
 - [ ] Technische analyse
 - [ ] Storyboard
+- [ ] Wireframes
 - [ ] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
 - [ ] Stijlgids 
 - [ ] Moscow methode na requirements list 
