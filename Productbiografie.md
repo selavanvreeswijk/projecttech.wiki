@@ -49,6 +49,7 @@ Daarnaast richten we ons op iedereen die zijn leefomgeving groener wil maken, of
 
 ##### Interview 1 - Maria
 Heb je momenteel planten in huis? Zo ja, welke?
+
 _Ja, ik heb een paar kamerplanten, zoals een Monstera, een Pilea en een paar vetplanten. Ik heb ook een kruidenplantje in de keuken._
 
 
