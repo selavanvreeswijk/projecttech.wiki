@@ -1,6 +1,6 @@
 ## To do
 - [x] Concept bedenken
-- [x] Feedback verwerken
+- [x] Feedback verwerken 28/02
 - [ ] Fase 1: Technische analyse
 - [ ] Fase 2: Storyboard
 - [ ] Fase 2: Wireframes
