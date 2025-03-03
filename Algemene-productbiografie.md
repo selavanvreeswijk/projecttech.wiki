@@ -94,13 +94,15 @@ _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
 
 ## Visuele communicatie
 ### Eerste schetsen
+![home](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
 ![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
-![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
-![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
 ![resultaten](https://github.com/user-attachments/assets/d82cb004-2f3e-4a87-9fd7-ed26ff03eaad)
-![zoekbalk](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
+![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
+![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
 
-In deze eerste schetsen zijn de volgende vijf pagina's te zien: een homepagina, een 
+In deze eerste schetsen zijn de volgende vijf pagina's te zien: een homepagina, een quiz-pagina, een resultatenpagina, een favorietenpagina en een detailpagina. 
+
+De flow tussen de schermen gaat als volgt: de gebruiker is op de homepagina, kiest ervoor om op de knop naar de quiz-pagina te klikken en wordt vervolgens naar de quiz pagina begeleid. Daar maakt hij de quiz, waaruit bepaalde resultaten komen. Elk individueel resultaat is vervolgens toe te voegen aan een favorietenlijst en ook als individu te bekijken in een detailpagina. Op die detailpagina staat linksboven home maar daar had beter detailpagina kunnen staan. 
 
 ### Beargumentatie schermformaat
 Ons team heeft unaniem besloten om de app te ontwerpen voor mobiele telefoons. Dit sluit het beste aan bij de context en het gebruiksgemak van onze applicatie. Gebruikers willen snel een quiz doen om te ontdekken welke plant bij hen past of eenvoudig de details van een specifieke plant opzoeken. Door te starten met een ontwerp voor kleinere schermen, behouden we bovendien de flexibiliteit om de app in de toekomst responsief uit te breiden naar iPads of desktops.
