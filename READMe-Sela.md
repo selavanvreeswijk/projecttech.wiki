@@ -1,16 +1,16 @@
 # Inleiding 
 
 # Oriënteren en conceptualiseren
-- Document qua inhoud goed maken en met markdown leren werken. De drop-downs zijn een verademing! 
-- User Persona
-- Concurrentie 
-- 
-
-
-## Job stories mijn uitwerkingen 
-
-1. **Wanneer ik** op zoek ben naar een nieuwe plant voor mijn kamer, **wil ik** de juiste plant kunnen vinden **zodat** die de juiste omstandigheden heeft. 
-2. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** dat ik weet wanneer en hoe vaak ik die water moet geven **zodat** ik hem niet laat uitdrogen. 
-3. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** weten hoe ik de plant moet verzorgen qua plantenvoeding, **zodat** hij niet plots over een jaar dood gaat.
-4. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** weten hoeveel licht de plant nodig heeft **zodat** hij fotosynthese kan uitvoeren en in leven blijft. 
-5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
+In de fase oriënteren en conceptualiseren heb ik het volgende gedaan:
+- Document qua inhoud correct maken en met markdown leren werken. De drop-downs & een to-do lijst zijn een verademing! 
+- User Persona maken
+- Onderzoek naar concurrentie en hoe we die willen implementeren in ons ontwerp 
+- Job stories  
+ 1. **Wanneer ik** op zoek ben naar een nieuwe plant voor mijn kamer, **wil ik** de juiste plant kunnen vinden **zodat** die de juiste omstandigheden heeft. 
+ 2. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** dat ik weet wanneer en hoe vaak ik die water moet geven **zodat** ik hem 
+ niet laat uitdrogen. 
+ 3. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** weten hoe ik de plant moet verzorgen qua plantenvoeding, **zodat** hij 
+ niet plots over een jaar dood gaat.
+ 4. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** weten hoeveel licht de plant nodig heeft **zodat** hij fotosynthese kan 
+ uitvoeren en in leven blijft. 
+ 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
