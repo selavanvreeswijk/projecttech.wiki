@@ -1,14 +1,17 @@
 ## To do
 - [x] Concept bedenken
 - [x] Feedback verwerken
-- [ ] Technische analyse
-- [ ] Storyboard
-- [ ] Wireframes
-- [ ] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
-- [ ] Stijlgids 
-- [ ] Moscow methode na requirements list 
+- [ ] Fase 1: Technische analyse
+- [ ] Fase 2: Storyboard
+- [ ] Fase 2: Wireframes
+- [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
+- [ ] Fase 2: Stijlgids 
+- [ ] Fase 2: Moscow methode na requirements list 
 - [ ] Codeer afspraken maken en verwerken
 - [ ] Github pull request afspraken maken en verwerken
+- [ ] Fase 1: Interviews 
+- [ ] Fase 1: Persona maken 
+- [ ] Fase 1: Concurrentie analyse 
 
 <details>
 <summary>Fase 1: Oriënteren</summary>
