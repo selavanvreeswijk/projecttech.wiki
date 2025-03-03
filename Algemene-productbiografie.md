@@ -132,7 +132,7 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 </details>
 
 <details>
-<summary Prototyping</summary>
+<summary>Prototyping</summary>
 
 # Prototyping
 
