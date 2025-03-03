@@ -89,7 +89,7 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Resultaten pagina
 - Favorieten pagina
 
-## Mogelijke API's die we kunnen gebruiken
+### Mogelijke API's die we kunnen gebruiken
 - Trefle API (voor een breed aanbod en filteropties)
 - Plant.id API (voor AI ondersteuning met foto's)
 - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
