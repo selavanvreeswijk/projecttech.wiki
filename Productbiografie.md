@@ -298,15 +298,15 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Resultaten pagina
 
 ### Should have
--Quiz maken over plant die het beste bij jou past 
--Plant aan favorieten toevoegen, maar ook verwijderen
--Kindvriendelijk (als filter)
--Verpotten (als filter)
--Dezelfde informatie als filteropties (op detailpagina)
+- Quiz maken over plant die het beste bij jou past 
+- Plant aan favorieten toevoegen, maar ook verwijderen
+- Kindvriendelijk (als filter)
+- Verpotten (als filter)
+- Dezelfde informatie als filteropties (op detailpagina)
 
 ### Could have
--Herinneringen / tips in mail of notificatie (zoals geef plant water) - Could have
--Informatie over planten zoals afkomst, leuke weetjes
+- Herinneringen / tips in mail of notificatie (zoals geef plant water) - Could have
+- Informatie over planten zoals afkomst, leuke weetjes
 
 
 Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
