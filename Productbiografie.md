@@ -279,7 +279,7 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Favorieten pagina
 
 ### MoScOw
-## Must have:
+### Must have:
 - Inloggen
 - Account aanmaken
 - Filteren:
@@ -297,14 +297,14 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
   -Hoe te verzorgen (op detailpagina)
 -Resultaten pagina
 
-## Should have
+### Should have
 -Quiz maken over plant die het beste bij jou past 
 -Plant aan favorieten toevoegen, maar ook verwijderen
 -Kindvriendelijk (als filter)
 -Verpotten (als filter)
 -Dezelfde informatie als filteropties (op detailpagina)
 
-## Could have
+### Could have
 -Herinneringen / tips in mail of notificatie (zoals geef plant water) - Could have
 -Informatie over planten zoals afkomst, leuke weetjes
 
