@@ -1,3 +1,6 @@
+<details><summary>Template</summary>
+# Template:
+
 Product- en procesverslag van de week toelichten 
 
 ### Product 
@@ -7,6 +10,8 @@ Product- en procesverslag van de week toelichten
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
+
+</details>
 
 # Inleiding 
 
@@ -49,7 +54,10 @@ Deze week heb ik de volgende onderwerpen onderzocht:
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
 ##### De juiste API 
-Bij het vinden van de juiste API heb ik kort onderzoek gedaan naar API's die bij ons concept relevant zijn. Hierbij waren helaas niet alle bruikbaar. 
+Bij het vinden van de juiste API heb ik kort onderzoek gedaan naar API's die bij ons concept relevant zijn. Hierbij waren helaas niet alle bruikbaar. Daar kwam uit:
+- Trefle API (voor een breed aanbod en filteropties)
+- Plant.id API (voor AI ondersteuning met foto's)
+- Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
 ##### Codeer afspraken en pull requests
 
