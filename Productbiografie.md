@@ -410,6 +410,17 @@ We hebben met het team afgesproken om het werk dat we persoonlijk maken op de ge
 - Gebruik const en let in plaats van var
 
 ## GitHub
+- In onze wiki zal de main zijn en in ons google docs document zullen we development maken
+- Voor elk EJS bestand een nieuwe branch 
+- Grote wijzigingen en elementen van de website hebben sowieso een eigen branch 
+- Minimaal twee mensen kijken naar een pull request en daarna kan die goedgekeurd worden 
+- We willen instellen dat niemand aan de main branch mag komen 
+- We hebben een development vóór de main en daarvoor individuele branches. Zo blijft de main ‘veilig’ 
+- Iedereen kan code reviews plaatsen en we zullen elkaars code controleren en eventuele feedback geven 
+- Code samenvoegen wanneer die klaar is, hier gaan we achter komen wanneer we eraan werken. Vooral wanneer er grote veranderingen zijn 
+- Merge conflict zullen we live met elkaar bespreken of bellen
+- Communiceren wanneer je ergens mee bezig bent 
+- Project board gaan we niet gebruiken omdat we de structuur van de wiki zullen aanhouden 
 
 </details>
 
