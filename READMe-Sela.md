@@ -36,4 +36,6 @@ Deze week heb ik wederom veel aan de opbouw van onze wiki gewerkt.
 - naam
 - conceptprobleem en oplossingen 
 - codeer afpraken en pull requests 
+- storyboard
+- concurrentie analyse
 
