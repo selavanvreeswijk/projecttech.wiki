@@ -1,11 +1,22 @@
+Product- en procesverslag van de week toelichten 
+
+Product 
+- Wat heb ik onderzocht?
+- Waarmee heb ik geëxperimenteerd?
+
+Proces
+- Welke keuzes heb ik gemaakt en waarom? 
+
 # Inleiding 
 
-# Oriënteren en conceptualiseren
+# Week 3
+
+## Oriënteren en conceptualiseren
 In de fase oriënteren en conceptualiseren heb ik het volgende gedaan:
 - Document qua inhoud correct maken en met markdown leren werken. De drop-downs & een to-do lijst zijn een verademing! 
 - User Persona maken
 - Onderzoek naar concurrentie en hoe we die willen implementeren in ons ontwerp 
-- Job stories  
+- Job stories 
 
 Mijn job stories:
  1. **Wanneer ik** op zoek ben naar een nieuwe plant voor mijn kamer, **wil ik** de juiste plant kunnen vinden **zodat** die de juiste omstandigheden heeft. 
@@ -15,4 +26,10 @@ Mijn job stories:
  niet plots over een jaar dood gaat.
  4. **Wanneer ik** een nieuwe plant voor mijn kamer heb, **wil ik** weten hoeveel licht de plant nodig heeft **zodat** hij fotosynthese kan 
  uitvoeren en in leven blijft. 
- 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft. 
+ 5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft.
+
+Verder hebben we alle opdrachten samen gemaakt en vooral aan het oriënteren en conceptualiseren gewerkt. 
+
+## Week 4
+Deze week heb ik wederom veel aan de opbouw van onze wiki gewerkt. 
+
