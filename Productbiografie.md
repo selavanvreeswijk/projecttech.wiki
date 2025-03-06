@@ -243,7 +243,7 @@ _Wat we al hadden:_
 
 **Bij het kiezen tussen keyframes en .lottie animaties moet je de voor en nadelen aan elkaar afwegen bij verschillende doeleinden, want beide hebben voordelen afhankelijk van de complexiteit van de animatie:**
 
-## Lottie animatie:
+### Lottie animatie:
 Lottie-animaties zijn compressed .JSON bestanden waardoor je veel kleiner zijn dan een aantal rijen code van keyframes, dit is dus duurzamer en sneller. Ook bevatten lottie bestanden vector animaties waardoor het erg flexibel is voor verschillende grootte displays aangezien het dus geen pixels heeft in vergelijking met een .png. Ook zijn vloeiender dan keyframes en heb je veel meer mogelijkheden in type animaties.
 
 **Voordelen:**
@@ -257,7 +257,7 @@ Lottie-animaties zijn compressed .JSON bestanden waardoor je veel kleiner zijn d
 - Meer javascript regels wat overzicht kan hinderen (maar is niet veel)
 - Op hele oude browsers (zoals oude Internet Explorer) werkt het niet altijd
 
-## Keyframes:
+### Keyframes:
 Keyframes is een ingebouwde manier om animaties te maken in css voor eenvoudige doeleinden. Dit kan handig zijn, aangezien je dan geen lottie libraries nodig hebt en dus geen extra javascript regels toe hoeft te voegen. Keyframes werkt ook in alle browsers en ook meestal de oudere versies
 
 **Voordelen:**
