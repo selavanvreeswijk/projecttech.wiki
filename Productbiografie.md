@@ -278,6 +278,37 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Resultaten pagina
 - Favorieten pagina
 
+### MoScOw
+## Must have:
+- Inloggen
+- Account aanmaken
+- Filteren:
+  -Zonlicht (als filter)
+  -Normaal licht (als filter)
+  -Water geven (als filter)
+  -Makkelijk stekken (als filter)
+  -Speciale voeding (als filter)
+  -Niveau plantenexpert (als filter)
+  -Binnen of buiten  (als filter)
+  -Grootte plant (als filter)
+  -Huisdiervriendelijk (als filter)
+-Detailpagina van planten 
+  -Soort aarde (op detailpagina)
+  -Hoe te verzorgen (op detailpagina)
+-Resultaten pagina
+
+## Should have
+-Quiz maken over plant die het beste bij jou past 
+-Plant aan favorieten toevoegen, maar ook verwijderen
+-Kindvriendelijk (als filter)
+-Verpotten (als filter)
+-Dezelfde informatie als filteropties (op detailpagina)
+
+## Could have
+-Herinneringen / tips in mail of notificatie (zoals geef plant water) - Could have
+-Informatie over planten zoals afkomst, leuke weetjes
+
+
 Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
 ](https://lindseyruns.medium.com/5-things-ive-learned-about-plant-care-as-a-new-plant-mom-f22c4f34dc1b).
 
