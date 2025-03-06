@@ -210,10 +210,12 @@ De Perenual Plant API biedt gegevens over meer dan 10.000 plantensoorten, inclus
 - Beschikbare gegevens: Naast verzorgingsinformatie biedt de API ook afbeeldingen en algemene beschrijvingen van planten.
 
 ### Trefle API
-De Trefle API was een botanische JSON REST API die toegang bood tot meer dan 400.000 geregistreerde plantensoorten.
+De Trefle API was een botanische JSON REST API die toegang bood tot meer dan 400.000 geregistreerde plantensoorten. Deze API is wel nog in beta sinds 2020, en zijn er geen verdere updates gedaan. 
 
 - Uitgebreide database: Een zeer uitgebreide verzameling plantensoorten.
 - Filtermogelijkheden: Hoewel specifieke filteropties zoals zonlicht of waterbehoefte niet expliciet werden genoemd, bood de API mogelijkheden - om te zoeken en te filteren op verschillende plantkenmerken.
+
+
 Helaas is de Trefle API sinds 3 mei 2021 niet meer beschikbaar. Dit betekent dat deze API momenteel niet bruikbaar is voor ons nieuwe project.
 
 ### Plant.id API
@@ -221,6 +223,8 @@ Er is beperkte informatie beschikbaar over de Plant.id API, maar deze staat beke
 
 Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorgingsinstructies, lijkt de Perenual Plant API de meest geschikte keuze. Deze API biedt specifieke filtermogelijkheden die aansluiten bij onze behoeften en biedt daarnaast uitgebreide informatie en afbeeldingen van planten.
 
+### House Plants in RapidAPI
+Deze API biedt ons de informatie die nodig is voor onze website over specifiek huisplanten, zoals licht, water geven en welke diameter pot er nodig is. Echter, er zijn geen foto's beschikbaar, die zouden dan handmatig gevonden moeten worden. Daarnaast, om hem werkend te hebben op onze website, moeten we een abonnement hebben van $2,99 per maand.
 
 _Wat we al hadden:_
 - Mogelijke API's die we kunnen gebruiken
