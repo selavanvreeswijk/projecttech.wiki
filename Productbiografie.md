@@ -200,6 +200,28 @@ Bron: [melkweg](https://www.melkweg.nl/nl/).
 ## Technische analyse​
 _Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
 
+Bij het kiezen van een geschikte API voor onze plantengerelateerde applicatie is het belangrijk om te kijken welke functionaliteiten en filteropties we nodig hebben. Hieronder volgt een overzicht van de gevonden API’s, inclusief hun sterke punten en beperkingen.
+
+### Perenual Plant API
+De Perenual Plant API biedt gegevens over meer dan 10.000 plantensoorten, inclusief afbeeldingen en informatie over verzorging, zoals waterbehoefte, zonlichtvereisten en meer.
+
+- Filteropties: We kunnen planten filteren op basis van waterbehoefte (frequent, gemiddeld, minimaal, geen) en zonlichtvereisten (volle schaduw, gedeeltelijke schaduw, zon-gedeeltelijke schaduw, volle zon).
+- Identificatie: De API biedt een identificatiefunctie waarmee we planten kunnen herkennen aan de hand van afbeeldingen.
+- Beschikbare gegevens: Naast verzorgingsinformatie biedt de API ook afbeeldingen en algemene beschrijvingen van planten.
+
+### Trefle API
+De Trefle API was een botanische JSON REST API die toegang bood tot meer dan 400.000 geregistreerde plantensoorten.
+
+- Uitgebreide database: Een zeer uitgebreide verzameling plantensoorten.
+- Filtermogelijkheden: Hoewel specifieke filteropties zoals zonlicht of waterbehoefte niet expliciet werden genoemd, bood de API mogelijkheden - om te zoeken en te filteren op verschillende plantkenmerken.
+Helaas is de Trefle API sinds 3 mei 2021 niet meer beschikbaar. Dit betekent dat deze API momenteel niet bruikbaar is voor ons nieuwe project.
+
+### Plant.id API
+Er is beperkte informatie beschikbaar over de Plant.id API, maar deze staat bekend om zijn geavanceerde plantidentificatietools en uitgebreide plantgegevens. Deze API biedt mogelijkheden voor het identificeren van planten en het verkrijgen van gedetailleerde informatie over verschillende soorten.
+
+
+
+
 _Wat we al hadden:_
 - Mogelijke API's die we kunnen gebruiken
   - Trefle API (voor een breed aanbod en filteropties)
