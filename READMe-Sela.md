@@ -33,3 +33,7 @@ Verder hebben we alle opdrachten samen gemaakt en vooral aan het oriënteren en 
 ## Week 4
 Deze week heb ik wederom veel aan de opbouw van onze wiki gewerkt. 
 
+- naam
+- conceptprobleem en oplossingen 
+- codeer afpraken en pull requests 
+
