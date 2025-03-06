@@ -2,6 +2,8 @@
 <summary>Fase 1: Oriënteren</summary>
 
 ### Jobstories
+
+Voor het genereren van ideeën voor functies binnen onze app hebben wij allemaal individueel Jobstories gemaakt. Met het team hebben wij hier later unaniem de vijf belangrijkste voor uitgekozen en verwerkt in de gezamelijke productbiografie. Dit zijn mijn Jobstories: 
 1. Wanneer ik niet weet welke plant bij mij past, wil ik een paar vragen kunnen beantwoorden, zodat de app mij een geschikte plant kan aanraden.
 2. Wanneer ik milieubewust wil kiezen, wil ik kunnen zien welke planten duurzaam gekweekt zijn, zodat ik een bewuste keuze maak.
 3. Wanneer ik een nieuwe plant heb, wil ik automatische herinneringen krijgen voor water en voeding, zodat ik hem goed verzorg.
@@ -10,5 +12,11 @@
 
 </details>
 <details>
-<summary>Fase 1: Oriënteren</summary>
+<summary>Fase 2: Condeptualiseren</summary>
+</details>
+<details>
+<summary>Fase 3: Prototypen</summary>
+</details>
+<details>
+<summary>Fase 4: Evalueren</summary>
 </details>
