@@ -239,6 +239,43 @@ _Wat we al hadden:_
 - Github
 - Visual studio code
 
+### Verschil Keyframes en .lottie animaties
+
+**Bij het kiezen tussen keyframes en .lottie animaties moet je de voor en nadelen aan elkaar afwegen bij verschillende doeleinden, want beide hebben voordelen afhankelijk van de complexiteit van de animatie:**
+
+## Lottie animatie:
+Lottie-animaties zijn compressed .JSON bestanden waardoor je veel kleiner zijn dan een aantal rijen code van keyframes, dit is dus duurzamer en sneller. Ook bevatten lottie bestanden vector animaties waardoor het erg flexibel is voor verschillende grootte displays aangezien het dus geen pixels heeft in vergelijking met een .png. Ook zijn vloeiender dan keyframes en heb je veel meer mogelijkheden in type animaties.
+
+**Voordelen:**
+- Lichtgewicht en snel te laden:
+- Vector dus flexibel
+- Vloeiender 
+- Meer mogelijkheden in animaties
+- Fijn als je meerdere bewegingen in de animatie hebt
+
+**Nadelen:**
+- Meer javascript regels wat overzicht kan hinderen (maar is niet veel)
+- Op hele oude browsers (zoals oude Internet Explorer) werkt het niet altijd
+
+## Keyframes:
+Keyframes is een ingebouwde manier om animaties te maken in css voor eenvoudige doeleinden. Dit kan handig zijn, aangezien je dan geen lottie libraries nodig hebt en dus geen extra javascript regels toe hoeft te voegen. Keyframes werkt ook in alle browsers en ook meestal de oudere versies
+
+**Voordelen:**
+- Makkelijk, want ingebouwd
+- Werkt in alle browsers
+- Eenvoudig voor simpele animaties
+
+**Nadelen:**
+- Geen ondersteuning voor complexe animaties met meerdere bewegingen
+- SVG gebruik is beperkt
+- Minder smooth
+
+
+
+
+
+
+
 </details>
 
 <details>
