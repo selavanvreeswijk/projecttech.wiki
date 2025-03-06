@@ -327,7 +327,8 @@ De flow tussen de schermen gaat als volgt: de gebruiker is op de homepagina, kie
 Ons team heeft unaniem besloten om de app te ontwerpen voor mobiele telefoons. Dit sluit het beste aan bij de context en het gebruiksgemak van onze applicatie. Gebruikers willen snel een quiz doen om te ontdekken welke plant bij hen past of eenvoudig de details van een specifieke plant opzoeken. Door te starten met een ontwerp voor kleinere schermen, behouden we bovendien de flexibiliteit om de app in de toekomst responsief uit te breiden naar iPads of desktops.
 
 ### Storyboard
-Nog maken
+![storyboard](https://github.com/user-attachments/assets/a4747819-87e7-405d-a446-5203e01a8552)
+Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone volgt. Ze heeft altijd al gehad dat ze niet voor planten kon zorgen en niet goed wist welke plant in haar kamer paste. Door middel van onze app, heeft ze de perfecte plant kunnen vinden en hiermee kan ze nu haar plant maar liefst al twee jaar in leven houden! 
 
 ### Interactieontwerp 
 ![wireframes foto](https://github.com/user-attachments/assets/01f09419-be84-4328-93a1-e6c4d461ae89)
