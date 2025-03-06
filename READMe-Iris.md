@@ -12,10 +12,12 @@ Voor het genereren van ideeën voor functies binnen onze app hebben wij allemaal
 
 </details>
 <details>
-<summary>Fase 2: Condeptualiseren</summary>
+<summary>Fase 2: ConSeptualiseren</summary>
 </details>
 <details>
 <summary>Fase 3: Prototypen</summary>
+![image](https://github.com/user-attachments/assets/38d4d61c-c17e-4045-91d6-fe1515beb9fb)
+
 </details>
 <details>
 <summary>Fase 4: Evalueren</summary>
