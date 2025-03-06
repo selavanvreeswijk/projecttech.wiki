@@ -2,7 +2,7 @@
 - [x] Concept bedenken
 - [x] Feedback verwerken 28/02
 - [ ] Fase 1: Technische analyse (Luna & Iris)
-- [ ] Fase 2: Storyboard (Sela)
+- [x] Fase 2: Storyboard (Sela)
 - [x] Fase 2: Wireframes (Luna & Iris)
 - [x] Fase 2: Wireflow (Luna & Iris)
 - [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
