@@ -7,7 +7,7 @@
 - [ ] Fase 2: Wireflow (Luna & Iris)
 - [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
 - [ ] Fase 2: Stijlgids (allemaal, volgende les)
-- [ ] Fase 2: Moscow methode na requirements list (Camiel)
+- [x] Fase 2: Moscow methode na requirements list (Camiel)
 - [ ] Codeer afspraken maken en verwerken (volgende les)
 - [ ] Github pull request afspraken maken en verwerken (volgende les)
 - [x] Fase 1: Interviews 
