@@ -351,10 +351,6 @@ Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone
 ![Resultaten-pagina 1 1](https://github.com/user-attachments/assets/b697d11a-c5ab-4832-bbc9-fe50ef1666f4)
 ![Resultaten-pagina-2 1](https://github.com/user-attachments/assets/884c332b-c569-4e0a-8484-6ecf6eab1e7b)
 
-## Proces van onze naam
-![Untitled - Frame 1](https://github.com/user-attachments/assets/d500cb6b-26ed-45cb-a1c3-1cdef7a1b346)
-Aangezien het een matching website is, hebben we qua namen vooral nagedacht over namen die met planten en het matchen te maken hebben. Hier kwam heel simpel maar duidelijk: PlantMatch uit. Bij deze naam is het duidelijk dat het gaat om het matchen met een plant. Doordat er twee woorden worden gebruikt, kunnen we ook in ons logo de twee letter verwerken.
-
 ## Stijlgids
 _Ontwikkelt een stijlgids/stijlblad die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
 
@@ -363,6 +359,10 @@ _Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkh
 
 ### Conceptontwikkeling
 _Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+
+#### Proces van onze naam
+![Untitled - Frame 1](https://github.com/user-attachments/assets/d500cb6b-26ed-45cb-a1c3-1cdef7a1b346)
+Aangezien het een matching website is, hebben we qua namen vooral nagedacht over namen die met planten en het matchen te maken hebben. Hier kwam heel simpel maar duidelijk: PlantMatch uit. Bij deze naam is het duidelijk dat het gaat om het matchen met een plant. Doordat er twee woorden worden gebruikt, kunnen we ook in ons logo de twee letter verwerken.
 
 </details>
 
