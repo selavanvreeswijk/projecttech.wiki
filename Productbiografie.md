@@ -283,19 +283,19 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Inloggen
 - Account aanmaken
 - Filteren:
-  -Zonlicht (als filter)
-  -Normaal licht (als filter)
-  -Water geven (als filter)
-  -Makkelijk stekken (als filter)
-  -Speciale voeding (als filter)
-  -Niveau plantenexpert (als filter)
-  -Binnen of buiten  (als filter)
-  -Grootte plant (als filter)
-  -Huisdiervriendelijk (als filter)
--Detailpagina van planten 
-  -Soort aarde (op detailpagina)
-  -Hoe te verzorgen (op detailpagina)
--Resultaten pagina
+  - Zonlicht (als filter)
+  - Normaal licht (als filter)
+  - Water geven (als filter)
+  - Makkelijk stekken (als filter)
+  - Speciale voeding (als filter)
+  - Niveau plantenexpert (als filter)
+  - Binnen of buiten  (als filter)
+  - Grootte plant (als filter)
+  - Huisdiervriendelijk (als filter)
+- Detailpagina van planten 
+  - Soort aarde (op detailpagina)
+  - Hoe te verzorgen (op detailpagina)
+- Resultaten pagina
 
 ### Should have
 -Quiz maken over plant die het beste bij jou past 
