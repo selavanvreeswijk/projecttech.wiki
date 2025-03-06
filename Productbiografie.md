@@ -3,8 +3,8 @@
 - [x] Feedback verwerken 28/02
 - [ ] Fase 1: Technische analyse (Luna & Iris)
 - [ ] Fase 2: Storyboard (Sela)
-- [ ] Fase 2: Wireframes (Luna & Iris)
-- [ ] Fase 2: Wireflow (Luna & Iris)
+- [x] Fase 2: Wireframes (Luna & Iris)
+- [x] Fase 2: Wireflow (Luna & Iris)
 - [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
 - [ ] Fase 2: Stijlgids (allemaal, volgende les)
 - [x] Fase 2: Moscow methode na requirements list (Camiel)
@@ -330,10 +330,24 @@ Ons team heeft unaniem besloten om de app te ontwerpen voor mobiele telefoons. D
 Nog maken
 
 ### Interactieontwerp 
-Nog maken (denk iets van een wireflow ofz?)
+![wireframes foto](https://github.com/user-attachments/assets/01f09419-be84-4328-93a1-e6c4d461ae89)
+
 
 ### Wireframes 
-Nog maken
+![Account aanmaken 1](https://github.com/user-attachments/assets/ce7b31d0-8851-404c-8230-491b1a2b16ac)
+![Detail-pagina 1](https://github.com/user-attachments/assets/fe6092f8-39d2-430f-9ffd-e1802d996f3f)
+![favorieten-pagina 2 1](https://github.com/user-attachments/assets/521df8ab-a38b-4352-9a7c-54508b1ac4f9)
+![favorieten-pagina-2 1](https://github.com/user-attachments/assets/15779d25-ec90-486d-ad96-b9e76d5183b6)
+![filters 1](https://github.com/user-attachments/assets/6bc908b0-fdaf-4551-b1d8-47afe122c3ac)
+![hamburger 1](https://github.com/user-attachments/assets/a01ff61d-5ecb-4718-b903-61e982eca3b1)
+![Home-pagina 1](https://github.com/user-attachments/assets/530e7c0c-c6a9-4b7e-b2b2-406360ed29d2)
+![Inloggen 1](https://github.com/user-attachments/assets/2d3874f2-1acc-4619-a817-1facdf5fb162)
+![Laatste-quiz-pagina 1](https://github.com/user-attachments/assets/b215e5d7-8031-4fc0-b154-5bd3165efb81)
+![Quiz-pagina 1](https://github.com/user-attachments/assets/5789c2b9-d64a-4f37-9c67-e0e4b2b555de)
+![Resultaten-pagina 1 1](https://github.com/user-attachments/assets/b697d11a-c5ab-4832-bbc9-fe50ef1666f4)
+![Resultaten-pagina-2 1](https://github.com/user-attachments/assets/884c332b-c569-4e0a-8484-6ecf6eab1e7b)
+
+
 
 ## Stijlgids
 _Ontwikkelt een stijlgids/stijlblad die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
@@ -393,7 +407,6 @@ We hebben met het team afgesproken om het werk dat we persoonlijk maken op de ge
 - Een functie moet 1 ding doen en de naam moet zeggen wat die doet.
 - Probeer zo min mogelijk if-statements en negatieven te gebruiken.
 - Dead en duplicate codes verwijderen
-- Hoofdletters gebruiken bij het omschrijven van een functie wanneer het twee woorden zijn
 - Gebruik const en let in plaats van var
 
 ## GitHub
