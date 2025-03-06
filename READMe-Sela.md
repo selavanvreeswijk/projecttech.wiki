@@ -1,11 +1,12 @@
 Product- en procesverslag van de week toelichten 
 
-Product 
-- Wat heb ik onderzocht?
-- Waarmee heb ik geëxperimenteerd?
+### Product 
+#### Wat heb ik onderzocht?
 
-Proces
-- Welke keuzes heb ik gemaakt en waarom? 
+#### Waarmee heb ik geëxperimenteerd?
+
+### Proces
+#### Welke keuzes heb ik gemaakt en waarom? 
 
 # Inleiding 
 
@@ -14,7 +15,6 @@ Proces
 ## Oriënteren en conceptualiseren
 In de fase oriënteren en conceptualiseren heb ik het volgende gedaan:
 - Document qua inhoud correct maken en met markdown leren werken. De drop-downs & een to-do lijst zijn een verademing! 
-- User Persona maken
 - Onderzoek naar concurrentie en hoe we die willen implementeren in ons ontwerp 
 - Job stories 
 
@@ -31,11 +31,37 @@ Mijn job stories:
 Verder hebben we alle opdrachten samen gemaakt en vooral aan het oriënteren en conceptualiseren gewerkt. 
 
 ## Week 4
-Deze week heb ik wederom veel aan de opbouw van onze wiki gewerkt. 
+Deze week heb ik wederom veel aan de opbouw van onze wiki gewerkt en veel gewerkt aan het oriënteren en conceptualiseren.
 
-- naam
-- conceptprobleem en oplossingen 
-- codeer afpraken en pull requests 
-- storyboard
-- concurrentie analyse
+### Product 
+#### Wat heb ik onderzocht?
+Deze week heb ik de volgende onderwerpen onderzocht:
+- De juiste API
+- Codeer afspraken en pull request 
+- Concurrentie analyse
+- User Persona
+- Hoe je de beste markdown in wiki kunt gebruiken
+
+#### Waarmee heb ik geëxperimenteerd?
+- Onze conceptnaam
+- Storyboard
+
+### Proces
+#### Welke keuzes heb ik gemaakt en waarom? 
+##### De juiste API 
+Bij het vinden van de juiste API heb ik kort onderzoek gedaan naar API's die bij ons concept relevant zijn. Hierbij waren helaas niet alle bruikbaar. 
+
+##### Codeer afspraken en pull requests
+
+
+##### Concurrentie analyse 
+
+
+#### Onze conceptnaam
+
+
+#### Storyboard
+
+
+#### User Persona
 
