@@ -239,7 +239,7 @@ _Wat we al hadden:_
 - Github
 - Visual studio code
 
-### Verschil Keyframes en .lottie animaties
+### Verschil Keyframes en Lottie animaties
 
 **Bij het kiezen tussen keyframes en .lottie animaties moet je de voor en nadelen aan elkaar afwegen bij verschillende doeleinden, want beide hebben voordelen afhankelijk van de complexiteit van de animatie:**
 
