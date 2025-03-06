@@ -283,7 +283,7 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Favorieten pagina
 
 ### MoScOw
-### Must have:
+#### Must have:
 - Inloggen
 - Account aanmaken
 - Filteren:
@@ -301,14 +301,14 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
   - Hoe te verzorgen (op detailpagina)
 - Resultaten pagina
 
-### Should have
+#### Should have
 - Quiz maken over plant die het beste bij jou past 
 - Plant aan favorieten toevoegen, maar ook verwijderen
 - Kindvriendelijk (als filter)
 - Verpotten (als filter)
 - Dezelfde informatie als filteropties (op detailpagina)
 
-### Could have
+#### Could have
 - Herinneringen / tips in mail of notificatie (zoals geef plant water) - Could have
 - Informatie over planten zoals afkomst, leuke weetjes
 
@@ -337,7 +337,6 @@ Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone
 ### Interactieontwerp 
 ![wireframes foto](https://github.com/user-attachments/assets/01f09419-be84-4328-93a1-e6c4d461ae89)
 
-
 ### Wireframes 
 ![Account aanmaken 1](https://github.com/user-attachments/assets/ce7b31d0-8851-404c-8230-491b1a2b16ac)
 ![Detail-pagina 1](https://github.com/user-attachments/assets/fe6092f8-39d2-430f-9ffd-e1802d996f3f)
@@ -352,7 +351,9 @@ Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone
 ![Resultaten-pagina 1 1](https://github.com/user-attachments/assets/b697d11a-c5ab-4832-bbc9-fe50ef1666f4)
 ![Resultaten-pagina-2 1](https://github.com/user-attachments/assets/884c332b-c569-4e0a-8484-6ecf6eab1e7b)
 
-
+## Proces van onze naam
+![Untitled - Frame 1](https://github.com/user-attachments/assets/d500cb6b-26ed-45cb-a1c3-1cdef7a1b346)
+Aangezien het een matching website is, hebben we qua namen vooral nagedacht over namen die met planten en het matchen te maken hebben. Hier kwam heel simpel maar duidelijk: PlantMatch uit. Bij deze naam is het duidelijk dat het gaat om het matchen met een plant. Doordat er twee woorden worden gebruikt, kunnen we ook in ons logo de twee letter verwerken.
 
 ## Stijlgids
 _Ontwikkelt een stijlgids/stijlblad die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
