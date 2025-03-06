@@ -308,7 +308,6 @@ Aan de hand van de job stories hebben we een requirements list opgesteld:
 - Herinneringen / tips in mail of notificatie (zoals geef plant water) - Could have
 - Informatie over planten zoals afkomst, leuke weetjes
 
-
 Gebruikte bronnen: [beginners vriendelijke mogelijkheden](https://medium.com/@nagarjunareddy1318/if-youre-new-to-plant-care-keeping-things-simple-is-the-key-to-success-de56a875b779), [nieuwe planten ouder
 ](https://lindseyruns.medium.com/5-things-ive-learned-about-plant-care-as-a-new-plant-mom-f22c4f34dc1b).
 
@@ -366,8 +365,36 @@ Over het algemeen hebben we positieve feedback ontvangen. Er zijn een paar dinge
 <summary>Onze afspraken</summary>
 
 # Onze team afspraken 
+We hebben met het team afgesproken om het werk dat we persoonlijk maken op de gesproken momenten af te hebben, te communiceren wanneer we niet bij de les kunnen zijn en goed overleggen over keuzes die we maken. We hebben een Whatsapp-groep waarin we communiceren en spreken elkaar tijdens de lessen. Vaak zitten we na de les nog met elkaar om dingen af te maken en de planning bij te werken. 
 
 ## Coderen
+
+### HTML 
+- Gebruik custom HTML tags
+- Comments schrijven voor HTML dingen die moeilijk te begrijpen zijn
+- Het gebruik van een semantische structuur  
+- Gebruik een alt-tekst voor afbeeldingen
+
+### CSS
+- Woorden in kleine letters schrijven 
+- Wrappers gebruiken voor containers 
+- Geen afkortingen gebruiken
+- Niet meer dan vier woorden voor namen
+- Geen inline HTML elementen die ook in CSS kunnen 
+- Font-size en de meeste groottes in em en niet in px
+
+### JavaScript
+- Gebruiken camelCase
+- Uitleg/titel bij elk stukje door middel van ‘//’
+- Dingen die bij elkaar horen staan ook bij elkaar
+- Strings tussen ‘string’
+- Namen van variabelen moeten duidelijke betekenis hebben
+- Geen verkorte woorden gebruiken, alles duidelijk uitschrijven
+- Een functie moet 1 ding doen en de naam moet zeggen wat die doet.
+- Probeer zo min mogelijk if-statements en negatieven te gebruiken.
+- Dead en duplicate codes verwijderen
+- Hoofdletters gebruiken bij het omschrijven van een functie wanneer het twee woorden zijn
+- Gebruik const en let in plaats van var
 
 ## GitHub
 
