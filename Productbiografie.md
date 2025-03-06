@@ -361,10 +361,10 @@ _Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkh
 Ons probleem: gebruikers zijn onervaren in het verzorgen van planten en weten niet welke plant bij ze past
 
 ### Oplossing 1: Onze conceptnaam
+![Untitled - Frame 1](https://github.com/user-attachments/assets/fe4cdf8f-e2bd-4d42-a029-2d50da48b917)
 Aangezien het een matching website is, hebben we qua namen vooral nagedacht over namen die met planten en het matchen te maken hebben. Hier kwam heel simpel maar duidelijk: PlantMatch uit. Bij deze naam is het duidelijk dat het gaat om het matchen met een plant. Doordat er twee woorden worden gebruikt, kunnen we ook in ons logo de twee letter verwerken. Door deze naam, weten gebruikers ook dat het om het matchen met een plant gaat en wordt ons probleem opgelost waarin gebruikers niet weten welke plant bij ze past. 
 
 ### Oplossing 2: Onze quiz
-![Quiz-pagina](https://github.com/user-attachments/assets/81121ac5-e6c5-4c46-b36b-755be4342731)
 Nadat de gebruiker in de app komt, kan deze direct een quiz volgen om erachter te komen welke plant bij welke gebruiker en in welke ruimte dat past. Onze quiz is afgesteld op onderzoek naar planten, waardoor de gebruiker daar zelf niet over hoeft na te denken en alleen de quiz hoeft te maken. Dit maakt het gemakkelijker voor de gebruiker en die kan vertrouwen op onze resultaten. 
 
 </details>
