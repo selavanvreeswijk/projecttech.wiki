@@ -17,7 +17,7 @@ Voor het genereren van ideeën voor functies binnen onze app hebben wij allemaal
 
 ## Fase 3: Prototypen
 
-Na met het team het concept voor onze app uitgewerkt te hebben, hebben wij op papier schetsen gemaakt van de wireframes. Op de homepagina kan de gebruiker ervoor kiezen een quiz te maken door op knop in het midden van het scherm te klikken. Na het maken van deze quiz komen hier persoonlijke resultaten uit voor de plant die het beste bij de gebruiker past. De resultaten die hier uit komen, komen op de resultaten pagina, waarbij elke plant individueel bekeken kan worden en bovendien kan worden toegevoegd aan de favorieten pagina. 
+Na het uitwerken van ons app-concept als team, hebben we de eerste wireframes op papier geschetst. Op de homepagina kan de gebruiker een quiz starten via een centrale knop. Deze quiz leidt tot persoonlijke aanbevelingen voor de plant die het beste bij de gebruiker past. De resultaten worden weergegeven op een aparte resultatenpagina, waar elke plant individueel bekeken kan worden. Bovendien kunnen favoriete planten eenvoudig worden opgeslagen op de favorietenpagina.
 
 ![home](https://github.com/user-attachments/assets/cb48509b-09e9-441e-a071-31f6cb6555d8)
 ![quiz](https://github.com/user-attachments/assets/a8638eb9-1926-4d80-bd97-8eb8494c6a57)
