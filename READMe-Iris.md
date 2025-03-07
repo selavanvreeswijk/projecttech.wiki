@@ -25,7 +25,7 @@ Na het uitwerken van ons app-concept als team, hebben we de eerste wireframes op
 ![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
 ![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
 
-# Fase 2: Evalueren
+# Fase 4: Evalueren
 
 Ons concept werd erg positief ontvangen, maar na het presenteren van onze wireframes kwamen enkele onduidelijkheden naar voren. Zowel Berry als groep 2, met wie we deze week een feedbacksessie hadden, gaven aan dat de wireframes annotaties misten. Hoewel we ons concept mondeling goed konden toelichten, was de samenhang tussen de schermen niet direct duidelijk. Daarnaast stond op de detailpagina linksboven het label 'Home', wat voor verwarring zorgde over de functie van die pagina.
 
@@ -82,18 +82,19 @@ Er is beperkte informatie beschikbaar over de Plant.id API, maar deze staat beke
 
 Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorgingsinstructies, lijkt de Perenual Plant API de meest geschikte keuze. Deze API biedt specifieke filtermogelijkheden die aansluiten bij onze behoeften en biedt daarnaast uitgebreide informatie en afbeeldingen van planten.
 
-# Fase 2: Conceptualiseren
+## Fase 2: Conceptualiseren
 
-# Fase 2: Prototypen
+## Fase 3: Prototypen
 
 ### Wireframes 
 
-Aan de hand van de feedback van vorige week hebben Luna-Jay en ik een begin gemaakt voor de wireframes in Figma. Hierbij hebben wij gelet op het gebruik van genoeg witruimtes, margins en consistentie. Het is belangrijk dat alle margins en paddings ruim benut worden en consistent worden doorgevoerd op elke pagina en dus ook telkens even groot zijn.
-Daarnaast willen wij rekening houden met verschillende voorkeuren van gebruikers. Dit is te zien in ons wireframe voor de resultaten- en favorieten pagina. Wij geven de gebruiker hier de optie om alle favorieten onder elkaar te bekijken, waardoor de afbeeldingen bijna de hele breedte van het scherm innemen. Voor mensen die een sneller overzicht willen is er de optie om twee planten per breedte van het scherm te bekijken, dit kan handig zijn als je snel door het overzicht heen wil. Daarnaast is er voor beide opties de mogelijkheid om de plant direct aan de favorieten pagina toe te voegen en door op de afbeelding van de plant te klikken te navigeren naar de detailpagina van de plant, waar meer eigenschappen en informatie over de plant te vinden is.
+Op basis van de feedback van vorige week zijn Luna-Jay en ik gestart met de wireframes in Figma. Hierbij hebben we zorgvuldig gelet op voldoende witruimte, consistente marges en een uniforme stijl. Het is essentieel dat alle margins en paddings ruim en consequent worden toegepast op elke pagina, zodat het ontwerp overzichtelijk en gebalanceerd blijft.
 
-Bij het maken van de quiz hebben wij boven het antwoordveld een progress bar geïmplementeerd om zo visueel zichtbaar te maken hoe ver in het proces zij zich bevinden. Het is voor gebruikers namelijk vervelend om mee te delen aan een quiz die veel langer duurt dan van te voren gedacht te hebben. 
+Daarnaast hebben we rekening gehouden met verschillende gebruiksvoorkeuren, wat terug te zien is in de wireframes voor de resultaten- en favorietenpagina. Gebruikers kunnen hun favorieten op twee manieren bekijken: als een lijstweergave, waarbij de afbeeldingen bijna de volledige breedte van het scherm innemen, of als een rasterweergave met twee planten per rij voor een compacter overzicht. Deze flexibiliteit maakt het mogelijk om snel te navigeren of juist gedetailleerder te kijken. In beide weergaven kunnen gebruikers planten direct toevoegen aan hun favorieten en doorklikken naar de detailpagina, waar meer informatie en eigenschappen van de plant te vinden zijn.
 
-Hieronder zijn de wireframes die wij hebben gemaakt te vinden, Luna-Jay heeft hier later een complete wire-flow van gemaakt met annotaties voor een duidelijk overzicht van de samenhang van de schermen. Deze zijn ook te vinden in de algemene productbiografie
+Voor de quiz hebben we boven het antwoordveld een progress bar geïmplementeerd, zodat gebruikers visueel kunnen zien hoever ze in het proces zijn. Dit voorkomt frustratie over een quiz die langer duurt dan verwacht.
+
+Hieronder zijn de wireframes die we hebben ontworpen te vinden. Luna-Jay heeft hier later een volledige wireflow van gemaakt, inclusief annotaties, om de samenhang tussen de schermen duidelijk weer te geven. Deze zijn tevens terug te vinden in de algemene productbiografie.
 
 ![Account aanmaken 1](https://github.com/user-attachments/assets/ce7b31d0-8851-404c-8230-491b1a2b16ac)
 ![Detail-pagina 1](https://github.com/user-attachments/assets/fe6092f8-39d2-430f-9ffd-e1802d996f3f)
@@ -111,7 +112,7 @@ Hieronder zijn de wireframes die wij hebben gemaakt te vinden, Luna-Jay heeft hi
 
 
 
-# Fase 2: Evalueren
+## Fase 4: Evalueren
 
 
 </details>
