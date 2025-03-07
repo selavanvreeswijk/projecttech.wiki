@@ -27,9 +27,9 @@ Na het uitwerken van ons app-concept als team, hebben we de eerste wireframes op
 
 # Fase 2: Evalueren
 
-Op ons concept ontvingen wij erg positieve reacties, na het vertonen van onze wireframes ontstonden er echter wat onduidelijkheden. Zowel Berry als groep 2 waarmee wij deze week onze feedback sessie hadden mistten annotaties bij de wireframes. Daarnaast konden wij ons concept mondelings goed uitleggen echter was de samenhang in de schermen erg onduidelijk. Daarbij stond linksboven bij onze detail-pagina 'home' dit zorgde voor verwarring over de functie van die pagina. 
+Ons concept werd erg positief ontvangen, maar na het presenteren van onze wireframes kwamen enkele onduidelijkheden naar voren. Zowel Berry als groep 2, met wie we deze week een feedbacksessie hadden, gaven aan dat de wireframes annotaties misten. Hoewel we ons concept mondeling goed konden toelichten, was de samenhang tussen de schermen niet direct duidelijk. Daarnaast stond op de detailpagina linksboven het label 'Home', wat voor verwarring zorgde over de functie van die pagina.
 
-Voor volgende week gaan wij onze wireframes digitaliseren in Figma, dat zorgt direct voor een visueel strakker overzicht. Hierbij gaan wij beter nadenken over de indeling van de pagina zodat dit niet voor onduidelijkheden zorgt, wij gaan annotaties toevoegen en de wireframes gaan wij verwerken in een wire-flow, zodat de samenhang duidelijk wordt.
+Voor de volgende week gaan we onze wireframes digitaliseren in Figma, wat direct zorgt voor een strakker en overzichtelijker ontwerp. We zullen de paginaverdeling verder aanscherpen om onduidelijkheden te voorkomen, annotaties toevoegen en de wireframes verwerken in een wireflow, zodat de samenhang beter inzichtelijk wordt.
 
 </details>
 <details>
@@ -37,7 +37,9 @@ Voor volgende week gaan wij onze wireframes digitaliseren in Figma, dat zorgt di
 # Fase 1: oriënteren
 
 ### Technische analyse
-Ik ben mij gaan verdiepen in het zoeken van een goede API voor onze planten match. Bij het kiezen van een geschikte API voor onze applicatie is het belangrijk om te kijken welke functionaliteiten en filteropties we nodig hebben. Voor onze app is het essentieel dat de API foto's van diverse planten bevat, hierbij over een korte uitleg van de plant beschikt en bepaalde kenmerken over de planten kent, zodat wij deze kunnen implementeren in ons filtreersysteem. De volgende filtreer opties hebben wij gezamenlijk met het team bedacht doormiddel van een requirement list: 
+Ik ben me gaan verdiepen in het vinden van een geschikte API voor onze plantenmatch. Bij de keuze voor een API is het belangrijk om te bepalen welke functionaliteiten en filteropties we nodig hebben. Voor onze app is het essentieel dat de API afbeeldingen van planten bevat, een korte beschrijving per plant biedt en beschikt over specifieke kenmerken die we kunnen integreren in ons filtersysteem.
+
+Samen met het team hebben we, aan de hand van een requirement list, de volgende filteropties opgesteld:
 - Zonlicht
 - Normaal licht
 - Water geven
