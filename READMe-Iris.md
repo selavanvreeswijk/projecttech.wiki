@@ -34,7 +34,8 @@ Voor de volgende week gaan we onze wireframes digitaliseren in Figma, wat direct
 </details>
 <details>
 <summary>Week 4</summary>
-# Fase 1: oriënteren
+
+## Fase 1: oriënteren
 
 ### Technische analyse
 Ik ben me gaan verdiepen in het vinden van een geschikte API voor onze plantenmatch. Bij de keuze voor een API is het belangrijk om te bepalen welke functionaliteiten en filteropties we nodig hebben. Voor onze app is het essentieel dat de API afbeeldingen van planten bevat, een korte beschrijving per plant biedt en beschikt over specifieke kenmerken die we kunnen integreren in ons filtersysteem.
@@ -83,6 +84,23 @@ Er is beperkte informatie beschikbaar over de Plant.id API, maar deze staat beke
 Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorgingsinstructies, lijkt de Perenual Plant API de meest geschikte keuze. Deze API biedt specifieke filtermogelijkheden die aansluiten bij onze behoeften en biedt daarnaast uitgebreide informatie en afbeeldingen van planten.
 
 ## Fase 2: Conceptualiseren
+
+### Stijlblad
+De visuele identiteit van een app is erg belangrijk en bepaald erg de uitstraling van jouw app en bedrijf. Deze taak heb ik met liefde op mij genomen gezien dit iets is wat ik graag doe. 
+
+Ik ben begonnen met het uitzoeken van een font. Met de groep hadden wij eerder al unaniem gekozen voor een sans-serif font te gaan, hierdoor creëren wij een rustigere uitstraling. Bovendien vind ik serif fonts een luxe uitstraling geven en passen bij iets als een boutique hotel of cocktailbar, echter is de plantmatch er voor educatieve doeleinden en is een sans-serif dus gepaster.
+
+Mijn eerste combinatie aan fonts was "Hiragino Kaku Gothic" voor de titels en kopjes en "Questrial" voor de paragrafen tekst
+
+Dit in principe een mooie combinatie, echter is het "Questrial" font alleen beschikbaar in _regular_. Gezien wij hier wel flexibel in willen zijn en de mogelijkheid willen hebben om ons font aan te kunnen passen naar bijvoorbeeld _italic_ of **bold** ben ik gaan zoeken naar een ander font. 
+
+Zo ben ik gekomen op Josefin Sans, dit font heeft namelijk meer opties. De combinatie met "Hiragino Kaku Gothic" vond ik net niet mooi en wat onrustigs uitstralen. Ik ben hierom gaan experimenteren met Josefin Sans en heb deze ook toegepast voor de titels in capslock. In eerste instantie klinkt het erg schreeuwerig om titels en kopjes in capslock te schrijven, echter creëer je hierdoor juist rust gezien het maar een klein stuk tekst is en dit op deze manier wordt uitgesneden als rechthoek. Daarnaast is dit "Josefin Sans" een stuk minder bold, hierdoor zier het ontwerp er direct een stuk luchtiger uit.
+
+Ik dacht eruit te zijn gekomen, echter had ik alleen de font namen onder elkaar geplaatst, zoals te zien is in de afbeelding hierboven. Na hier een paragraaf tekst van te hebben gemaakt, werd ik een stuk minder enthousiast. Het font bevat veel zowel veel scherpe hoeken, als ronde afwerkingen. Deze tegenstelling geeft het een onrustige uitstraling.
+
+Het idee van één font gebruiken waarbij de titels in capslock geschreven zijn ben ik nog steeds voor. Ik ben hierom opzoek gegaan naar een nieuw font. Hierbij heb ik vier fonts met elkaar vergeleken: "Krub", "Kumbh Sans", "Livvic" en "Lao Sangam MN". Deze fonts zijn allemaal sans-serif, zijn duidelijk te lezen en hebben een rustige uitstraling. Uiteindelijk heb ik gekozen voor "Lao Sangam MN". De spacing tussen de letters is hier een fractie groter, wat voor meer lucht tussen de letters zorgt en dus voor meer rust. De Font-Weight is ook wat dunner, wat ik een mooie uitstraling vindt geven.
+
+
 
 ## Fase 3: Prototypen
 
