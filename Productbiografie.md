@@ -193,7 +193,7 @@ Bron: [planta](https://getplanta.com/).
 ![melkweg1](https://github.com/user-attachments/assets/397ffd26-e9f4-442c-aa2b-e10b0c875d4a)
 ![melkweg](https://github.com/user-attachments/assets/7a6cf76f-6eeb-46e1-bed0-6be38971f570)
 
-De melkweg is een plek met feesten. Op hun website kun je via een zoekbalk evenementen vinden. Deze zullen we als inspiratie gebruiken.
+De melkweg is een plek voor feesten en concerten. Op hun website kun je via een zoekbalk evenementen vinden. Deze zullen we als inspiratie gebruiken.
 
 Bron: [melkweg](https://www.melkweg.nl/nl/). 
 
