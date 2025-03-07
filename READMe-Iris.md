@@ -1,5 +1,6 @@
 <details>
 <summary>Week 3</summary>
+
 ## Fase 1: oriënteren
 
 
