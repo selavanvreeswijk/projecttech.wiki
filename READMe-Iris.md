@@ -88,6 +88,7 @@ Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorg
 ### Stijlblad
 De visuele identiteit van een app is erg belangrijk en bepaald erg de uitstraling van jouw app en bedrijf. Deze taak heb ik met liefde op mij genomen gezien dit iets is wat ik graag doe. 
 
+#### Fonts
 Ik ben begonnen met het uitzoeken van een font. Met de groep hadden wij eerder al unaniem gekozen voor een sans-serif font te gaan, hierdoor creëren wij een rustigere uitstraling. Bovendien vind ik serif fonts een luxe uitstraling geven en passen bij iets als een boutique hotel of cocktailbar, echter is de plantmatch er voor educatieve doeleinden en is een sans-serif dus gepaster.
 
 Mijn eerste combinatie aan fonts was "Hiragino Kaku Gothic" voor de titels en kopjes en "Questrial" voor de paragrafen tekst
@@ -98,7 +99,9 @@ Zo ben ik gekomen op Josefin Sans, dit font heeft namelijk meer opties. De combi
 
 Ik dacht eruit te zijn gekomen, echter had ik alleen de font namen onder elkaar geplaatst, zoals te zien is in de afbeelding hierboven. Na hier een paragraaf tekst van te hebben gemaakt, werd ik een stuk minder enthousiast. Het font bevat veel zowel veel scherpe hoeken, als ronde afwerkingen. Deze tegenstelling geeft het een onrustige uitstraling.
 
-Het idee van één font gebruiken waarbij de titels in capslock geschreven zijn ben ik nog steeds voor. Ik ben hierom opzoek gegaan naar een nieuw font. Hierbij heb ik vier fonts met elkaar vergeleken: "Krub", "Kumbh Sans", "Livvic" en "Lao Sangam MN". Deze fonts zijn allemaal sans-serif, zijn duidelijk te lezen en hebben een rustige uitstraling. Uiteindelijk heb ik gekozen voor "Lao Sangam MN". De spacing tussen de letters is hier een fractie groter, wat voor meer lucht tussen de letters zorgt en dus voor meer rust. De Font-Weight is ook wat dunner, wat ik een mooie uitstraling vindt geven.
+Het idee van één font gebruiken waarbij de titels in capslock geschreven zijn ben ik nog steeds voor. Ik ben hierom opzoek gegaan naar een nieuw font. Hierbij heb ik vier fonts met elkaar vergeleken: "Krub", "Kumbh Sans", "Livvic" en "Lao Sangam MN". Deze fonts zijn allemaal sans-serif, zijn duidelijk te lezen en hebben een rustige uitstraling. Uiteindelijk heb ik gekozen voor "Lao Sangam MN". De spacing tussen de letters is hier een fractie groter, wat voor meer lucht tussen de letters zorgt en dus voor meer rust. De Font-Weight is ook wat dunner, wat ik een mooie uitstraling vind geven. Deze was wederom niet flexibel toepasbaar in _italic_ of **bold**
+
+Ik ben gaan zoeken naar een font dat over deze zelfde eigenschappen beschikt. Het font Montserrat is uiteindelijk de winnaar. Het font-weight is aan te passen, het geeft een rustige uitstraling en de kerning is net wat groter dan bij de meeste fonts, wat zorgt voor meer ruimte en dus rust.
 
 
 
