@@ -1,6 +1,6 @@
 <details>
 <summary>Week 1</summary>
-##Fase 1: oriënteren
+## Fase 1: oriënteren
 #### Jobstories
 
 Voor het genereren van ideeën voor functies binnen onze app hebben wij allemaal individueel Jobstories gemaakt. Met het team hebben wij hier later unaniem de vijf belangrijkste voor uitgekozen en verwerkt in de gezamelijke productbiografie. Dit zijn mijn Jobstories: 
