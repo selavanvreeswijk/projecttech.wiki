@@ -16,9 +16,11 @@ Product- en procesverslag van de week toelichten
 
 # Inleiding 
 
-# Week 3
+<details><summary>Week 3</summary>
 
-## Oriënteren en conceptualiseren
+## Week 3
+
+### Oriënteren en conceptualiseren
 In de fase oriënteren en conceptualiseren heb ik het volgende gedaan:
 - Document qua inhoud correct maken en met markdown leren werken. De drop-downs & een to-do lijst zijn een verademing! 
 - Onderzoek naar concurrentie en hoe we die willen implementeren in ons ontwerp 
@@ -35,6 +37,10 @@ Mijn job stories:
  5. **Wanneer ik** een nieuwe plant heb, **wil ik** weten hoe ik vaak ik die moet verpotten, **zodat** hij in leven blijft.
 
 Verder hebben we alle opdrachten samen gemaakt en vooral aan het oriënteren en conceptualiseren gewerkt. 
+
+</details>
+
+<details><summary>Week 4</summary>
 
 ## Week 4
 Deze week heb ik wederom veel aan de opbouw van onze wiki gewerkt en veel gewerkt aan het oriënteren en conceptualiseren.
@@ -60,17 +66,27 @@ Bij het vinden van de juiste API heb ik kort onderzoek gedaan naar API's die bij
 - Plant.id API (voor AI ondersteuning met foto's)
 - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
-##### Codeer afspraken en pull requests
+Mijn groepje heeft dit onderdeel van de technische analyse hierna verder uitgewerkt. 
 
+##### Codeer afspraken en pull requests
+Samen met het hele team hebben we codeer afspraken en pull requests opgesteld. Ik heb hier een voorbeeld voor gemaakt, deze hebben ze goedgekeurd en deze heb ik daarna in onze wiki verwerkt. 
 
 ##### Concurrentie analyse 
+Voor de concurrentie analyse heb ik drie onderdelen concurrenten gevonden die een zelfde soort concept hebben of elementen in de website hebben die wij meenemen in ons concept. 
 
+##### Onze conceptnaam
+Voor onze conceptnaam heb ik na overleg met mijn groepje verschillende mogelijkheden onderzocht en uitgewerkt. Hierna kozen we unaniem de naam PlantMatch.
 
-#### Onze conceptnaam
+##### User Persona
+Voor het user persona heb ik Simone de Boer gemaakt. Ik heb gekozen voor haar specifieke kenmerken als Grafisch Ontwerper, twee honden en woonachtig in Amsterdam omdat dat bij ons aansluit. De leeftijd heb ik open gelaten, omdat iedereen van elke leeftijd met onze app aan de haal zou kunnen.
 
+##### Storyboard
+Ik heb het storyboard gemaakt. Hierbij heb ik ervoor gekozen om het hele proces van een potentiële gebruiker visueel vast te leggen, zodat het een correcte weergave is van hoe gebruikers bij onze app komen en hem kunnen gebruiken. 
 
-#### Storyboard
+</details>
 
+<details><summary>Week 5</summary>
 
-#### User Persona
+## Week 5
 
+</details>
