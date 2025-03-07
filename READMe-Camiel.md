@@ -13,3 +13,9 @@
 
 5. **Wanneer** ik een mooie plant zoek die past bij mijn interieur, **wil ik** kunnen filteren op kleur en vorm van de bladeren, **zodat ik** een plant kan kiezen die bij mijn woonstijl past
 
+### Week 4
+
+In week 4 heb ik aan verschillende dingen gewerkt, waaronder de requirementslist aanvullen en daarbij de MoScOw maken, zodat we alle functies overzichtelijk kunnen rangschikken en daarnaast heb ik wat fontjes bij elkaar gezocht waar wij uiteindelijk het een keuze uit hebben gemaakt.
+
+Ook heb ik mij in wat meer dingen verdiept, zoals correct gebruiken van markdown, want dat maakt het net allemaal wat makkelijker. Ook heb ik naderhand de les op maandag mij verdiept in loading states, daarmee geexperimenteert in visual studio code en info verzamelt van alle de mogelijkheden met zo een loading state qua uiterlijk en kwam daar achter .lottie bestanden. Met die kennis heb ik geexpermienteerd met het zelf maken van zo een lottie animatie en die dan implementeren in een website.
+
