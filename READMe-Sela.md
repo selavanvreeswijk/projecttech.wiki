@@ -80,6 +80,7 @@ Voor de concurrentie analyse heb ik drie onderdelen concurrenten gevonden die ee
 Voor onze conceptnaam heb ik na overleg met mijn groepje verschillende mogelijkheden onderzocht en uitgewerkt. Hierna kozen we unaniem de naam PlantMatch.
 
 ##### User Persona
+![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
 Voor het user persona heb ik Simone de Boer gemaakt. Ik heb gekozen voor haar specifieke kenmerken als Grafisch Ontwerper, twee honden en woonachtig in Amsterdam omdat dat bij ons aansluit. De leeftijd heb ik open gelaten, omdat iedereen van elke leeftijd met onze app aan de haal zou kunnen.
 
 ##### Storyboard
