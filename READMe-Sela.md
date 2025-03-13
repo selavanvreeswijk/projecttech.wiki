@@ -77,6 +77,7 @@ Samen met het hele team hebben we codeer afspraken en pull requests opgesteld. I
 Voor de concurrentie analyse heb ik drie onderdelen concurrenten gevonden die een zelfde soort concept hebben of elementen in de website hebben die wij meenemen in ons concept. 
 
 ##### Onze conceptnaam
+![Untitled - Frame 1](https://github.com/user-attachments/assets/fe4cdf8f-e2bd-4d42-a029-2d50da48b917)
 Voor onze conceptnaam heb ik na overleg met mijn groepje verschillende mogelijkheden onderzocht en uitgewerkt. Hierna kozen we unaniem de naam PlantMatch.
 
 ##### User Persona
@@ -84,6 +85,7 @@ Voor onze conceptnaam heb ik na overleg met mijn groepje verschillende mogelijkh
 Voor het user persona heb ik Simone de Boer gemaakt. Ik heb gekozen voor haar specifieke kenmerken als Grafisch Ontwerper, twee honden en woonachtig in Amsterdam omdat dat bij ons aansluit. De leeftijd heb ik open gelaten, omdat iedereen van elke leeftijd met onze app aan de haal zou kunnen.
 
 ##### Storyboard
+![storyboard](https://github.com/user-attachments/assets/a4747819-87e7-405d-a446-5203e01a8552)
 Ik heb het storyboard gemaakt. Hierbij heb ik ervoor gekozen om het hele proces van een potentiële gebruiker visueel vast te leggen, zodat het een correcte weergave is van hoe gebruikers bij onze app komen en hem kunnen gebruiken. 
 
 </details>
