@@ -6,7 +6,6 @@
 
 # Fase 1: Oriënteren
 ## Gebruikersbelangen​
-_Diepgaand en uitgebreid onderzoek inclusief kwalitatieve en kwantitatieve methoden, gedetailleerd rapport met alle wensen en behoeften van de gebruikers._
 
 ### Vereisten
 - Matching website
