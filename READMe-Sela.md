@@ -91,4 +91,14 @@ Ik heb het storyboard gemaakt. Hierbij heb ik ervoor gekozen om het hele proces 
 
 ## Week 5
 
+### Product 
+#### Wat heb ik onderzocht?
+- localhost goed laten werken
+
+#### Waarmee heb ik geëxperimenteerd?
+- header en footer
+
+### Proces
+#### Welke keuzes heb ik gemaakt en waarom? 
+
 </details>
