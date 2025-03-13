@@ -1,18 +1,5 @@
 ## To do
-- [x] Concept bedenken
-- [x] Feedback verwerken 28/02
-- [ ] Fase 1: Technische analyse (Luna & Iris)
-- [x] Fase 2: Storyboard (Sela)
-- [x] Fase 2: Wireframes (Luna & Iris)
-- [x] Fase 2: Wireflow (Luna & Iris)
-- [x] Kwalitatieve en kwantitatieve methoden voor de gebruikersbelangen
 - [ ] Fase 2: Stijlgids 
-- [x] Fase 2: Moscow methode na requirements list (Camiel)
-- [x] Codeer afspraken maken en verwerken
-- [x] Github pull request afspraken maken en verwerken 
-- [x] Fase 1: Interviews 
-- [x] Fase 1: Persona maken 
-- [x] Fase 1: Concurrentie analyse 
 
 <details>
 <summary>Fase 1: Oriënteren</summary>
