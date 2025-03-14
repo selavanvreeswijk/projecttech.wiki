@@ -106,8 +106,17 @@ Uiteindelijk koos ik voor Montserrat. Dit font heeft een aanpasbare font-weight,
 
 
 ### kleuren
-Vervolgens ben ik mij gaan verdiepen in de kleuren. Al snel zijn wij tot de kleuren groen en beige gekomen, gezien dit natuurlijk toepasselijk is voor planten. Hier heb je natuurlijk erg veel variatie in, dit ben ik gaan uitzoeken. Ik heb veel kleuren met elkaar vergeleken en toegepast in een gradient om zo een minder vlak beeldscherm te krijgen. Tijdens het maken van de Hi-Fi schermen in Figma, pastten enkele kleuren helemaal niet en andere juist wel. Hier zijn nog wat aanpassing aan gekomen voor het stijlblad. Bij het kiezen van de kleuren heb ik gelet op niet te felle kleuren en kleuren die samen een groot contrast hebben om zo de aan de toegankelijkheidseisen te voldoen. 
+Daarna verdiepte ik me in de kleuren. Groen en beige waren al snel een logische keuze, omdat ze perfect aansluiten bij het thema planten. Binnen deze kleuren zijn talloze variaties mogelijk, dus ik onderzocht welke tinten het beste werkten.
+
+Om meer diepte te creëren, experimenteerde ik met gradients in plaats van vlakke kleuren. Tijdens het ontwerpen van de Hi-Fi schermen in Figma bleek dat sommige kleuren niet goed pasten, terwijl andere juist verrassend goed werkten. Dit leidde tot enkele aanpassingen in het stijlblad.
+
+Bij de uiteindelijke selectie hield ik rekening met toegankelijke contrastverhoudingen en koos ik voor zachte, niet te felle kleuren die goed samenwerkten zonder de leesbaarheid te verminderen.
 <img width="782" alt="Screenshot 2025-03-14 at 11 57 16" src="https://github.com/user-attachments/assets/c35713ea-2fc1-4305-9d91-494297cf7441" />
+
+### Logo
+Voor het creëren van het logo, wilde ik iets abstracts maken waar tegelijkertijd wel duidelijk van is wat er staat. Het liefst wilde ik er ook iets van een plant in verwerken. Ik ben begonnen met het maken van een logo met de letters 'p' en 'm', van plant match.
+
+### Uiteindelijke stijlblad
 
 
 
