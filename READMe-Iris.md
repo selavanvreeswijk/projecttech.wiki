@@ -89,19 +89,16 @@ Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorg
 De visuele identiteit van een app is erg belangrijk en bepaald erg de uitstraling van jouw app en bedrijf. Deze taak heb ik met liefde op mij genomen gezien dit iets is wat ik graag doe. 
 
 #### Fonts
-Ik ben begonnen met het uitzoeken van een font. Met de groep hadden wij eerder al unaniem gekozen voor een sans-serif font te gaan, hierdoor creëren wij een rustigere uitstraling. Bovendien vind ik serif fonts een luxe uitstraling geven en passen bij iets als een boutique hotel of cocktailbar, echter is de plantmatch er voor educatieve doeleinden en is een sans-serif dus gepaster.
+Ik begon met het kiezen van een sans-serif font om een rustige uitstraling te creëren, passend bij de educatieve insteek van de Plantmatch. Mijn eerste combinatie, Hiragino Kaku Gothic voor titels en Questrial voor tekst, viel af omdat Questrial alleen in regular beschikbaar was.
 
-Mijn eerste combinatie aan fonts was "Hiragino Kaku Gothic" voor de titels en kopjes en "Questrial" voor de paragrafen tekst
+Daarna probeerde ik Josefin Sans, waarmee ik titels in capslock schreef om een strakke, rechthoekige vorm te creëren. Hoewel dit aanvankelijk luchtiger oogde, bleek het font te veel scherpe en ronde vormen te combineren, wat onrustig aanvoelde.
 
-Dit in principe een mooie combinatie, echter is het "Questrial" font alleen beschikbaar in _regular_. Gezien wij hier wel flexibel in willen zijn en de mogelijkheid willen hebben om ons font aan te kunnen passen naar bijvoorbeeld _italic_ of **bold** ben ik gaan zoeken naar een ander font. 
+Op zoek naar een beter alternatief vergeleek ik Krub, Kumbh Sans, Livvic en Lao Sangam MN. Lao Sangam MN sprong eruit door de grotere letterspacing en dunne font-weight, maar bood geen flexibiliteit in italic of bold.
 
-Zo ben ik gekomen op Josefin Sans, dit font heeft namelijk meer opties. De combinatie met "Hiragino Kaku Gothic" vond ik net niet mooi en wat onrustigs uitstralen. Ik ben hierom gaan experimenteren met Josefin Sans en heb deze ook toegepast voor de titels in capslock. In eerste instantie klinkt het erg schreeuwerig om titels en kopjes in capslock te schrijven, echter creëer je hierdoor juist rust gezien het maar een klein stuk tekst is en dit op deze manier wordt uitgesneden als rechthoek. Daarnaast is dit "Josefin Sans" een stuk minder bold, hierdoor zier het ontwerp er direct een stuk luchtiger uit.
+Uiteindelijk koos ik voor Montserrat. Dit font heeft een aanpasbare font-weight, een open uitstraling en een iets grotere kerning dan gemiddeld, wat zorgt voor extra rust en balans in het ontwerp.
 
-Ik dacht eruit te zijn gekomen, echter had ik alleen de font namen onder elkaar geplaatst, zoals te zien is in de afbeelding hierboven. Na hier een paragraaf tekst van te hebben gemaakt, werd ik een stuk minder enthousiast. Het font bevat veel zowel veel scherpe hoeken, als ronde afwerkingen. Deze tegenstelling geeft het een onrustige uitstraling.
 
-Het idee van één font gebruiken waarbij de titels in capslock geschreven zijn ben ik nog steeds voor. Ik ben hierom opzoek gegaan naar een nieuw font. Hierbij heb ik vier fonts met elkaar vergeleken: "Krub", "Kumbh Sans", "Livvic" en "Lao Sangam MN". Deze fonts zijn allemaal sans-serif, zijn duidelijk te lezen en hebben een rustige uitstraling. Uiteindelijk heb ik gekozen voor "Lao Sangam MN". De spacing tussen de letters is hier een fractie groter, wat voor meer lucht tussen de letters zorgt en dus voor meer rust. De Font-Weight is ook wat dunner, wat ik een mooie uitstraling vind geven. Deze was wederom niet flexibel toepasbaar in _italic_ of **bold**
-
-Ik ben gaan zoeken naar een font dat over deze zelfde eigenschappen beschikt. Het font Montserrat is uiteindelijk de winnaar. Het font-weight is aan te passen, het geeft een rustige uitstraling en de kerning is net wat groter dan bij de meeste fonts, wat zorgt voor meer ruimte en dus rust.
+<img width="443" alt="Screenshot 2025-03-14 at 11 47 14" src="https://github.com/user-attachments/assets/62c90c2c-844a-4bba-947f-090c90ec0c5a" />
 
 
 
