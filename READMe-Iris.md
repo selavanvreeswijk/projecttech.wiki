@@ -155,7 +155,7 @@ Hieronder zijn de wireframes die we hebben ontworpen te vinden. Luna-Jay heeft h
 
 Na het uitwerken van de wireframes en het stijldocument heb ik deze omgezet naar een Hi-Fi versie. Binnen de groep waren we het er unaniem over eens om eerst een gedetailleerd ontwerp in Figma te maken voordat we beginnen met coderen. Dit voorkomt dat we tijdens het ontwikkelen nog veel designkeuzes moeten maken, waardoor we ons later volledig kunnen richten op de technische implementatie. 
 
-
+<img width="885" alt="Screenshot 2025-03-14 at 12 43 28" src="https://github.com/user-attachments/assets/6d6b7e49-bf81-4586-bcb2-08cd7f97da7d" />
 
 
 
