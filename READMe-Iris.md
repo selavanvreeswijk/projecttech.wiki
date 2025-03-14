@@ -88,6 +88,10 @@ Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorg
 ### Stijlblad
 De visuele identiteit van een app is erg belangrijk en bepaald erg de uitstraling van jouw app en bedrijf. Deze taak heb ik met liefde op mij genomen gezien dit iets is wat ik graag doe. 
 
+### Mood board
+Voor het creëren van het stijlblad ben ik begonnen met het verzamelen van inspiratie dat passend is bij ons concept. 
+<img width="488" alt="Screenshot 2025-03-14 at 11 57 03" src="https://github.com/user-attachments/assets/7fb1c2e8-43b9-40bf-8811-42df0364224e" />
+
 #### Fonts
 Ik begon met het kiezen van een sans-serif font om een rustige uitstraling te creëren, passend bij de educatieve insteek van de Plantmatch. Mijn eerste combinatie, Hiragino Kaku Gothic voor titels en Questrial voor tekst, viel af omdat Questrial alleen in regular beschikbaar was.
 
@@ -99,6 +103,11 @@ Uiteindelijk koos ik voor Montserrat. Dit font heeft een aanpasbare font-weight,
 
 
 <img width="443" alt="Screenshot 2025-03-14 at 11 47 14" src="https://github.com/user-attachments/assets/62c90c2c-844a-4bba-947f-090c90ec0c5a" />
+
+
+### kleuren
+Vervolgens ben ik mij gaan verdiepen in de kleuren. Al snel zijn wij tot de kleuren groen en beige gekomen, gezien dit natuurlijk toepasselijk is voor planten. Hier heb je natuurlijk erg veel variatie in, dit ben ik gaan uitzoeken. Ik heb veel kleuren met elkaar vergeleken en toegepast in een gradient om zo een minder vlak beeldscherm te krijgen. Tijdens het maken van de Hi-Fi schermen in Figma, pastten enkele kleuren helemaal niet en andere juist wel. Hier zijn nog wat aanpassing aan gekomen voor het stijlblad. Bij het kiezen van de kleuren heb ik gelet op niet te felle kleuren en kleuren die samen een groot contrast hebben om zo de aan de toegankelijkheidseisen te voldoen. 
+<img width="782" alt="Screenshot 2025-03-14 at 11 57 16" src="https://github.com/user-attachments/assets/c35713ea-2fc1-4305-9d91-494297cf7441" />
 
 
 
