@@ -114,9 +114,17 @@ Bij de uiteindelijke selectie hield ik rekening met toegankelijke contrastverhou
 <img width="782" alt="Screenshot 2025-03-14 at 11 57 16" src="https://github.com/user-attachments/assets/c35713ea-2fc1-4305-9d91-494297cf7441" />
 
 ### Logo
-Voor het creëren van het logo, wilde ik iets abstracts maken waar tegelijkertijd wel duidelijk van is wat er staat. Het liefst wilde ik er ook iets van een plant in verwerken. Ik ben begonnen met het maken van een logo met de letters 'p' en 'm', van plant match.
+Voor het logo wilde ik een abstract ontwerp dat tegelijkertijd helder en herkenbaar bleef. Daarnaast wilde ik subtiel een plant verwerken in het design.
+
+Ik begon met de letters ‘P’ en ‘M’ van Plant Match als basis en experimenteerde met verschillende vormen. Door meerdere iteraties verfijnde ik het ontwerp steeds verder, totdat ik uiteindelijk een subtiele plantvorm in de ‘P’ wist te integreren. Dit zorgde voor een vloeiend logo dat zowel de naam als de essentie van het concept weerspiegelt.
+
+<img width="435" alt="Screenshot 2025-03-14 at 12 18 17" src="https://github.com/user-attachments/assets/871d5f1d-68f3-440f-85f1-6588408df866" />
+<img width="508" alt="Screenshot 2025-03-14 at 12 16 35" src="https://github.com/user-attachments/assets/d6450cf9-e5b3-454c-90e4-4dac86162f52" />
+
 
 ### Uiteindelijke stijlblad
+<img width="837" alt="Screenshot 2025-03-14 at 12 16 25" src="https://github.com/user-attachments/assets/3dd6ed1f-4428-4629-9507-3a42fdf349c9" />
+
 
 
 
