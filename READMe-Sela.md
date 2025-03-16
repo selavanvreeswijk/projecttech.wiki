@@ -96,12 +96,27 @@ Ik heb het storyboard gemaakt. Hierbij heb ik ervoor gekozen om het hele proces 
 
 ### Product 
 #### Wat heb ik onderzocht?
-- localhost goed laten werken
+- Localhost goed laten werken
+<img width="1512" alt="Screenshot 2025-03-16 at 16 49 57" src="https://github.com/user-attachments/assets/2a1984fc-e992-4cb0-8a54-3a3ccd230c64" />
+Het duurde even voordat localhost bij mij weer werkte zoals in de lesopdracht. Wanneer ik die opdracht wederom volgde, lukte het maar niet om het in mijn url te krijgen. Hier heb ik veel tijd aan besteed omdat dit mij verkeerd was geadviseerd. Ga ik nog even navragen. 
+
+- De juiste bestandsstructuur aanmaken
+<img width="190" alt="Screenshot 2025-03-16 at 16 54 12" src="https://github.com/user-attachments/assets/ba5b9846-c906-498f-a139-dc495ffe0aa1" />
+Hierbij heb ik ook de juiste bestandsstructuur aangemaakt, die die we eerst hadden klopte niet. Nu kunnen mijn partials zichtbaar zijn op de index pagina.
+
+- De syntax van EJS bestanden importeren
+<img width="1512" alt="Screenshot 2025-03-16 at 16 55 13" src="https://github.com/user-attachments/assets/ba9d9928-7d1e-424d-90c0-68d4d1c4f800" />
+<img width="1096" alt="Screenshot 2025-03-16 at 16 55 59" src="https://github.com/user-attachments/assets/61b42879-3c51-4a9c-88ff-92b59d2e2c52" />
+En uiteindelijk heb ik met de juiste syntax mijn gemaakte header en footer live kunnen krijgen op de homepagina. Deze moeten wel nog aangepast worden maar het is een begin! 
 
 #### Waarmee heb ik geëxperimenteerd?
-- header en footer
+- De header en footer maken
+<img width="739" alt="Screenshot 2025-03-16 at 17 04 57" src="https://github.com/user-attachments/assets/cfcc541b-901c-4daa-b3af-abde82760b96" />
+<img width="766" alt="Screenshot 2025-03-16 at 17 04 39" src="https://github.com/user-attachments/assets/7e169aaf-9a89-4ff3-a2b1-93e69a3567b6" />
+Ik heb een begin gemaakt aan de header en de footer. Hierbij wilde ik eerst het online zetten en daarna de styles veranderen. Het online zetten duurde uiteindelijk iets langer dan ik dacht. 
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
+Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost en de mappen. Hierom kan ik zodra dat werkt naar behoren goed doorwerken en individuele items aanpassen voor de website om echt te beginnen met de Front End.
 
 </details>
