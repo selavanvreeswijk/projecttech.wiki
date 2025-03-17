@@ -160,6 +160,8 @@ Na het uitwerken van de wireframes en het stijldocument heb ik deze omgezet naar
 
 
 ## Fase 4: Evalueren
+- visuele weergave van de detail pagina, wellicht iconen
+- De lijst kan korter
 
 
 </details>
