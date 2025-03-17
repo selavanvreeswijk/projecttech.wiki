@@ -120,3 +120,19 @@ Ik heb een begin gemaakt aan de header en de footer. Hierbij wilde ik eerst het 
 Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost en de mappen. Hierom kan ik zodra dat werkt naar behoren goed doorwerken en individuele items aanpassen voor de website om echt te beginnen met de Front End.
 
 </details>
+
+<details><summary>Week 6</summary>
+
+### Product 
+#### Wat heb ik onderzocht?
+<img width="324" alt="Screenshot 2025-03-17 at 16 24 49" src="https://github.com/user-attachments/assets/32b6a1d7-84f1-4486-997a-8fb68c14d744" />
+- header toegevoegd en gepositioneerd
+
+
+#### Waarmee heb ik geëxperimenteerd?
+
+### Proces
+#### Welke keuzes heb ik gemaakt en waarom? 
+
+
+</details>
