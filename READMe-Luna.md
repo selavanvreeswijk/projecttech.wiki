@@ -28,3 +28,8 @@ In week 5 ben ik geheel bezig geweest met API's. Daarbij heb ik eerst de Perenua
 Gelukkig was ik er een tegengekomen op Reddit die alleen over huisplanten gaat en precies de informatie heeft die we nodig hebben, én hij kost maar 3 dollar per maand. Helaas hebben we een creditcard nodig om deze API te gebruiken en deze hadden we niet bij de hand. Dus heb ik voor de rest de voorbereidingen voor de API gedaan.
 
 Verder hebben we ook uitgevogeld hoe Github in een team precies werkt. We begonnen met in teamverband werken via Github Desktop, maar nadat we erachter kwamen (en te horen kregen) dat dit niet de beste manier was om ermee te werken, hebben we het via VSCode gedaan. Dat was nog een heel gepuzzel, omdat ik niet meteen begreep hoe ik op mijn VSCode kon laten verbinden met Github, maar het is uiteindelijk wel gelukt! Daarnaast zijn we bezig geweest met de branches en regels aanmaken voor pull requests en merging.
+
+# Week 6
+VRAGEN:
+Moet er een 'description' bij de planten?
+Moeten het alle planten zijn of de 100 meest voorkomende bijv.
