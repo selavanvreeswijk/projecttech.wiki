@@ -129,6 +129,7 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 
 - header toegevoegd en gepositioneerd
 <img width="319" alt="Screenshot 2025-03-20 at 14 14 44" src="https://github.com/user-attachments/assets/f940e108-381a-4636-a0d1-853dae333117" />
+
 - footer toegevoegd en de juiste afmetingen gegeven
 
 #### Waarmee heb ik geëxperimenteerd?
