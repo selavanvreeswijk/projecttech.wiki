@@ -126,8 +126,10 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 ### Product 
 #### Wat heb ik onderzocht?
 <img width="324" alt="Screenshot 2025-03-17 at 16 24 49" src="https://github.com/user-attachments/assets/32b6a1d7-84f1-4486-997a-8fb68c14d744" />
-- header toegevoegd en gepositioneerd
 
+- header toegevoegd en gepositioneerd
+<img width="319" alt="Screenshot 2025-03-20 at 14 14 44" src="https://github.com/user-attachments/assets/f940e108-381a-4636-a0d1-853dae333117" />
+- footer toegevoegd en de juiste afmetingen gegeven
 
 #### Waarmee heb ik geëxperimenteerd?
 
