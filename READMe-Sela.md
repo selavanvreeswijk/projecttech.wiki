@@ -135,6 +135,12 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 ![Screenshot 2025-03-22 at 16 13 19 (2)](https://github.com/user-attachments/assets/4d9e126b-7754-42e0-a6c4-d1647f5f4796)
 - Favicon toegevoegd aan elke pagina.
 
+![Screenshot 2025-03-22 at 17 55 48 (2)](https://github.com/user-attachments/assets/f99f9e9f-ee78-44fc-a8c0-379edd269d48)
+- Registreren pagina gefrontend
+
+![Screenshot 2025-03-22 at 17 56 20 (2)](https://github.com/user-attachments/assets/0997df71-dcf3-46b8-8169-8f55cff92983)
+- Log-in pagina gefrontend
+
 #### Waarmee heb ik geëxperimenteerd?
 
 ### Proces
