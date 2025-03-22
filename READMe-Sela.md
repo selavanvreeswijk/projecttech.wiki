@@ -133,7 +133,7 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 - footer toegevoegd en de juiste afmetingen gegeven
 
 ![Screenshot 2025-03-22 at 16 13 19 (2)](https://github.com/user-attachments/assets/4d9e126b-7754-42e0-a6c4-d1647f5f4796)
-- Favicon toegevoegd. 
+- Favicon toegevoegd aan elke pagina.
 
 #### Waarmee heb ik geëxperimenteerd?
 
