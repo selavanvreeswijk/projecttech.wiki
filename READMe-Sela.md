@@ -130,10 +130,10 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 - header toegevoegd en gepositioneerd
 <img width="319" alt="Screenshot 2025-03-20 at 14 14 44" src="https://github.com/user-attachments/assets/f940e108-381a-4636-a0d1-853dae333117" />
 
-- footer toegevoegd en de juiste afmetingen gegeven
+- Footer toegevoegd en de juiste afmetingen gegeven
 
 ![Screenshot 2025-03-22 at 16 13 19 (2)](https://github.com/user-attachments/assets/4d9e126b-7754-42e0-a6c4-d1647f5f4796)
-- Favicon toegevoegd aan elke pagina.
+- Favicon toegevoegd aan elke pagina
 
 ![Screenshot 2025-03-22 at 17 55 48 (2)](https://github.com/user-attachments/assets/f99f9e9f-ee78-44fc-a8c0-379edd269d48)
 - Registreren pagina gefrontend
@@ -142,9 +142,14 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 - Log-in pagina gefrontend
 
 #### Waarmee heb ik geëxperimenteerd?
+<img width="704" alt="Screenshot 2025-03-23 at 14 00 04" src="https://github.com/user-attachments/assets/0cdb8ce8-60c9-4afb-8154-399502ea1066" />
+![Screenshot 2025-03-23 at 13 55 25 (2)](https://github.com/user-attachments/assets/cd239c1a-fc93-4846-8347-56419cda5bb9)
+![Screenshot 2025-03-23 at 13 55 32 (2)](https://github.com/user-attachments/assets/309f6444-4b60-4af3-aefb-1e575ee714eb)
+
+Ik ben momenteel vooral aan het experimenteren met het maken van de quiz. Ik ben bijvoorbeeld aan het kijken welke soort input-velden goed passen bij ons concept, of welke soort vragen.
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
-
+Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API te koppelen. Na twee dagen hiermee te stoeien, heb ik dit losgelaten en overgedragen aan de backend. 
 
 </details>
