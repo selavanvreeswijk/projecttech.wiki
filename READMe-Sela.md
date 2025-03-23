@@ -127,7 +127,7 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 #### Wat heb ik onderzocht?
 <img width="324" alt="Screenshot 2025-03-17 at 16 24 49" src="https://github.com/user-attachments/assets/32b6a1d7-84f1-4486-997a-8fb68c14d744" />
 
-- header toegevoegd en gepositioneerd
+- Header toegevoegd en gepositioneerd
 <img width="319" alt="Screenshot 2025-03-20 at 14 14 44" src="https://github.com/user-attachments/assets/f940e108-381a-4636-a0d1-853dae333117" />
 
 - Footer toegevoegd en de juiste afmetingen gegeven
@@ -143,10 +143,13 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 
 #### Waarmee heb ik geëxperimenteerd?
 <img width="704" alt="Screenshot 2025-03-23 at 14 00 04" src="https://github.com/user-attachments/assets/0cdb8ce8-60c9-4afb-8154-399502ea1066" />
+
 ![Screenshot 2025-03-23 at 13 55 25 (2)](https://github.com/user-attachments/assets/cd239c1a-fc93-4846-8347-56419cda5bb9)
 ![Screenshot 2025-03-23 at 13 55 32 (2)](https://github.com/user-attachments/assets/309f6444-4b60-4af3-aefb-1e575ee714eb)
 
 Ik ben momenteel vooral aan het experimenteren met het maken van de quiz. Ik ben bijvoorbeeld aan het kijken welke soort input-velden goed passen bij ons concept, of welke soort vragen.
+
+Ook voor de favicon, was het nu nodig om een ico-bestand te importeren om het te laten werken. Bij voorgaande projecten lukte het me met een png, nu moest de afbeelding geconvert worden. 
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
