@@ -69,10 +69,14 @@ Ik heb voor mijn groepsgenootjes neergezet hoe je de API aan moet roepen in een 
 
 
 VRAGEN voor feedback:
+
 **Moet er een 'description' bij de planten?**
+
 Nee, want is zonde van de tijd om dat nog zelf erbij te schrijven.
 
+
 **Moeten het alle planten zijn of bijv. de 100 meest voorkomende?**
+
 Rond de 255 zijn niet zo veel, ik zou het gewoon zo laten.
 
 # Week 7
