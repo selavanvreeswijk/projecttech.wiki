@@ -188,7 +188,9 @@ Vervolgens heb ik een sorteerbutton geïmplementeerd en deze gestyled met CSS. D
 <img width="124" alt="Screenshot 2025-03-24 at 11 29 45" src="https://github.com/user-attachments/assets/e8e34140-3e77-4bd5-ac61-83098820d878" />
 
 Dit is nu hoe deze pagina's eruit zien:
+
 <img width="320" alt="Screenshot 2025-03-24 at 12 11 39" src="https://github.com/user-attachments/assets/d9436a71-d0b2-41dd-a662-3bb2c766a09f" />
+
 <img width="320" alt="Screenshot 2025-03-24 at 12 12 00" src="https://github.com/user-attachments/assets/cf6d063a-b0ba-462c-a013-6c9e408afe08" />
 
 
