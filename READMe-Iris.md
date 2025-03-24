@@ -171,17 +171,19 @@ Na het uitwerken van de wireframes en het stijldocument heb ik deze omgezet naar
 <details>
 <summary>Week 6</summary>
 </details>
-Deze week ben ik bezig geweest met het maken van de resultaten en favorieten pagina. Gezien wij bedacht hadden dat we de gebruiker de optie willen geven om de planten die te zien zijn op deze pagina in een lijst of een grid weer te geven. Hiervoor ben ik mij gaan verdiepen in listJS. De radio buttons die gebruikt worden heb ik op display:none gezet, deze heb ik vervolgens helemaal zelf gestyled volgens ons Figma bestand. 
+Deze week heb ik gewerkt aan de resultaten- en favorietenpagina. Aangezien we besloten hadden de gebruiker de keuze te geven om de planten op deze pagina in een lijst- of gridweergave te tonen, ben ik me gaan verdiepen in ListJS. De standaard radio buttons heb ik verborgen met display: none en daarna volledig gestyled volgens het Figma-ontwerp.
+
 <img width="78" alt="Screenshot 2025-03-24 at 11 26 55" src="https://github.com/user-attachments/assets/d791a335-675c-465e-8b09-329d0f4b2056" />
 
-De basis van het EJS bestand bestaat uit een ul met li's waarin de cards partials zitten. Deze partials heb ik gestyled, nadat de back-end de API had connect heb ik deze deels aangepast zodat de afbeeldingen uit de API goed in de template passen.
+Het EJS-bestand is opgebouwd uit een <ul> met <li>-elementen, waarin de card-partials zijn opgenomen. Deze partials heb ik gestyled volgens ons Figma-ontwerp. Nadat de back-end de API had gekoppeld, heb ik de partials aangepast zodat de afbeeldingen uit de API correct in de template passen.
 <img width="416" alt="Screenshot 2025-03-24 at 11 27 42" src="https://github.com/user-attachments/assets/03e4b688-c386-45a6-9557-594276cda6e3" />
 
 
 Vervolgens heb ik de radio-buttons voor het kiezen van een list-view of grid-view aan de praat gekregen met javascript.
 <img width="515" alt="Screenshot 2025-03-24 at 11 26 19" src="https://github.com/user-attachments/assets/5c3e576a-ed3a-4711-a86e-e2127f2849fe" />
 
-Daarna heb ik een sorteer button geïmplementeerd, deze heb ik gestyled in css, echter is deze nog niet in werking, hiervoor moet ik wachten tot de connectie met de API wat verder is.
+Vervolgens heb ik een sorteerbutton geïmplementeerd en deze gestyled met CSS. De button is echter nog niet functioneel, omdat ik moet wachten tot de connectie met de API verder is ontwikkeld.
+
 <img width="124" alt="Screenshot 2025-03-24 at 11 29 45" src="https://github.com/user-attachments/assets/e8e34140-3e77-4bd5-ac61-83098820d878" />
 
 
