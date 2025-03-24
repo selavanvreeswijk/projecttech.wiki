@@ -206,7 +206,14 @@ Naast het maken van deze pagina's heb ik ook de svg's in de footer aangepast. De
 Vragen: 
 h1 verwerken in footer of zoals nu naast het sorteer element?
 
-
+Feedback
+- resultaten opslaan -> registreren
+- opslaan van favorieten -> registreren
+- handig om een flow te maken zodat het duidelijk is wanneer wat in beeld komt.
+- planten op de home pagina
+- niet direct de quiz 
+- resultaten quiz opslaan
+-
 
 
 
