@@ -213,7 +213,8 @@ Feedback
 - planten op de home pagina
 - niet direct de quiz 
 - resultaten quiz opslaan
--
+- bij detailpagina: 3/4 belangrijkste elementen visueel met iconen weergeven, de rest onderin als lijst
+- beschrijving van de plant overbodig, al helemaal gezien wij deze zelf zouden moeten schrijven.
 
 
 
