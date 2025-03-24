@@ -189,6 +189,10 @@ Vervolgens heb ik een sorteerbutton geïmplementeerd en deze gestyled met CSS. D
 
 Na het ontwikkelen van zowel de resultaten- als de favorietenpagina, bleek er veel code-overlap te zijn, aangezien het design vrijwel identiek was. Om dit te vermijden, heb ik veel gebruikgemaakt van herbruikbare classes, zodat ik dezelfde code op beide pagina's kon toepassen zonder duplicatie. De styles en JavaScript had ik in eerste instatie rechtstreeks in het EJS-bestand verwerkt. De styles heb ik geïmplementeerd in onze style.css, daarnaast heb ik een script.js bestand aangemaakt in de statische map om de JavaScript-code voor de front-end uit te voeren. Oorspronkelijk had ik het script toegevoegd aan de server.js, maar dit werkte natuurlijk niet, omdat de server geen DOM-elementen herkent.
 
+Vragen: 
+h1 verwerken in footer of zoals nu naast het sorteer element?
+
+
 
 
 
