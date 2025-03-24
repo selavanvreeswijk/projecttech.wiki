@@ -30,6 +30,10 @@ Gelukkig was ik er een tegengekomen op Reddit die alleen over huisplanten gaat e
 Verder hebben we ook uitgevogeld hoe Github in een team precies werkt. We begonnen met in teamverband werken via Github Desktop, maar nadat we erachter kwamen (en te horen kregen) dat dit niet de beste manier was om ermee te werken, hebben we het via VSCode gedaan. Dat was nog een heel gepuzzel, omdat ik niet meteen begreep hoe ik op mijn VSCode kon laten verbinden met Github, maar het is uiteindelijk wel gelukt! Daarnaast zijn we bezig geweest met de branches en regels aanmaken voor pull requests en merging.
 
 # Week 6
+Deze week stond in het teken van API! Maandag konden we eindelijk een abonnement afsluiten bij de Houseplants API van RapidAPI en konden we echt aan de slag. Ik heb ervoor gezorgd dat deze API werkt zodat Sela en Iris verder met de front-end kunnen. 
+
+Daarnaast heb ik 
+
 VRAGEN:
 Moet er een 'description' bij de planten?
 Moeten het alle planten zijn of de 100 meest voorkomende bijv.
