@@ -17,23 +17,64 @@ Voor ons idee hebben we ieder 5 job stories bedacht:
 Hiervan hebben we de beste 5 uitgekozen.
 
 # Week 4
-In week 4 heb ik samen met Iris de API's die we hadden verder onderzocht, ook of deze überhaupt gebruikt konden worden. Daarnaast heb ik ook nog een nieuwe gevonden, alleen moet hiervoor worden betaald als we deze willen gebruiken. 
 
-Verder heb ik samen met Iris lo-fi wireframes gemaakt in Figma en vervolgens heb ik hiervan een wireflow gemaakt in Miro. Hier kwam ik er wel achter dat we een aantal elementen misten in de wireframes (zoals naar de favorieten pagina gaan en een pagina om in te loggen) en deze heb ik toegevoegd. Het was nog best wel puzzelen om de wireframes zo neer te zetten, dat de wireflow goed verliep.
+### API
+Samen met Iris heb ik de API's die we hadden verder onderzocht, ook of deze überhaupt gebruikt konden worden. Daarnaast heb ik ook nog een nieuwe gevonden, Houseplants door RapidAPI alleen moet hiervoor worden betaald als we deze willen gebruiken. 
 
+### Wireframes
+Verder heb ik samen met Iris lo-fi wireframes gemaakt in Figma en vervolgens heb ik hiervan een wireflow gemaakt in Miro. Hier kwam ik er wel achter dat we een aantal elementen misten in de wireframes (zoals naar de favorieten pagina gaan en een pagina om in te loggen) en deze heb ik toegevoegd. Het was nog best wel puzzelen om de wireframes zo neer te zetten, dat de wireflow goed verliep. De wireflow en wireframes zijn te zien in de productbiografie.
+
+### Javascript
 Als laatste heb ik samen met mijn groepje de regels van Javascript bedacht en verder gepraat over de regels van html, css en Github. Ook heb ik bekeken hoe we het beste kunnen starten in Github.
 
 # Week 5
-In week 5 ben ik geheel bezig geweest met API's. Daarbij heb ik eerst de Perenual API werkende gemaakt. Dit ging best wel makkelijk alleen moesten Camiel en ik een manier vinden om ook de foto's te laten zien op de website. De fout die we toen hadden gemaakt was de API te fetchen in de server.js. Deze had ik daarna (na wat zoeken en gepuzzel) in een script.js gezet en toen werkte het, ik kwam er nu wel achter dat deze API echt voor alle planten is. Daarbij zouden we 50 dollar per maand moeten betalen als we alle planten in de database zouden willen gebruiken (en de foto's waren van heel slechte kwaliteit). Dus hebben we besloten een andere API te gebruiken. 
-Gelukkig was ik er een tegengekomen op Reddit die alleen over huisplanten gaat en precies de informatie heeft die we nodig hebben, én hij kost maar 3 dollar per maand. Helaas hebben we een creditcard nodig om deze API te gebruiken en deze hadden we niet bij de hand. Dus heb ik voor de rest de voorbereidingen voor de API gedaan.
+### API
+In week 5 ben ik geheel bezig geweest met API's. Daarbij heb ik eerst de Perenual API werkende gemaakt. Dit ging best wel makkelijk, alleen moesten Camiel en ik een manier vinden om ook de foto's te laten zien op de website. De fout die we toen hadden gemaakt was de API te fetchen in de server.js, we wilden namelijk kijken hoe de foto's eruit zagen en hadden daarom een HTML pagina gebruikt. Na de API te 'fetchen' in een script.js en werkte het! 
 
+<img width="788" alt="fotohtml" src="https://github.com/user-attachments/assets/cefffe90-342e-4002-bff6-dc7743a4954f" />
+
+
+Ik kwam er echter achter dat deze API voor niet alleen huisplanten was, maar alle planten. Daarbij zouden we ook nog 50 dollar per maand moeten betalen als we alle planten in de database zouden
+willen gebruiken (en de foto's waren van heel slechte kwaliteit). Dus hebben we besloten een andere API te gebruiken. 
+
+<img width="459" alt="lelijke bomen" src="https://github.com/user-attachments/assets/17fe4aa0-5866-4901-be26-f1f7a3758ac3" />
+
+De foto's van de Perenual API.
+
+Gelukkig was ik vorige week een bruikbare API tegengekomen op Reddit die alleen over huisplanten gaat en precies de informatie heeft die we nodig hebben, én hij kost maar 3 dollar per maand. Helaas hebben we een creditcard nodig om deze API te gebruiken en deze hadden we niet bij de hand. Dus heb ik voor de rest de voorbereidingen voor de API gedaan.
+
+
+### Github team
 Verder hebben we ook uitgevogeld hoe Github in een team precies werkt. We begonnen met in teamverband werken via Github Desktop, maar nadat we erachter kwamen (en te horen kregen) dat dit niet de beste manier was om ermee te werken, hebben we het via VSCode gedaan. Dat was nog een heel gepuzzel, omdat ik niet meteen begreep hoe ik op mijn VSCode kon laten verbinden met Github, maar het is uiteindelijk wel gelukt! Daarnaast zijn we bezig geweest met de branches en regels aanmaken voor pull requests en merging.
 
 # Week 6
-Deze week stond in het teken van API! Maandag konden we eindelijk een abonnement afsluiten bij de Houseplants API van RapidAPI en konden we echt aan de slag. Ik heb ervoor gezorgd dat deze API werkt zodat Sela en Iris verder met de front-end kunnen. 
+### API
+Deze week stond weer in het teken van API! Maandag konden we eindelijk een abonnement afsluiten bij de Houseplants API van RapidAPI en konden we echt aan de slag. Ik heb als eerste uitgezocht welke links van de API we nodig hadden per pagina:
 
-Daarnaast heb ik 
+<img width="251" alt="Screenshot 2025-03-24 at 20 10 04" src="https://github.com/user-attachments/assets/29ded006-5d29-41df-8109-69633aecfcc2" />
 
-VRAGEN:
-Moet er een 'description' bij de planten?
-Moeten het alle planten zijn of de 100 meest voorkomende bijv.
+Hier kwam uit dat we voor nu 'GetAll' en 'GetById' nodig hadden; 'GetAll' voor de resultaten pagina, en 'GetById' voor de detailpagina. Echter, we hadden niet het juiste abonnement van de API om 'GetAll' te mogen gebruiken, alleen 'GetAllLite', waar nier de juiste informatie in zat. We moesten dus het abonnement verhogen. 
+
+Vervolgens heb ik alle ejs pagina's verbonden met de API zodat deze data te gebruiken was in onze website.
+
+<img width="686" alt="Screenshot 2025-03-24 at 20 14 42" src="https://github.com/user-attachments/assets/d69eb058-78ff-4d4c-aa6e-69182a6ab522" />
+
+De site laadde nogal langzaam en ik dacht dat het aan de API lag, dus besloot ik alleen de sleutels in te laden die we nodig hadden voor de pagina. Samen met mijn groepje heb ik besloten welke we op de website wilden laten zien (dit is te zien bij het volgende kopje). De gekozen sleutels heb ik bij de asynchrone functie van de detailpagina in een const neergezet en anders genoemd, zodat het makkelijker was om aan te roepen.
+
+<img width="360" alt="Screenshot 2025-03-24 at 13 46 49" src="https://github.com/user-attachments/assets/f1bd6848-122b-4621-a247-71fea34830f7" />
+
+### Google Docs 
+Ik heb voor mijn groepsgenootjes neergezet hoe je de API aan moet roepen in een Google docs:
+<img width="623" alt="Screenshot 2025-03-24 at 13 46 43" src="https://github.com/user-attachments/assets/de9f8f5c-a502-4674-9bc5-710cd5470625" />
+
+
+VRAGEN voor feedback:
+**Moet er een 'description' bij de planten?**
+Nee, want is zonde van de tijd om dat nog zelf erbij te schrijven.
+
+**Moeten het alle planten zijn of bijv. de 100 meest voorkomende?**
+Rond de 255 zijn niet zo veel, ik zou het gewoon zo laten.
+
+# Week 7
+maandag:
+api werkt nu met detailpagina, array niet gedaan van api want het is toch alleen maar tekst wat hij geeft
