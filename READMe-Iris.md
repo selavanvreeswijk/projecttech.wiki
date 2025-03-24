@@ -187,6 +187,12 @@ Vervolgens heb ik een sorteerbutton geïmplementeerd en deze gestyled met CSS. D
 
 <img width="124" alt="Screenshot 2025-03-24 at 11 29 45" src="https://github.com/user-attachments/assets/e8e34140-3e77-4bd5-ac61-83098820d878" />
 
+Dit is nu hoe deze pagina's eruit zien:
+<img width="320" alt="Screenshot 2025-03-24 at 12 11 39" src="https://github.com/user-attachments/assets/d9436a71-d0b2-41dd-a662-3bb2c766a09f" />
+<img width="320" alt="Screenshot 2025-03-24 at 12 12 00" src="https://github.com/user-attachments/assets/cf6d063a-b0ba-462c-a013-6c9e408afe08" />
+
+
+
 Na het ontwikkelen van zowel de resultaten- als de favorietenpagina, bleek er veel code-overlap te zijn, aangezien het design vrijwel identiek was. Om dit te vermijden, heb ik veel gebruikgemaakt van herbruikbare classes, zodat ik dezelfde code op beide pagina's kon toepassen zonder duplicatie. De styles en JavaScript had ik in eerste instatie rechtstreeks in het EJS-bestand verwerkt. De styles heb ik geïmplementeerd in onze style.css, daarnaast heb ik een script.js bestand aangemaakt in de statische map om de JavaScript-code voor de front-end uit te voeren. Oorspronkelijk had ik het script toegevoegd aan de server.js, maar dit werkte natuurlijk niet, omdat de server geen DOM-elementen herkent.
 
 Vragen: 
