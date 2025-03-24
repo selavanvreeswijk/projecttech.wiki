@@ -176,6 +176,7 @@ Deze week heb ik gewerkt aan de resultaten- en favorietenpagina. Aangezien we be
 <img width="78" alt="Screenshot 2025-03-24 at 11 26 55" src="https://github.com/user-attachments/assets/d791a335-675c-465e-8b09-329d0f4b2056" />
 
 Het EJS-bestand is opgebouwd uit een <ul> met <li>-elementen, waarin de card-partials zijn opgenomen. Deze partials heb ik gestyled volgens ons Figma-ontwerp. Nadat de back-end de API had gekoppeld, heb ik de partials aangepast zodat de afbeeldingen uit de API correct in de template passen.
+
 <img width="416" alt="Screenshot 2025-03-24 at 11 27 42" src="https://github.com/user-attachments/assets/03e4b688-c386-45a6-9557-594276cda6e3" />
 
 
