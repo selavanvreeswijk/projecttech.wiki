@@ -155,4 +155,12 @@ Ook voor de favicon, was het nu nodig om een ico-bestand te importeren om het te
 #### Welke keuzes heb ik gemaakt en waarom? 
 Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API te koppelen. Na twee dagen hiermee te stoeien, heb ik dit losgelaten en overgedragen aan de backend. 
 
+### Feedback tijdens feedbacksessie 
+- Op de homepagina ook een overzicht maken van de mogelijke planten 
+- Niet direct beginnen met de quiz op de homepagina
+- Bij registreren alleen het mailadres en wachtwoord qua optie. Het zou evt ook alleen de username kunnen zijn, alleen zou de gebruiker dan niet het wachtwoord kunnen veranderen
+- Na de quiz pas het inloggen aanbieden. Wel de knop in de inlogbalk onderaan laten staan 
+- Beschrijving van de plant is niet nodig
+- Op de detailpagina met icoontjes bijvoorbeeld de drie belangrijkste aantonen en dan een optie eronder met 'zie meer' waar je dan meer details ziet 
+
 </details>
