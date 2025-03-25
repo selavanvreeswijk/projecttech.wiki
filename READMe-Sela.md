@@ -174,6 +174,8 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
 ### Product 
 #### Wat heb ik onderzocht?
 - Ik heb de detailpagina gemaakt. De meeste css & html die ik tot nu toe voor een pagina heb geschreven...
+<img width="1112" alt="Screenshot 2025-03-25 at 14 49 17" src="https://github.com/user-attachments/assets/9e11c20b-41b8-45e7-9d33-c9e73712a467" />
+- Inspiratie bij Helix Sleep voor het opstellen van verschillende quiz vragen
 
 #### Waarmee heb ik geëxperimenteerd?
 - ![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
