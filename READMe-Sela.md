@@ -123,6 +123,8 @@ Ik heb ervoor gekozen me eerst te focussen op het laten werken van de localhost 
 
 <details><summary>Week 6</summary>
 
+## Week 6
+
 ### Product 
 #### Wat heb ik onderzocht?
 <img width="324" alt="Screenshot 2025-03-17 at 16 24 49" src="https://github.com/user-attachments/assets/32b6a1d7-84f1-4486-997a-8fb68c14d744" />
@@ -162,5 +164,47 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
 - [ ] Na de quiz pas het inloggen aanbieden. Wel de knop in de inlogbalk onderaan laten staan 
 - [x] Beschrijving van de plant is niet nodig
 - [x] Op de detailpagina met icoontjes bijvoorbeeld de drie belangrijkste aantonen en dan een optie eronder met 'zie meer' waar je dan meer details ziet 
+
+</details>
+
+<details><summary>Week 7</summary>
+
+## Week 7
+
+### Product 
+#### Wat heb ik onderzocht?
+- Ik heb de detailpagina gemaakt. De meeste css & html die ik tot nu toe voor een pagina heb geschreven...
+
+#### Waarmee heb ik geëxperimenteerd?
+- ![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
+
+Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren
+- Hierbij ook een kleine animatie van het roteren van de svg.
+
+### Proces
+#### Welke keuzes heb ik gemaakt en waarom? 
+![Screenshot 2025-03-25 at 11 55 03 (2)](https://github.com/user-attachments/assets/5383c94e-ea8f-4f14-a444-8675077810c6)
+- Bij de detailpagina de data van de API laten staan zoals die binnenkwam. Bijvoorbeeld over die Strong Light index is het veel informatie, alleen lastig aan te passen. 
+- Feedback verwerken over onze Hi-Fi: het verwerken van icoontjes voor de meest gebruikte categorieën en niet alleen maar tekst gebruiken. De overige (relevante) categorieën heb ik in een drop-down menu weergegeven. 
+- Het lukte niet de details pagina aan de API te koppelen. Hierin heb ik hulp gevraagd aan Luna en het is haar gelukt
+- Het lukte me ook niet om dezelfde stijling aan het favorieten svg icoon te geven als op de resultatenpagina. Ik heb aan Iris gevraagd of ze dit kan doen.
+- Ik had eerst onderzocht over het maken van de quiz dat het eerste gedeelte door de BackEnd gedaan moest worden, maar heb dit aangepast zodat ik er zelf verder mee aan de slag kan. 
+- ![Screenshot 2025-03-25 at 12 02 16 (2)](https://github.com/user-attachments/assets/c4f377c8-169b-4934-a881-2f293d02bd94)
+
+Ik heb feedback verwerkt over de registreren pagina: veel van de eerdere velden die ik had waren irrelevant. 
+
+</details>
+
+<details><summary>Week 8</summary>
+
+## Week 8
+
+### Product 
+#### Wat heb ik onderzocht?
+
+#### Waarmee heb ik geëxperimenteerd?
+
+### Proces
+#### Welke keuzes heb ik gemaakt en waarom? 
 
 </details>
