@@ -469,4 +469,70 @@ _Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties
 _## Productfeedback_
 _Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren_
 
+### Testplan
+
+In week 8 hebben we een gebruikerstest gedaan. Hiervoor hebben we het volgende testplan opgesteld: 
+
+#### Aanleiding: waarom gaan we testen?
+We gaan testen omdat we buiten onze eigen blik willen kijken en een andere partij hiervoor willen vragen die niet zo diep in de materie zit. 
+
+#### Doelstelling: Wat willen we bereiken met het testtraject?
+Met het testtraject willen we meer inzicht krijgen in de gebruiker en kijken of onze app werkt naar behoren: het matchen met een plant. 
+
+#### Aanpak: Wat gaan we doen en hoe voeren we dit uit?
+De gebruikers gaan eerst door de app zonder enige uitleg, hierbij vragen we de gebruikers hardop na te denken. Dit zullen we noteren. Vervolgens gaan we ze een aantal vragen stellen.
+
+#### Benodigde mensen en tijd: Wie gaan er testen en wat is de planning?
+Er gaan een paar medestudenten testen die ieder ongeveer 30 min rondkijken op onze website en gaan testen of alles werkt en of alles naar verwachting is. 
+
+#### Benodigde middelen: Wat hebben we nodig om het plan uit te voeren?
+Ons prototype
+Onze google docs om de feedback in te schrijven.
+
+#### Op te leveren producten: Wanneer is het testtraject volbracht?
+Het testtraject is voltooid wanneer de tester ons testplan heeft doorgelopen en ons inzicht heeft gegeven in de app, waarbij hij ook onze vragen heeft beantwoord. 
+
+#### Vragen:  
+Wil je op de homepagina een voorbeeld van mogelijke planten zien?
+Hoe lang zou je willen dat de quiz duurt?
+Wil je de optie vanuit je dashboard dat je de quiz opnieuw kan doen? 
+Het is mogelijk om de resultaten van de quiz op te slaan. Zou je dit na de quiz pagina willen, vóór de resultaten. Of op de resultatenpagina, na de quiz. 
+
+### Teams 
+
+### Team 4
+Hieronder volgt de feedback die uit het testen met team 4 kwam: 
+- Schuifbalk bij de quiz vinden ze handig 
+- Progressiebalk is nog onduidelijk
+- Bij de progressiebalk in het begin al progressie hebben, niet een lege balk 
+- Bij de schuifbalk een bolletje met welk getal het is (vraag 1)
+- Prijs bij quiz veranderen naar hoeveel licht je hebt in je kamer 
+- Water geven niet per week maar per maand doen 
+- Checkboxes/ aanvink buttons bij hoe groot je wil dat je plant is (time) + aantal units
+- Achtergrondkleur heel leuk
+- Laatste next button gaat nog niet naar de resultspagina vanaf quiz
+- Add to favorites veranderen naar deel met vrienden 
+- Hartje van de resultaatpagina behouden
+- Idee: “Andere gebruikers vinden deze planten leuk” of “Populaire planten” 
+- Op de homepagina nog een skip-optie dat je direct naar de planten gaat ipv óf dat je alle planten eronder al ziet. Dus sneller planten vinden. 
+- Bij quiz geld vraag “meer opties” nog doen. Tot 25 doen. 
+- Hartje behouden op de detailpagina en de button daaronder ‘add to favorites’ weglaten. Geen voorkeur. 
+- Beter om het hartje te doen want wanneer de afbeelding van de plant zo lang is, zie je de button niet
+
+Antwoorden op de vragen:
+Wil je op de homepagina een voorbeeld van mogelijke planten zien?
+_"Ja"_
+
+Hoe lang zou je willen dat de quiz duurt?
+_"4/5 vragen, zoals nu is genoeg"_
+
+Soort vragen voor de website oké?
+_"Gewoon prima"_
+
+Wil je de optie vanuit je dashboard dat je de quiz opnieuw kan doen? 
+_"Ja. Bij account het beste en niet bij filteropties want dat wordt te onduidelijk." _
+
+Het is mogelijk om de resultaten van de quiz op te slaan. Zou je dit na de quiz pagina willen, vóór de resultaten. Of op de resultatenpagina, na de quiz. 
+_"Irritant als dat op de quiz-pagina is. Misschien een andere feature dat je een account moet aanmaken. Bijvoorbeeld bij favorieten. Hoeft niet per se bij quiz of resultaten. -> Nu wanneer je op een plant aan favorieten toevoegen klikt een pop-up met “Wil je je plant aan favorieten toevoegen? Log dan in”. Dáár de optie ingeven om in te loggen."_
+
 </details>
