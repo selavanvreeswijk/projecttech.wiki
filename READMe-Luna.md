@@ -85,4 +85,4 @@ api werkt nu met detailpagina, array niet gedaan van api want het is toch alleen
 dinsdag:
 performance verbetert met prefetch
 woesndag:
-favorieten toevoegen aan gebruiker met camiel
+favorieten toevoegen aan gebruiker met camiel, dit donderdag ook gedaan, zoeken op username in mongodb verandert naar zoeken op _id, wanr dat is sneller en 'more secure'
