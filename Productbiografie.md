@@ -466,7 +466,7 @@ _Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties
 
 # Fase 4: Evalueren
 
-_## Productfeedback_
+## Productfeedback
 _Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren_
 
 ### Testplan
@@ -500,7 +500,7 @@ Het is mogelijk om de resultaten van de quiz op te slaan. Zou je dit na de quiz 
 
 ### Teams 
 
-### Team 4
+#### Team 4
 Hieronder volgt de feedback die uit het testen met team 4 kwam: 
 - Schuifbalk bij de quiz vinden ze handig 
 - Progressiebalk is nog onduidelijk
@@ -520,19 +520,29 @@ Hieronder volgt de feedback die uit het testen met team 4 kwam:
 - Beter om het hartje te doen want wanneer de afbeelding van de plant zo lang is, zie je de button niet
 
 Antwoorden op de vragen:
+
 Wil je op de homepagina een voorbeeld van mogelijke planten zien?
 _"Ja"_
+
 
 Hoe lang zou je willen dat de quiz duurt?
 _"4/5 vragen, zoals nu is genoeg"_
 
+
 Soort vragen voor de website oké?
 _"Gewoon prima"_
+
 
 Wil je de optie vanuit je dashboard dat je de quiz opnieuw kan doen? 
 _"Ja. Bij account het beste en niet bij filteropties want dat wordt te onduidelijk." _
 
+
 Het is mogelijk om de resultaten van de quiz op te slaan. Zou je dit na de quiz pagina willen, vóór de resultaten. Of op de resultatenpagina, na de quiz. 
 _"Irritant als dat op de quiz-pagina is. Misschien een andere feature dat je een account moet aanmaken. Bijvoorbeeld bij favorieten. Hoeft niet per se bij quiz of resultaten. -> Nu wanneer je op een plant aan favorieten toevoegen klikt een pop-up met “Wil je je plant aan favorieten toevoegen? Log dan in”. Dáár de optie ingeven om in te loggen."_
 
+#### Team 6 
+
+x
+
+We zullen al deze feedback meenemen en verwerken in ons prototype. 
 </details>
