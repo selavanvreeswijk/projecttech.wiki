@@ -189,18 +189,22 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
-![Screenshot 2025-03-25 at 11 55 03 (2)](https://github.com/user-attachments/assets/5383c94e-ea8f-4f14-a444-8675077810c6)
-- Bij de detailpagina de data van de API laten staan zoals die binnenkwam. Bijvoorbeeld over die Strong Light index is het veel informatie, alleen lastig aan te passen. 
 - Feedback verwerken over onze Hi-Fi: het verwerken van icoontjes voor de meest gebruikte categorieën en niet alleen maar tekst gebruiken. De overige (relevante) categorieën heb ik in een drop-down menu weergegeven. 
-- Het lukte niet de details pagina aan de API te koppelen. Hierin heb ik hulp gevraagd aan Luna en het is haar gelukt
-- Het lukte me ook niet om dezelfde stijling aan het favorieten svg icoon te geven als op de resultatenpagina. Ik heb aan Iris gevraagd of ze dit kan doen.
 - Ik had eerst onderzocht over het maken van de quiz dat het eerste gedeelte door de BackEnd gedaan moest worden, maar heb dit aangepast zodat ik er zelf verder mee aan de slag kan. 
-- ![Screenshot 2025-03-25 at 12 02 16 (2)](https://github.com/user-attachments/assets/c4f377c8-169b-4934-a881-2f293d02bd94)
-Ik heb feedback verwerkt over de registreren pagina: veel van de eerdere velden die ik had waren irrelevant. 
+![Screenshot 2025-03-25 at 12 02 16 (2)](https://github.com/user-attachments/assets/c4f377c8-169b-4934-a881-2f293d02bd94)
 
-- ![Screenshot 2025-03-28 at 09 38 41 (2)](https://github.com/user-attachments/assets/d586b343-126d-40bc-bda1-426889b721ab)
-Ik heb ervoor gekozen om meer categorieën toe te voegen aan de detailpagina. Hierbij had ik initieel het idee 'style' en 'color of blooms' ook toe te voegen, maar niet elke plant heeft die. Ik heb geprobeerd om met JS in te stellen dat die alleen werden getoond, alleen dat lukte niet en ik heb het daarom gelaten. 
+- Ik heb feedback verwerkt over de registreren pagina: veel van de eerdere velden die ik had waren irrelevant. 
 
+![Screenshot 2025-03-28 at 09 38 41 (2)](https://github.com/user-attachments/assets/d586b343-126d-40bc-bda1-426889b721ab)
+- Ik heb ervoor gekozen om meer categorieën toe te voegen aan de detailpagina. Hierbij had ik initieel het idee 'style' en 'color of blooms' ook toe te voegen, maar niet elke plant heeft die. Ik heb geprobeerd om met JS in te stellen dat die alleen werden getoond, alleen dat lukte niet en ik heb het daarom gelaten. 
+<img width="299" alt="Screenshot 2025-03-28 at 12 00 39" src="https://github.com/user-attachments/assets/356c8f93-8309-4ac3-8e6b-1756be4d0975" />
+<img width="611" alt="Screenshot 2025-03-28 at 09 48 59" src="https://github.com/user-attachments/assets/af2d24d7-88dd-49f3-ae01-0106fb54499e" />
+
+- Uit de API kwamen bij 'use' en 'color of leaf' en 'ideal light' er termen uit die niet altijd bruikbaar waren voor onze detailpagina. Dit kwam uit de feedback met klasgenoten. Hierom heb ik bij 'use' en 'color of leaf' bijvoorbeeld de tekst die in de html wordt weergeven aangepast, en bij 'ideal light' een verandering van het icoon aangemaakt. Hierin zijn twee opties vanuit de API: 'strong light' en 'full sun'. Ik heb ervoor gekozen dat bij 'full sun' je een zon ziet, en bij 'strong light' een wolk met een zon. De code daarvoor is hieronder te zien: 
+<img width="757" alt="Screenshot 2025-03-28 at 12 04 15" src="https://github.com/user-attachments/assets/78a0a468-0f68-4048-89cf-c24dbf7e78fd" />
+<img width="724" alt="Screenshot 2025-03-28 at 12 04 00" src="https://github.com/user-attachments/assets/79eefdc3-7c30-4ee6-bb0d-fcd4632000b8" />
+
+- Ook heb ik de mogelijkheid om te plant te delen toegevoegd. Dit kwam uit onze feedback ronde. 
 
 
 </details>
