@@ -196,8 +196,12 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 - Het lukte me ook niet om dezelfde stijling aan het favorieten svg icoon te geven als op de resultatenpagina. Ik heb aan Iris gevraagd of ze dit kan doen.
 - Ik had eerst onderzocht over het maken van de quiz dat het eerste gedeelte door de BackEnd gedaan moest worden, maar heb dit aangepast zodat ik er zelf verder mee aan de slag kan. 
 - ![Screenshot 2025-03-25 at 12 02 16 (2)](https://github.com/user-attachments/assets/c4f377c8-169b-4934-a881-2f293d02bd94)
-
 Ik heb feedback verwerkt over de registreren pagina: veel van de eerdere velden die ik had waren irrelevant. 
+
+- ![Screenshot 2025-03-28 at 09 38 41 (2)](https://github.com/user-attachments/assets/d586b343-126d-40bc-bda1-426889b721ab)
+Ik heb ervoor gekozen om meer categorieën toe te voegen aan de detailpagina. Hierbij had ik initieel het idee 'style' en 'color of blooms' ook toe te voegen, maar niet elke plant heeft die. Ik heb geprobeerd om met JS in te stellen dat die alleen werden getoond, alleen dat lukte niet en ik heb het daarom gelaten. 
+
+
 
 </details>
 
