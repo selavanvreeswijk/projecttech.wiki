@@ -173,11 +173,14 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
 
 ### Product 
 #### Wat heb ik onderzocht?
-- Ik heb de detailpagina gemaakt. De meeste css & html die ik tot nu toe voor een pagina heb geschreven...
+- Ik heb de detailpagina, quiz en het dashboard gemaakt. 
 <img width="1112" alt="Screenshot 2025-03-25 at 14 49 17" src="https://github.com/user-attachments/assets/9e11c20b-41b8-45e7-9d33-c9e73712a467" />
 - Inspiratie bij Helix Sleep voor het opstellen van verschillende quiz vragen
 - Onderzocht of ik de input range zou kunnen stijlen, maar dat ziet er uit als veel werk en geen prioriteit momenteel. Ik heb daarvoor de volgende bronnen gebruikt: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range, https://css-tricks.com/styling-cross-browser-compatible-range-inputs-css/, https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
   en https://stackoverflow.com/questions/63392447/how-to-style-input-type-range. 
+- Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Voor de quiz heb ik een moodboard gemaakt: 
+![image](https://github.com/user-attachments/assets/27f2c246-ad0a-4d31-bf00-189bbdf9eac9)
+
 
 #### Waarmee heb ik geëxperimenteerd?
 - ![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
@@ -205,6 +208,16 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 <img width="724" alt="Screenshot 2025-03-28 at 12 04 00" src="https://github.com/user-attachments/assets/79eefdc3-7c30-4ee6-bb0d-fcd4632000b8" />
 
 - Ook heb ik de mogelijkheid om te plant te delen toegevoegd. Dit kwam uit onze feedback ronde. 
+
+Bij de quiz heb ik de volgende keuzes gemaakt:
+- Alleen maar checkboxes or radio boxes gebruikt als input ipv 'option' en 'range'. Ik heb heel lang lopen stoeien met die opties en ze wilden niet werken. 
+- Bij vraag 5 van de quiz checkboxes geselecteerd omdat je er daar meerdere wilt aanklikken. 
+- Gekozen voor alleen de 'next' button en niet meer de previous button. Na mijn onderzoek naar quiz UI Design leek het me onnodig die daar te behouden. 
+- Ik had een errorfunctie geïmplementeerd wanneer je op de next-button klikte, maar die werkte moeizaam en ik heb er uiteindelijk voor gekozen de next button te laten verschijnen wanneer je op een inputveld hebt geklikt. 
+
+
+Vragen:
+- een optie om de quiz te skippen tijdens de quiz? 
 
 
 </details>
