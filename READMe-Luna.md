@@ -94,4 +94,4 @@ vrijdag: favorieten werkt nu via mongodb, probleem was dat mijn ip nog niet was 
 
 # Week 8
 maandag: 
-/dashboard veranderd naar /profile,
+/dashboard veranderd naar /profile, error op inlogpagina als je gebruikersnaam/ww niet matchen, zoeken met list.js helpen met iris
