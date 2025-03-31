@@ -89,4 +89,4 @@ performance verbetert met prefetch
 woesndag:
 favorieten toevoegen aan gebruiker met camiel, dit donderdag ook gedaan, zoeken op username in mongodb verandert naar zoeken op _id, wanr dat is sneller en 'more secure'
 
-vrijdag: favorieten werkt nu via mongodb, probleem was dat mijn ip nog niet was bevoegd, ik mag nu mijn ip's bevoegen
+vrijdag: favorieten werkt nu via mongodb, probleem was dat mijn ip nog niet was bevoegd, ik mag nu mijn ip's bevoegen via mongodb. Favorieten zijn nu ook te zien op favorieten pagina en je krijgt popups dat het werkt.
