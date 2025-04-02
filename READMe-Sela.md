@@ -174,13 +174,17 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
 ### Product 
 #### Wat heb ik onderzocht?
 - Ik heb de detailpagina, quiz en het dashboard gemaakt. 
+
 <img width="1112" alt="Screenshot 2025-03-25 at 14 49 17" src="https://github.com/user-attachments/assets/9e11c20b-41b8-45e7-9d33-c9e73712a467" />
 - Inspiratie bij Helix Sleep voor het opstellen van verschillende quiz vragen
-- Onderzocht of ik de input range zou kunnen stijlen, maar dat ziet er uit als veel werk en geen prioriteit momenteel. Ik heb daarvoor de volgende bronnen gebruikt: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range, https://css-tricks.com/styling-cross-browser-compatible-range-inputs-css/, https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
+- Onderzocht of ik de input range zou kunnen stijlen, maar dat ziet er uit als veel werk en geen prioriteit momenteel. Ik heb daarvoor de volgende bronnen gebruikt: 
+   https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range, 
+https://css-tricks.com/styling-cross-browser-compatible-range-inputs-css/, 
+https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
   en https://stackoverflow.com/questions/63392447/how-to-style-input-type-range. 
-- Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Voor de quiz heb ik een moodboard gemaakt: 
-![image](https://github.com/user-attachments/assets/27f2c246-ad0a-4d31-bf00-189bbdf9eac9)
 
+![image](https://github.com/user-attachments/assets/27f2c246-ad0a-4d31-bf00-189bbdf9eac9)
+- Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Voor de quiz heb ik een moodboard gemaakt.
 
 #### Waarmee heb ik geëxperimenteerd?
 - ![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
@@ -213,7 +217,7 @@ Bij de quiz heb ik de volgende keuzes gemaakt:
 - Alleen maar checkboxes or radio boxes gebruikt als input ipv 'option' en 'range'. Ik heb heel lang lopen stoeien met die opties en ze wilden niet werken. 
 - Bij vraag 5 van de quiz checkboxes geselecteerd omdat je er daar meerdere wilt aanklikken. 
 - Gekozen voor alleen de 'next' button en niet meer de previous button. Na mijn onderzoek naar quiz UI Design leek het me onnodig die daar te behouden. 
-- Ik had een errorfunctie geïmplementeerd wanneer je op de next-button klikte, maar die werkte moeizaam en ik heb er uiteindelijk voor gekozen de next button te laten verschijnen wanneer je op een inputveld hebt geklikt. 
+- Ik had een errorfunctie geïmplementeerd wanneer je op de next-button klikte, maar die werkte moeizaam en ik heb er uiteindelijk voor gekozen de next button te laten verschijnen wanneer je op een inputveld hebt geklikt. Na onderzoek in mijn moodboard, bleek dat bij veel UI's ze geen previous button implementeren, dus leek dat me ook niet meer nodig. 
 
 </details>
 
@@ -223,17 +227,30 @@ Bij de quiz heb ik de volgende keuzes gemaakt:
 
 ### Product 
 #### Wat heb ik onderzocht?
-- carrousels
-- setTimer functie die in seconden afloopt
+
+![Screenshot 2025-04-02 at 20 02 55 (2)](https://github.com/user-attachments/assets/9295df44-9456-4315-bbee-0b2ecc806ae4)
+- Carrousels bij index en detail
+
+<img width="468" alt="Screenshot 2025-04-02 at 20 02 16" src="https://github.com/user-attachments/assets/a8fa9b34-2364-4eaa-a8d0-35ca55bd85ef" />
+
+- SetTimer functie die in seconden afloopt voor na het invullen van een formulier. 
 
 #### Waarmee heb ik geëxperimenteerd?
-- carrousel animatie
-- gradient svg animatie met kleurenovergang 
-- pop-up gemaakt
+![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/6526916c-5b9d-49cf-b801-6b4865df3f6e)
+
+- Carrousel animatie
+
+![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/d18326f3-a82d-4c92-b3db-b1b8364cad86)
+- Gradient svg animatie met kleurenovergang 
+
+
+![Screenshot 2025-04-02 at 20 00 45 (2)](https://github.com/user-attachments/assets/59f666d3-d105-4d04-b855-2bec6466d624)
+
+- Pop-up gemaakt voor quiz
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
-- automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. index is meer inspiratie en bij details kan je de plant dan écht bekijken
-- geen forgot password vraag
+- Automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. index is meer inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. 
+- Geen forgot password vraag bij inloggen.
 
 </details>
