@@ -1,21 +1,3 @@
-<details><summary>Template</summary>
-
-# Template:
-
-Product- en procesverslag van de week toelichten 
-
-### Product 
-#### Wat heb ik onderzocht?
-
-#### Waarmee heb ik geëxperimenteerd?
-
-### Proces
-#### Welke keuzes heb ik gemaakt en waarom? 
-
-</details>
-
-# Inleiding 
-
 ## Weken
 
 <details><summary>Week 3</summary>
