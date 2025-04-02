@@ -215,11 +215,6 @@ Bij de quiz heb ik de volgende keuzes gemaakt:
 - Gekozen voor alleen de 'next' button en niet meer de previous button. Na mijn onderzoek naar quiz UI Design leek het me onnodig die daar te behouden. 
 - Ik had een errorfunctie geïmplementeerd wanneer je op de next-button klikte, maar die werkte moeizaam en ik heb er uiteindelijk voor gekozen de next button te laten verschijnen wanneer je op een inputveld hebt geklikt. 
 
-
-Vragen:
-- een optie om de quiz te skippen tijdens de quiz? 
-
-
 </details>
 
 <details><summary>Week 8</summary>
@@ -228,10 +223,17 @@ Vragen:
 
 ### Product 
 #### Wat heb ik onderzocht?
+- carrousels
+- setTimer functie die in seconden afloopt
 
 #### Waarmee heb ik geëxperimenteerd?
+- carrousel animatie
+- gradient svg animatie met kleurenovergang 
+- pop-up gemaakt
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
+- automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. index is meer inspiratie en bij details kan je de plant dan écht bekijken
+- geen forgot password vraag
 
 </details>
