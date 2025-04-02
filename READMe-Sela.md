@@ -22,6 +22,39 @@ Mijn job stories:
 
 Verder hebben we alle opdrachten samen gemaakt en vooral aan het oriënteren en conceptualiseren gewerkt. 
 
+
+## Concurrentie analyse
+Er zijn apps en webshops die een soortgelijk concept hebben. We willen hieruit inspiratie ophalen voor onze eigen website. 
+
+### Helix Sleep
+![Screenshot 2025-03-03 at 15 22 04](https://github.com/user-attachments/assets/66cd5669-4a79-4e48-953a-961e76e9954e)
+![Screenshot 2025-03-03 at 15 21 43](https://github.com/user-attachments/assets/2a363acc-8d1d-411c-b3b9-1a97fb2887db)
+
+Helix Sleep is een website voor matrassen. Om het optimale matras te vinden, kun je hier een quiz uitvoeren die je helpt met het vinden van het geschikte matras voor jou. Dit quiz-element willen wij ook implementeren in ons ontwerp.
+
+Bron: [Helix Sleep](https://helixsleep.com/).
+
+### Skyscanner
+![skyscanner](https://github.com/user-attachments/assets/9ad948a7-cc8e-4333-9493-e9bdb14343d7)
+Skyscanner is een website waarmee je goedkope vluchten kunt vinden. Wanneer je op hun homepagina bent kun je goedkope vluchten vinden door middel van een zoekbalk. Zo'n zoekbalk willen wij ook in ons ontwerp gaan doen.
+
+Bron: [skyscanner](https://www.skyscanner.nl/). 
+
+### Planta
+![Screenshot 2025-03-03 at 15 16 19 1](https://github.com/user-attachments/assets/49b4c2fa-91e0-4baf-a2fa-2d096f4e77b0)
+
+Planta is een app waarin gebruikers advies kunnen krijgen, het licht kunnen meten in de ruimte waar ze de plant willen. Voornamelijke en app om je planten in leven te houden. De looks van Planta lijken erg op de stijl die wij ook in ons eigen ontwerp willen gaan meenemen, alleen met andere functies. 
+
+Bron: [planta](https://getplanta.com/).
+
+### De Melkweg
+![melkweg1](https://github.com/user-attachments/assets/397ffd26-e9f4-442c-aa2b-e10b0c875d4a)
+![melkweg](https://github.com/user-attachments/assets/7a6cf76f-6eeb-46e1-bed0-6be38971f570)
+
+De melkweg is een plek voor feesten en concerten. Op hun website kun je via een zoekbalk evenementen vinden. Deze zullen we als inspiratie gebruiken.
+
+Bron: [melkweg](https://www.melkweg.nl/nl/). 
+
 </details>
 
 <details><summary>Week 4</summary>
