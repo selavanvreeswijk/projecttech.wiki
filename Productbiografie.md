@@ -145,7 +145,7 @@ _"Handige tips en een manier om problemen snel op te lossen. Misschien ook een c
 - Lisa wil een app die hen actief ondersteunt, zonder dat ze alles handmatig moeten bijhouden.
 
 #### User Persona
-![(Inglés)](https://github.com/user-attachments/assets/857c5f7a-8cab-4155-8e43-8dbb7425818b)
+![(Inglés)](https://github.com/user-attachments/assets/f47e60f3-e2a4-4784-8a1f-072c0d1c46a1)
 Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
 
 ## Concurrentie analyse
