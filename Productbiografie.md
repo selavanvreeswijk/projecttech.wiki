@@ -1,6 +1,3 @@
-## To do
-- [ ] Fase 2: Stijlgids 
-
 <details>
 <summary>Fase 1: Oriënteren</summary>
 
@@ -25,7 +22,7 @@
 - Zoeken naar leuke studieplekken
 - Zoeken naar de geschikte kamerplant
 
-Allereerst wilden we een app ontwerpen dat een soort Tinder voor muziek was. Je kon swipen en matchen om nieuwe nummers te vinden en je muzieksmaak te verbreden. Als feedback kregen we te horen dat dit idee niet origineel genoeg is, omdat Spotify soortgelijke functies heeft. We hebben hierna geprobeerd ons idee uit te breiden en origineler te maken maar dat is niet gelukt. Daarom zijn we uiteindelijk over een ander onderwerp gaan brainstormen. 
+Allereerst wilden we een app ontwerpen dat een soort Tinder voor muziek was. Je kon swipen en matchen om nieuwe nummers te vinden en je muzieksmaak te verbreden. Als feedback kregen we te horen dat dit idee niet origineel genoeg is, omdat Spotify soortgelijke functies heeft. We hebben hierna geprobeerd ons idee uit te breiden en origineler te maken maar dat is niet gelukt. Daarom zijn we uiteindelijk over een ander onderwerp gaan brainstormen. Hierbij kwamen we op het idee om met een plant te matchen. 
 
 ### Doelgroep specificatie
 Onze app richt zich op mensen met een interesse in planten, maar die nog weinig kennis hebben over verzorging, soorten en eigenschappen. Dit zijn zowel beginners die net hun eerste plant willen aanschaffen als mensen die graag meer willen leren over hoe ze hun planten gezond en mooi kunnen houden.
@@ -152,7 +149,7 @@ _"Handige tips en een manier om problemen snel op te lossen. Misschien ook een c
 Dit is Simone. Simone is onze ideale gebruiker. Zij heeft nog weinig kennis van planten en is op zoek naar een manier om haar leefomgeving groener te maken. 
 
 ## Concurrentie analyse
-Er zijn apps en webshops die een soortgelijk concept hebben. 
+Er zijn apps en webshops die een soortgelijk concept hebben. We willen hieruit inspiratie ophalen voor onze eigen website. 
 
 ### Helix Sleep
 ![Screenshot 2025-03-03 at 15 22 04](https://github.com/user-attachments/assets/66cd5669-4a79-4e48-953a-961e76e9954e)
@@ -184,8 +181,6 @@ De melkweg is een plek voor feesten en concerten. Op hun website kun je via een 
 Bron: [melkweg](https://www.melkweg.nl/nl/). 
 
 ## Technische analyse​
-_Voert een uitgebreide technische analyse uit, evalueert verschillende opties kritisch en doet aanbevelingen voor optimale toepassing in het ontwerp._
-
 Bij het kiezen van een geschikte API voor onze plantengerelateerde applicatie is het belangrijk om te kijken welke functionaliteiten en filteropties we nodig hebben. Hieronder volgt een overzicht van de gevonden API’s, inclusief hun sterke punten en beperkingen.
 
 ### Perenual Plant API
@@ -217,6 +212,7 @@ Mogelijke API's die we kunnen gebruiken:
   - Plant.id API (voor AI ondersteuning met foto's)
   - Perenual Plant API (voor gedetailleerde verzorgingsinformatie)
 
+Verder zullen we gebruik maken van: 
 - NodeJS
 - Express
 - MongoDB
@@ -367,10 +363,8 @@ Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone
 ![Resultaten-pagina-2 1](https://github.com/user-attachments/assets/884c332b-c569-4e0a-8484-6ecf6eab1e7b)
 
 ## Stijlgids
-_Ontwikkelt een stijlgids/stijlblad die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
+Iris <3
 
-### Interactie ontwerp
-_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
 
 ### Conceptontwikkeling
 Ons probleem: gebruikers zijn onervaren in het verzorgen van planten en weten niet welke plant bij ze past
@@ -467,7 +461,6 @@ _Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties
 # Fase 4: Evalueren
 
 ## Productfeedback
-_Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren_
 
 ### Testplan
 
@@ -542,7 +535,7 @@ _"Irritant als dat op de quiz-pagina is. Misschien een andere feature dat je een
 
 #### Team 6 
 
-x
+Luna <3
 
 We zullen al deze feedback meenemen en verwerken in ons prototype. 
 </details>
