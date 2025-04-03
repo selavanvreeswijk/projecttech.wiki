@@ -227,20 +227,25 @@ De volgende code sluit het sorteer- of filtermenu wanneer je buiten de knoppen o
 <summary>Code efficiënter schrijven</summary>
 Na het ontwikkelen van zowel de resultaten- als de favorietenpagina, bleek er veel code-overlap te zijn, aangezien het design vrijwel identiek was. Om dit te vermijden, heb ik veel gebruikgemaakt van herbruikbare classes, zodat ik dezelfde code op beide pagina's kon toepassen zonder duplicatie. De styles en JavaScript had ik in eerste instatie rechtstreeks in het EJS-bestand verwerkt. De styles heb ik geïmplementeerd in onze style.css, daarnaast heb ik een script.js bestand aangemaakt in de statische map om de JavaScript-code voor de front-end uit te voeren. Oorspronkelijk had ik het script toegevoegd aan de server.js, maar dit werkte natuurlijk niet, omdat de server geen DOM-elementen herkent.
 
-Naast het maken van deze pagina's heb ik ook de svg's in de footer aangepast. Deze svg's stonden er in eerste instantie in met het img element. Deze heb ik er met het svg path in verwerkt. Hierdoor heb ik het kunnen stylen in css.
+
+
+</details>
+
+
+<details>
+<summary>Svg's</summary>
+
+Ik heb mij veel bezig gehouden met svg's, deze stonden er in eerste instantie in met het img element. Deze heb ik er met het svg path in verwerkt, waardoor ik de styling kan aanpassen in css. Deze iconen heb ik vervolgens weer gestyled volgens het stijblad, met gradient en groen ik de active state.
 
 <img width="318" alt="Screenshot 2025-03-24 at 12 21 13" src="https://github.com/user-attachments/assets/8db74c1b-89f4-4d6b-84c9-d5c683791497" />
 
+<img width="97" alt="Screenshot 2025-04-03 at 21 39 01" src="https://github.com/user-attachments/assets/92cf33b6-138c-49e2-a454-7993649575bb" />
+
+
+
 </details>
 
 
-
-
-</details>
-
-<details>
-<summary>Week 5</summary>
-</details>
 <details>
 <summary>Week 6</summary>
 </details>
