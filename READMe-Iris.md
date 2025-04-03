@@ -216,7 +216,20 @@ Feedback
 - bij detailpagina: 3/4 belangrijkste elementen visueel met iconen weergeven, de rest onderin als lijst
 - beschrijving van de plant overbodig, al helemaal gezien wij deze zelf zouden moeten schrijven.
 
+<details>
+<summary>Responsive</summary>
 
+### Responsive 
+
+Ik heb de website responsive gemaakt. Enkele weken geleden hielp Sanne ’t Hooft me mijn portfolio te optimaliseren met minder code, wat ik nu heb toegepast op ‘Plant Match’.
+Ik heb alle pagina’s nagelopen en me vooral gericht op de breedte van elementen, de code hieronder is hier een voorbeeld van. Door Width: min(92%, 60em); toe te passen is het element met slechts één regel code responsive, gezien het kijkt naar het kleinste element. Veel elementen hadden voorheen een breedte met vaste waarde dit heb ik op deze manier veranderd. Hierdoor heb ik heel weinig media queries hoeven gebruiken.
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/22e44bc7-2422-49a4-972a-29d73cfff60b" />
+
+
+Voor de grid-view heb ik wel een media query gebruikt. Oorspronkelijk bestond deze uit twee kolommen, maar vanaf een schermbreedte van 40em wordt dit uitgebreid naar drie kolommen.
+<img width="406" alt="image" src="https://github.com/user-attachments/assets/8b5228a7-51ca-43fb-865b-50461fa261b4" />
+
+</details>
 
 <details>
 <summary>Week 7</summary>
