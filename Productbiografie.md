@@ -362,9 +362,22 @@ Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone
 ![Resultaten-pagina 1 1](https://github.com/user-attachments/assets/b697d11a-c5ab-4832-bbc9-fe50ef1666f4)
 ![Resultaten-pagina-2 1](https://github.com/user-attachments/assets/884c332b-c569-4e0a-8484-6ecf6eab1e7b)
 
-## Stijlgids
+## Stijlblad
 
-![image](https://github.com/user-attachments/assets/d922f9ed-e6e2-4e7f-ab9a-632231d6409e)
+Uiteindelijk hebben wij gekozen voor het font 'montserrat'. Dit font heeft een aanpasbare font-weight, een open uitstraling en een iets grotere kerning dan gemiddeld, wat zorgt voor extra rust en balans in het ontwerp.
+
+Daarna verdiepten wij ons in de kleuren. Groen en beige waren al snel een logische keuze, omdat ze perfect aansluiten bij het thema planten. Binnen deze kleuren zijn talloze variaties mogelijk, dus onderzochten wij welke tinten het beste werkten. Om meer diepte te creëren, experimenteerde we met gradients in plaats van vlakke kleuren. Tijdens het ontwerpen van de Hi-Fi schermen in Figma bleek dat sommige kleuren niet goed pasten, terwijl andere juist verrassend goed werkten. Dit leidde tot enkele aanpassingen in het stijlblad.
+Bij de uiteindelijke selectie hielden wij rekening met toegankelijke contrastverhoudingen en kozen wij voor zachte, niet te felle kleuren die goed samenwerkten zonder de leesbaarheid te verminderen.
+
+Voor het logo wilde wij een abstract ontwerp dat tegelijkertijd helder en herkenbaar bleef. Daarnaast wilde wij subtiel een plant verwerken in het design.
+
+Wij zijn begonnen met de letters ‘P’ en ‘M’ van Plant Match als basis en experimenteerde met verschillende vormen. Door meerdere iteraties verfijnde wij het ontwerp steeds verder, totdat wij uiteindelijk een subtiele plantvorm in de ‘P’ wist te integreren. Dit zorgde voor een vloeiend logo dat zowel de naam als de essentie van het concept weerspiegelt.
+
+Hieruit is het volgende stijlblad voortgekomen
+
+<img width="752" alt="Screenshot 2025-04-03 at 11 38 23" src="https://github.com/user-attachments/assets/fc3cd40d-d497-4d5a-91dc-036bb9522275" />
+
+
 
 
 ### Conceptontwikkeling
