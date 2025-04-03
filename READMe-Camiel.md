@@ -17,7 +17,13 @@ Wat ieder teamgenoot wel deze week had gedaan was het maken van 10 jobstories om
 
 ### Week 4
 
-In week 4 heb ik aan verschillende dingen gewerkt, waaronder de requirementslist aanvullen en daarbij de MoScOw maken, zodat we alle functies overzichtelijk kunnen rangschikken en daarnaast heb ik wat fontjes bij elkaar gezocht waar wij uiteindelijk het een keuze uit hebben gemaakt.
+In week 4 heb ik aan verschillende dingen gewerkt, waaronder de requirementslist aanvullen en daarbij de MoScOw maken, zodat we alle functies overzichtelijk kunnen rangschikken. Ik begon met alle requirements onder elkaar zetten en daarna rangschikken
+
+
+![Schermafbeelding 2025-04-03 211058](https://github.com/user-attachments/assets/eb519f34-897c-415f-8d38-3540a1110cbc)
+
+
+en daarnaast heb ik wat fontjes bij elkaar gezocht waar wij uiteindelijk het een keuze uit hebben gemaakt.
 
 Ook heb ik mij in wat meer dingen verdiept, zoals correct gebruiken van markdown, want dat maakt het net allemaal wat makkelijker. Ook heb ik naderhand de les op maandag mij verdiept in loading states, daarmee geexperimenteert in visual studio code en info verzamelt van alle de mogelijkheden met zo een loading state qua uiterlijk en kwam daar achter .lottie bestanden. Met die kennis heb ik geexpermienteerd met het zelf maken van zo een lottie animatie en die dan implementeren in een website.
 
