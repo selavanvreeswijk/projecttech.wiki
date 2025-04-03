@@ -30,22 +30,22 @@ Daarnaast heb ik wat fontjes bij elkaar gezocht waar wij uiteindelijk het een ke
 
 ik had ook een technische analyse gemaakt over loading states naderhand de les op maandag. Zo heb je meerdere mogelijkheden voor loadingstates waaronder, keyframes in css, gifjes, maar ook .lottie bestanden. Ik kende dit nog niet maar het is een animatiebestand die vooral worden gebruikt voor microanimaties. Ze zijn klein, schaalbaar en interactief, waardoor ze ideaal zijn om je boodschap over te brengen op een leuke en aantrekkelijke manier. Wij hebben dit echter niet gebruikt, aangezien er maar op 1 moment een loading state nodig was en die relatief kort dus hielden we het simpel met een gifje.
 
-##Week 4
+## Week 4
 Vanaf week 4 ben ik begonnen met het bouwen van een goed werkend inlog en registreersysteem. Ik richtte me vanaf het begin op de backend en werkte lokaal, los van het hoofdproject op GitHub. Ik had eerst nog geen aparte branch gemaakt, wat later onhandig bleek bij het samenvoegen van mijn werk met het bestaande project. Hierdoor moest ik goed leren hoe ik mijn inlog en registreersysteem zonder dat het zijn functie zou verliezen in een bestaande codebase moest integreren.
 
 Ik maakte een eigen server.js met MongoDB-connectie en implementeerde registratie en login met bcrypt voor het veilig opslaan van wachtwoorden. Accounts worden opgeslagen in MongoDB, gekoppeld aan unieke usernames (in plaats van e-mails, die we bewust niet gebruikten om complexiteit te vermijden).
 
 Wat ik leerde: Werken in een gezamenlijke GitHub-omgeving vereist goede structuur en gebruik van branches. Ook leerde ik hoe belangrijk veilige opslag van gebruikersdata is.
 
-##Week 5
+## Week 5
 In week 5 heb ik extra functionaliteiten toegevoegd aan het accountgedeelte: een uitlogknop en een knop voor wachtwoord wijzigen. Ik heb bewust geen "wachtwoord vergeten"-functie gemaakt, omdat dat met e-mails werkt en wij uitsluitend met usernames werken. De uitlog knop was vrij makkelijk (image)
 
 Daarna begon ik aan het filtersysteem op de resultatenpagina (results.ejs). Mijn oorspronkelijke idee was om de antwoorden van de quiz direct te koppelen aan filters, maar ik merkte dat dit technisch nog te ingewikkeld was. Ik snapte nog niet goed hoe forms, radio buttons en filters op elkaar aansluiten. Zo zette ik de quiz vragen in een form wat bij ons niet werkte, omdat onze quiz meerdere vragen had en een next-btn nodig was, maar een form ging bij het klikken op die button gelijk door naar de results.ejs omdat een form zo werkt. Daarom besloot ik eerst wat meer kennis op te doen over filteren met content uit de api waarover ik een erg handig fimpje had gevonden die mij wat meer inzicht gaf over wat alles precies doet. Met deze kennis leek het mij handiger om  het algemene filtersysteem eerst los op te zetten.
 
-##Week 6
+## Week 6
 Ik heb deze week het filtersysteem op de resultatenpagina gebouwd. Eerst probeerde ik een client-side filtersysteem, maar dat werd visueel al snel rommelig. De geselecteerde filters werden namelijk alleen in de browser opgeslagen, waardoor ze bij het verversen van de pagina verdwenen. Hierdoor verdween ook de actieve styling van de filterknoppen. Daarom ben ik overgestapt naar server-side filtering, want met server-side filtering worden de filters via queryparameters aan de URL meegegeven. Hierdoor weet de server bij het opnieuw laden van de pagina precies welke filters actief zijn, en kunnen de juiste inputs opnieuw als ‘checked’ worden weergegeven. Dit ging echter ook niet zonder struggles, want ik liep tegen het probleem aan dat de url wel updaten bij het filteren maar er niks daadwerkelijk veranderde op de pagina, dit kwam dus letterlijk omdat er boven in de server.js nog een route voor /results verstopt was waardoor hij mijn route niet meenam. Hier kwam ik pas achter in week 7
 
-##Week 7 en 8
+## Week 7 en 8
 Deze week had ik dus de dubbele route verwijderd van de /results en het filtersysteem werkte eindelijk, dit was overduidelijk wel mijn grootste struggle dit blok, maar ben er wel achtergekomen dat het vaak de meest simpele en suffe dingen zijn die je code niet laten werken. Verder ben ik deze week teruggegaan naar de quiz (quiz.ejs) en heb ik de antwoorden van de quiz gekoppeld aan het filtersysteem van de resultatenpagina. Hier liep ik ook weer tegen hele simpele dingen aan, zo hadden de radio inputs op het einde allemaal saveAnswer(1, this.value), saveAnswer(2, this.value), saveAnswer(3, this.value) etc. Hierdoor kwam ik met deze data uit:
 {
   1: "no",
