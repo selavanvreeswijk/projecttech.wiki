@@ -363,7 +363,8 @@ Hierboven is ons storyboard te zien. Je ziet de weg die onze user persona Simone
 ![Resultaten-pagina-2 1](https://github.com/user-attachments/assets/884c332b-c569-4e0a-8484-6ecf6eab1e7b)
 
 ## Stijlgids
-Iris <3
+
+![image](https://github.com/user-attachments/assets/d922f9ed-e6e2-4e7f-ab9a-632231d6409e)
 
 
 ### Conceptontwikkeling
