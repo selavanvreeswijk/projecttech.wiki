@@ -55,13 +55,21 @@ Deze week stond weer in het teken van API! Maandag konden we eindelijk een abonn
 
 Hier kwam uit dat we voor nu 'GetAll' en 'GetById' nodig hadden; 'GetAll' voor de resultaten pagina, en 'GetById' voor de detailpagina. Echter, we hadden niet het juiste abonnement van de API om 'GetAll' te mogen gebruiken, alleen 'GetAllLite'. Daar heb ik dus als eerste wat testen mee gedaan om te kijken welke functionaliteiten we daar allemaal bij hadden. Dit was het verschil tussen 'GetAll' en 'GetAllLite':
 
-![getallvsgetalllite](https://github.com/user-attachments/assets/8a09a7af-0532-488d-8ef9-122de3cce50c)
+![getallvsgetalllite](https://github.com/user-attachments/assets/532acb10-dd6d-49ac-a4a4-d384dd19bdc7)
 
 Je kunt zien dat 'GetAll' echt de benodigde informatie heeft om het idee van onze website te laten werken. We moesten dus ons abonnement verhogen. Het hele groepje stemde hier gelukkig mee in.
 
-Vervolgens heb ik alle ejs pagina's verbonden met de API zodat deze data te gebruiken was in onze website.
+Het volgende dat ik had gedaan was ervoor zorgen dat de informatie uit de API te zien was op alle EJS pagina's. Dit heb ik gedaan door de _const_ die nodig waren van de API (de key, url en options) buiten elke functie te zetten zodat je het niet elke keer opnieuw neer hoeft te zetten:
+<img width="526" alt="url buiten function api" src="https://github.com/user-attachments/assets/bc6a6db7-5fa5-41f3-bede-f6e5a50ca6a6" />
+
+Binnen een functie hoefde je dan alleen maar de API te fetchen en het naar een JSON te laten antwoorden:
 
 <img width="686" alt="Screenshot 2025-03-24 at 20 14 42" src="https://github.com/user-attachments/assets/d69eb058-78ff-4d4c-aa6e-69182a6ab522" />
+
+Zo heb ik dat bij elke EJS pagina gedaan.
+
+### CommonJS
+Tussendoor heb ik ook nog de fout gekregen dat, zonder dat in mijn package.json stond, mijn javascript werd gelezen als ES Modules en niet als CommonJS. Het bleek uiteindelijk dat ik in mijn package.json _"type": "commonjs"_ moest schrijven, maar daar kwam ik pas achter na het aan Danny en Berry te vragen. Eerst was ik van plan wel ES Modules te gebruiken, aangezien ik had gevonden op internet dat dat een nieuwere versie is. Alleen hoorde ik dus later van Berry en Danny dat veel packages nog niet met ES Modules werken, dus toen zijn we toch terug gegaan naar CommonJS.
 
 ### Performance
 De site laadde nogal langzaam en ik dacht dat het aan de API lag, dus besloot ik alleen de sleutels in te laden die we nodig hadden voor de pagina. Samen met mijn groepje heb ik besloten welke we op de website wilden laten zien (dit is te zien bij het volgende kopje). De gekozen sleutels heb ik bij de asynchrone functie van de detailpagina in een const neergezet en anders genoemd, zodat het makkelijker was om aan te roepen.
@@ -69,7 +77,10 @@ De site laadde nogal langzaam en ik dacht dat het aan de API lag, dus besloot ik
 <img width="360" alt="Screenshot 2025-03-24 at 13 46 49" src="https://github.com/user-attachments/assets/f1bd6848-122b-4621-a247-71fea34830f7" />
 
 ### Google Docs 
-Ik heb voor mijn groepsgenootjes neergezet hoe je de API aan moet roepen in een Google docs:
+Als eerste heb ik opgeschreven welke informatie er allemaal te vinden is in de API, daarvan is er een selectie gemaakt welke we precies nodig hebben bij de detail. Zo kon ik alleen die in laten laden op de pagina, daarbij hoopte ik dat de website sneller zou laden (ook te lezen in het kopje hiervoor).
+<img width="457" alt="opgeschregven categorieen" src="https://github.com/user-attachments/assets/fcfd0d5c-b1ed-42b7-abb7-cd7e0e1f548b" />
+
+Daarnaast heb ik voor mijn groepsgenootjes neergezet hoe je de API in de detailpagina aan moet roepen in een Google docs:
 <img width="623" alt="Screenshot 2025-03-24 at 13 46 43" src="https://github.com/user-attachments/assets/de9f8f5c-a502-4674-9bc5-710cd5470625" />
 
 
@@ -85,12 +96,15 @@ Nee, want is zonde van de tijd om dat nog zelf erbij te schrijven.
 Rond de 255 zijn niet zo veel, ik zou het gewoon zo laten.
 
 # Week 7
+### API map
+Deze week heb ik weer de performance geprobeerd te verbeteren door als eerst per EJS pagina de benodigde sleutels te  registreren. Zo was bij de resultatenpagina alleen de naam, foto en het id van de plant nodig. Dit had ik zo in de code neergezet:
+<img width="625" alt="array per ejs pagina api" src="https://github.com/user-attachments/assets/68ca4865-e7e2-4337-bdf2-14235780f4c7" />
 
-maandag:
-api werkt nu met detailpagina, array niet gedaan van api want het is toch alleen maar tekst wat hij geeft
+Ik had een nieuwe constante aangemaakt met de _map+ functie van de _plants constante_, daarbij had ik dan dus alleen de drie sleutels nodig die ik op de resultatenpagina wilde laten zien. Deze constante moest ik ook meegeven bij het renderen van de pagina.
 
-dinsdag:
-performance verbetert met prefetch
+### Prefetchen
+Berry vertelde mij bij een feedbackgesprek dat de API eigenlijk alleen maar tekst geeft, dus de website niet langzaam kan zijn doordat er te veel tekst wordt 'gefetched'. Hierdoor ging ik 'op onderzoek uit' waardoor de site wel langzaam was. Aan de hand van de console.time() Method kon ik erachter komen waardoor de website lang moest laden als hij naar een nieuwe pagina ging. Na op veel verschillende plekken checken waar het kon gebeuren kwam ik erachter dat het fetchen API zelf gewoon heel lang duurde, soms wel 4 seconden. Aangezien we dit niet konden oplossen met de website heb ik ervoor gekozen alle informatie van de API te 'prefetchen'.
+Alle informatie van de planten 
 
 woesndag:
 favorieten toevoegen aan gebruiker met camiel, dit donderdag ook gedaan, zoeken op username in mongodb verandert naar zoeken op _id, wanr dat is sneller en 'more secure'
