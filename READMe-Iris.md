@@ -153,10 +153,28 @@ Na het uitwerken van de wireframes en het stijldocument heb ik deze omgezet naar
 
 </details>
 
+<details>
+<summary>Evaluatie met betrekking tot API</summary>
 
-## Fase 4: Evalueren
-- visuele weergave van de detail pagina, wellicht iconen
-- De lijst kan korter
+## Evalueren
+Tijdens de feedback sessie toonde ik de Hi-Fi Figma schermen die ik ontwikkeld had. Hierbij was ik nog niet helemaal overtuigd van de detailpagina en vroeg hierom aan het andere team wat zij hier anders zouden doen. Dit was achteraf gezien een wat te globale vraag, die ik wat had kunnen verfijnen, toch kwam hier wel antwoord uit waar ik wat aan had. De lijst aan eigenschappen stonden recht onder elkaar. De groep kwam met de feedback dat zij dit ten eerste een te lange lijst vonden en dat zij hier ook graag een visuele weergave voor zouden willen zien.
+
+De lijst aan eigenschappen die wij genoteerd hadden is voortgekomen uit de requirement list, echter hadden wij hier nog niet bij bekeken welke van deze eigenschappen in de API zitten. Luna-Jay heeft hier een overzicht van gemaakt. Vervolgens hebben wij deze met de groep ingedeeld in belangrijke eigenschappen, minder belangrijke eigenschappen en eigenschappen die uberhaubt niet nuttig zijn. Daar is het volgende uit gekomen:
+
+Belangrijk
+- Plantsoort
+- Hoeveel water
+- Hoeveel licht
+- Lengte van de Plant
+
+Minder belangrijk:
+- min/max temperatuur
+- verpotten
+- plantgroei
+- kleur van de bladeren
+
+
+</details>
 
 
 </details>
