@@ -172,10 +172,10 @@ Minder belangrijk:
 - verpotten
 - plantgroei
 - kleur van de bladeren
-
-
 </details>
-<summary>Grid- en list-vier</summary>
+
+<details>
+<summary>Grid- en list-view</summary>
 
 Deze week heb ik gewerkt aan de resultaten- en favorietenpagina. Aangezien we besloten hadden de gebruiker de keuze te geven om de planten op deze pagina in een lijst- of gridweergave te tonen, ben ik me gaan verdiepen in ListJS. De standaard radio buttons heb ik verborgen met display: none en daarna volledig gestyled volgens het Figma-ontwerp.
 
@@ -186,18 +186,42 @@ Het EJS-bestand is opgebouwd uit een ul met li-elementen, waarin de card-partial
 <img width="416" alt="Screenshot 2025-03-24 at 11 27 42" src="https://github.com/user-attachments/assets/03e4b688-c386-45a6-9557-594276cda6e3" />
 
 
-Vervolgens heb ik de radio-buttons voor het kiezen van een list-view of grid-view aan de praat gekregen met javascript.
+Vervolgens heb ik de radio-buttons voor het kiezen van een list-view of grid-view aan de praat gekregen met javascript. Deze code wisselt tussen een grid- en lijstweergave door CSS-klassen toe te voegen of te verwijderen.
 <img width="515" alt="Screenshot 2025-03-24 at 11 26 19" src="https://github.com/user-attachments/assets/5c3e576a-ed3a-4711-a86e-e2127f2849fe" />
+</details>
+
+<details>
+<summary>Filtreren en sorteren dropdown</summary>
 
 Vervolgens heb ik een sorteerbutton geïmplementeerd en deze gestyled met CSS. De button is echter nog niet functioneel, omdat ik moet wachten tot de connectie met de API verder is ontwikkeld.
 
 <img width="124" alt="Screenshot 2025-03-24 at 11 29 45" src="https://github.com/user-attachments/assets/e8e34140-3e77-4bd5-ac61-83098820d878" />
 
-Dit is nu hoe deze pagina's eruit zien:
+Dit is hoe deze pagina's eruit zien:
 
 <img width="320" alt="Screenshot 2025-03-24 at 12 11 39" src="https://github.com/user-attachments/assets/d9436a71-d0b2-41dd-a662-3bb2c766a09f" />
 
 <img width="320" alt="Screenshot 2025-03-24 at 12 12 00" src="https://github.com/user-attachments/assets/cf6d063a-b0ba-462c-a013-6c9e408afe08" />
+
+Na het zien van andere mensen hun werk raakte ik geïnspireerd om met iconen te werken voor deze buttons. Dit ben ik gaan implementeren in ons ontwerp. Voor zowel het sorteren als filtreren heb ik een icoon gezocht dat dit simpel, maar duidelijk weergeeft. Dit zijn de iconen, die ik heb gestyled volgens het stijlblad
+<img width="102" alt="Screenshot 2025-04-03 at 21 11 53" src="https://github.com/user-attachments/assets/5a689b6b-80a5-43a0-b21e-a9c8e372b774" />
+
+
+Wanneer je op de sorteer- of filterknop klikt:
+
+Het bijbehorende menu (sorteren of filteren) wordt geopend of gesloten, de knop en het icoon veranderen visueel door de active class en als het andere menu open was, wordt dit automatisch gesloten.
+
+<img width="549" alt="Screenshot 2025-04-03 at 21 11 04" src="https://github.com/user-attachments/assets/b53236ec-4bd9-42e0-baae-dd3075c61a64" />
+
+De volgende code sluit het sorteer- of filtermenu wanneer je buiten de knoppen of opties klikt. Hierdoor blijft de UI netjes en overzichtelijk.
+<img width="658" alt="Screenshot 2025-04-03 at 21 20 10" src="https://github.com/user-attachments/assets/7c2cc193-ba79-4dd0-a5cf-f9476f361f9e" />
+
+
+
+
+
+
+</details>
 
 
 
