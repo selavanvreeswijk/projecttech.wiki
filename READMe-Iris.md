@@ -178,6 +178,8 @@ Minder belangrijk:
 - verpotten
 - plantgroei
 - kleur van de bladeren
+
+Wij hebben er uiteindlijk voor gekozen de belangrijke elementen weer te geven met een illustratie en de minder belangrijke elementen met een dropdown. Om zo de ervaring voor de gebruikers te verbeteren.
 </details>
 
 <details>
