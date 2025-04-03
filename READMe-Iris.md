@@ -225,6 +225,9 @@ In de dropdown heb ik een form gemaakt die over dezelfde informatie beschikt als
 
 <img width="919" alt="Screenshot 2025-04-03 at 21 56 04" src="https://github.com/user-attachments/assets/17d261cd-1c95-44bf-bb1b-04854717e7ac" />
 
+<img width="559" alt="Screenshot 2025-04-03 at 21 58 49" src="https://github.com/user-attachments/assets/0a33cfe2-40a6-45b6-b008-cb61ba621682" />
+
+
 
 
 </details>
