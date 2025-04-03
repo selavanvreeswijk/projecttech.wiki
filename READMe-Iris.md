@@ -119,6 +119,12 @@ Ik begon met de letters ‘P’ en ‘M’ van Plant Match als basis en experime
 ### Uiteindelijke stijlblad
 <img width="658" alt="Screenshot 2025-04-03 at 20 27 20" src="https://github.com/user-attachments/assets/5ff5502a-14ae-4795-a00f-decfd5895cc9" />
 
+
+Na het maken van het stijlblad, ben ik direct begonnen met het verwerken van alle kleurencodes en gradients in de root. Zodat wij deze het gehele process makkelijk kunnen gebruiken
+
+![image](https://github.com/user-attachments/assets/b0eaf5b8-22a1-465c-a1fb-d42ec697280f)
+
+
 </details>
 
 <details>
