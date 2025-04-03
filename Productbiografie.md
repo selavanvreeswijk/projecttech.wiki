@@ -461,11 +461,7 @@ We hebben met het team afgesproken om het werk dat we persoonlijk maken op de ge
 
 # Fase 3: Prototyping
 
-_## Prototypeontwikkeling_
-_Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren_
-
-_## Documentatie_
-_Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling_
+Onze prototyping staat in de individuele ReadMe's. Voornamelijk bij Iris en Sela staat de Front-end. 
 
 </details>
 
