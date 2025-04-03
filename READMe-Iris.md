@@ -267,29 +267,21 @@ Ik heb mij veel bezig gehouden met svg's, deze stonden er in eerste instantie in
 Hierbij ben ik erachter gekomen dat een gradient niet direct in css is te stylen in de in de path moet worden geïmplementeerd.
 
 
-
-
 </details>
 
 
 <details>
-<summary>Week 6</summary>
+<summary>zoeken</summary>
+
+In de partial container heb ik ook een zoekbalk geïmplementeerd. Hiervoor heb ik de documentatie van ListJS op dlo bekeken om de theorie te begrijpen, vervolgens ben ik met ChatGPT aan de slag gegaan om codes te schrijven. Ik ben hier lange tijd mee bezig geweest en schreef hier lange code voor. Het bleef maar niet werken, ik besloot dit te laten liggen en hier later even met Luna-Jay naar te kijken. De codes zijn volledig opnieuw geschreven vanaf het begin. Hier waren uiteindelijk helemaal geen lange code en ChatGPT voor nodig. De documentatie was genoeg. Dit was voor mij wel even een besef moment dat ik niet voor alles direct ChatGPT te hulp schiet, maar ook andere bronnen raadpleeg. ChatGPT schrijft namelijk vaak veel langere code dan nodig is
+
+<img width="566" alt="Screenshot 2025-04-03 at 22 15 43" src="https://github.com/user-attachments/assets/a9a8bc97-4e17-4155-92da-f19be2da7d61" />
+
+
+![image](https://github.com/user-attachments/assets/33342e8b-ef5c-4d8d-abd7-d42b826fd801)
+
 </details>
 
-
-
-Vragen: 
-h1 verwerken in footer of zoals nu naast het sorteer element?
-
-Feedback
-- resultaten opslaan -> registreren
-- opslaan van favorieten -> registreren
-- handig om een flow te maken zodat het duidelijk is wanneer wat in beeld komt.
-- planten op de home pagina
-- niet direct de quiz 
-- resultaten quiz opslaan
-- bij detailpagina: 3/4 belangrijkste elementen visueel met iconen weergeven, de rest onderin als lijst
-- beschrijving van de plant overbodig, al helemaal gezien wij deze zelf zouden moeten schrijven.
 
 <details>
 <summary>Responsive</summary>
@@ -310,14 +302,4 @@ Voor de grid-view heb ik wel een media query gebruikt. Oorspronkelijk bestond de
 <img width="783" alt="Screenshot 2025-04-03 at 21 30 26" src="https://github.com/user-attachments/assets/b60b2bee-a6f4-4f06-9bd8-977fda473a97" />
 
 
-</details>
-
-<details>
-<summary>Week 7</summary>
-</details>
-<details>
-<summary>Week 8</summary>
-</details>
-<details>
-<summary>Week 9</summary>
 </details>
