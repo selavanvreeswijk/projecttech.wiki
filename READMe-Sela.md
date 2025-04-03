@@ -190,19 +190,21 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
 - Ik heb de detailpagina, quiz en het dashboard/ gebruikersprofiel gemaakt. 
 
 <img width="1112" alt="Screenshot 2025-03-25 at 14 49 17" src="https://github.com/user-attachments/assets/9e11c20b-41b8-45e7-9d33-c9e73712a467" />
+
 - Inspiratie bij Helix Sleep voor het opstellen van verschillende quiz vragen
 - Onderzocht of ik de input range zou kunnen stijlen, maar dat ziet er uit als veel werk en geen prioriteit momenteel. Ik heb daarvoor de volgende bronnen gebruikt: 
-   https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range, 
-https://css-tricks.com/styling-cross-browser-compatible-range-inputs-css/, 
-https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
-  en https://stackoverflow.com/questions/63392447/how-to-style-input-type-range. 
+
+   - https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range, 
+   - https://css-tricks.com/styling-cross-browser-compatible-range-inputs-css/, 
+   - https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
+   - https://stackoverflow.com/questions/63392447/how-to-style-input-type-range. 
 
 ![image](https://github.com/user-attachments/assets/27f2c246-ad0a-4d31-bf00-189bbdf9eac9)
 - Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Ik liep er op vast dat we hiervoor nog niks hadden, dus heb ik een moodboard gemaakt er inspiratie. 
 
 
 #### Waarmee heb ik geëxperimenteerd?
-- ![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
+![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
 
 Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren. 
 - Hierbij ook een kleine animatie van het roteren van de svg.
@@ -211,16 +213,24 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
+
+<img width="262" alt="Screenshot 2025-04-03 at 20 20 55" src="https://github.com/user-attachments/assets/3eee7504-ed64-4a56-b49c-bfc83ffa4af1" />
+
 - Feedback verwerken over onze Hi-Fi: het verwerken van icoontjes voor de meest gebruikte categorieën en niet alleen maar tekst gebruiken. De overige (relevante) categorieën heb ik in een drop-down menu weergegeven. 
 - Ik had eerst onderzocht over het maken van de quiz dat het eerste gedeelte door de BackEnd gedaan moest worden, maar heb dit aangepast zodat ik er zelf verder mee aan de slag kan. 
+
+
 ![Screenshot 2025-03-25 at 12 02 16 (2)](https://github.com/user-attachments/assets/c4f377c8-169b-4934-a881-2f293d02bd94)
 
 - Ik heb feedback verwerkt over de registreren pagina: veel van de eerdere velden die ik had waren irrelevant. 
 
 ![Screenshot 2025-03-28 at 09 38 41 (2)](https://github.com/user-attachments/assets/d586b343-126d-40bc-bda1-426889b721ab)
-- Ik heb ervoor gekozen om meer categorieën toe te voegen aan de detailpagina. Hierbij had ik initieel het idee 'style' en 'color of blooms' ook toe te voegen, maar niet elke plant heeft die. Ik heb geprobeerd om met JS in te stellen dat die alleen werden getoond, alleen dat lukte niet en ik heb het daarom gelaten. 
+
+- Ik heb ervoor gekozen om meer categorieën toe te voegen aan de detailpagina, dit sluit beter aan bij onze gebruikersbehoeften. Hierbij had ik onder andere het idee 'style' en 'color of blooms' ook toe te voegen, maar niet elke plant die uit de API komt heeft die. Hierom heb ik besloten die te laten, anders waren er veel lege velden. 
+
 <img width="299" alt="Screenshot 2025-03-28 at 12 00 39" src="https://github.com/user-attachments/assets/356c8f93-8309-4ac3-8e6b-1756be4d0975" />
 <img width="611" alt="Screenshot 2025-03-28 at 09 48 59" src="https://github.com/user-attachments/assets/af2d24d7-88dd-49f3-ae01-0106fb54499e" />
+<img width="261" alt="Screenshot 2025-04-03 at 20 22 49" src="https://github.com/user-attachments/assets/2c9fa777-a502-4ab0-aec6-f24f7b28ef19" />
 
 - Uit de API kwamen bij 'use' en 'color of leaf' en 'ideal light' er termen uit die niet altijd bruikbaar waren voor onze detailpagina. Dit kwam uit de feedback met klasgenoten. Hierom heb ik bij 'use' en 'color of leaf' bijvoorbeeld de tekst die in de html wordt weergeven aangepast, en bij 'ideal light' een verandering van het icoon aangemaakt. Hierin zijn twee opties vanuit de API: 'strong light' en 'full sun'. Ik heb ervoor gekozen dat bij 'full sun' je een zon ziet, en bij 'strong light' een wolk met een zon. De code daarvoor is hieronder te zien: 
 <img width="757" alt="Screenshot 2025-03-28 at 12 04 15" src="https://github.com/user-attachments/assets/78a0a468-0f68-4048-89cf-c24dbf7e78fd" />
@@ -242,31 +252,72 @@ Bij de quiz heb ik de volgende keuzes gemaakt:
 
 ### Product 
 #### Wat heb ik onderzocht?
+Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die ik heb gemaakt: home, quiz, detailpagina, inloggen, registreren, je wachtwoord veranderen en de header & footer partials. 
 
 ![Screenshot 2025-04-02 at 20 02 55 (2)](https://github.com/user-attachments/assets/9295df44-9456-4315-bbee-0b2ecc806ae4)
-- Carrousels bij index en detail. 
+
+- Ik heb een carrousel bij de homepagina en detailpagina gemaakt. Dit kwam als tip uit feedback met klasgenoten. 
 
 <img width="468" alt="Screenshot 2025-04-02 at 20 02 16" src="https://github.com/user-attachments/assets/a8fa9b34-2364-4eaa-a8d0-35ca55bd85ef" />
+<img width="318" alt="Screenshot 2025-04-03 at 19 54 16" src="https://github.com/user-attachments/assets/75319c17-515f-4c5d-b8f8-88ae31e13289" />
 
-- SetTimer functie die in seconden afloopt voor na het invullen van een formulier. Dit was ook nieuw voor mij. Wanneer een gebruiker een formulier heeft ingevuld, krijgt deze nu feedback terug van het scherm over wat hij heeft ingevuld. Bij log-in bijvoorbeeld dat de gebruiker succesvol is ingelogd of dat het wachtwoord succesvol is veranderd bij wachtwoord veranderen. Ik heb bij dit icoon ook een kleine gradient animatie gemaakt voor een kleurenovergang. Wanneer de gebruiker nu feedback krijgt, verschijnt er een scherm en loopt daar in seconden af over hoeveel seconden het scherm wordt weggedaan. 
+- Ik heb de SetTimer functie die in seconden afloopt voor na het invullen van een formulier toegevoegd. Cijfers in beeld brengen die aflopen waren nieuw voor mij. Wanneer een gebruiker een formulier heeft ingevuld, krijgt deze nu feedback terug van het scherm over wat hij heeft ingevuld. Bij log-in bijvoorbeeld dat de gebruiker succesvol is ingelogd of dat het wachtwoord succesvol is veranderd bij wachtwoord veranderen. Ik heb bij dit icoon ook een kleine gradient animatie gemaakt voor een kleurenovergang. Wanneer de gebruiker nu feedback krijgt, verschijnt er een scherm en loopt daar in seconden af over hoeveel seconden het scherm wordt weggedaan. Zo hoeft de gebruiker niet op een knop te klikken wanneer de actie is voltooid, maar krijgt hij wel feedback.
 
 #### Waarmee heb ik geëxperimenteerd?
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/6526916c-5b9d-49cf-b801-6b4865df3f6e)
 
-- Carrousel animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna in JS heb gedaan.
+- Carrousel animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna met JS heb gedaan.
 
 
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/d18326f3-a82d-4c92-b3db-b1b8364cad86)
+
 - Gradient svg animatie met kleurenovergang. Al onze iconen hebben een gradient, maar de iconen op de index, quiz homepagina, het dashboard nadat je bent ingelogd en de succespagina wanneer het inloggen is gelukt heb ik een kleurenanimatie gegeven. Op de index is die heel opvallend, omdat het de indexpagina is. Op de andere pagina's heb ik die minder opvallend gemaakt zodat de gebruiker zich meer op de content focust, maar deze wel ziet. 
+
+
+<img width="424" alt="Screenshot 2025-04-03 at 19 47 51" src="https://github.com/user-attachments/assets/fbc687cf-e7d1-4d95-96b8-f405d6f6b18e" />
+<img width="190" alt="Screenshot 2025-04-03 at 19 47 01" src="https://github.com/user-attachments/assets/6ae439b1-5218-4f8a-b253-02d9f69ab63d" />
+
+- Ik heb bij de homepagina van quiz het icoon dat ik had gevonden een gradient kleurenanimatie en een lichte verandering in scale gegeven als animatie. Het was mijn idee om hier een icoon toe te voegen, zodat de pagina er wat toegankelijker uitziet. Hierbij vond mijn groepje mijn eerste gevonden illustratie minder, en ben ik uiteindelijk bij deze plant terechtgekomen. 
+
+
+<img width="308" alt="Screenshot 2025-04-03 at 19 49 01" src="https://github.com/user-attachments/assets/09c4267f-9452-413e-9321-14764b2c0a80" />
+
+- De buttons op alle pagina's heb ik gestijld naar de buttons voor in het stijlblad. 
+
+
+<img width="147" alt="Screenshot 2025-04-03 at 19 51 09" src="https://github.com/user-attachments/assets/d7011643-2af3-452c-89a7-635db40d25a2" />
+
+- Vanuit de backend hoorden we dat voor de detailpagina er een loading icoon nodig was, dus heb ik deze gif van een plant gevonden. 
+
+
+<img width="281" alt="Screenshot 2025-04-03 at 19 52 50" src="https://github.com/user-attachments/assets/40f0c161-2448-4876-945f-6a5b623db785" />
+<img width="294" alt="Screenshot 2025-04-03 at 19 52 23" src="https://github.com/user-attachments/assets/51c1698a-929f-4332-a9f5-70f9acab5cd5" />
+
+- De formulieren pagina's inputvelden heb ik een groene border + shadow gegeven wanneer gebruiker iets aan het invullen is, en een rode error wanneer dit niet voldoet aan de bij ons bekende gegevens. 
 
 
 ![Screenshot 2025-04-02 at 20 00 45 (2)](https://github.com/user-attachments/assets/59f666d3-d105-4d04-b855-2bec6466d624)
 
-- Voor de quiz heb ik een pop-up gemaakt wanneer de gebruiker klikt op het overslaan van de quiz. De gebruiker heeft de optie om de quiz over te slaan als deze er toch geen behoefte aan heeft, en door middel van deze po-up wordt dat aan de gebruiker getoont. 
+- Voor de quiz heb ik een pop-up gemaakt wanneer de gebruiker klikt op het overslaan van de quiz. De gebruiker heeft de optie om de quiz over te slaan als deze er toch geen behoefte aan heeft, en door middel van deze po-up wordt dat aan de gebruiker getoont. Dit heb ik geïmplementeerd voor een optimale gebruikerservaring. 
+
+<img width="320" alt="Screenshot 2025-04-03 at 20 12 46" src="https://github.com/user-attachments/assets/15ba716e-c149-43d2-85a6-190cd1f88ee3" />
+<img width="698" alt="Screenshot 2025-04-03 at 20 13 28" src="https://github.com/user-attachments/assets/18542f75-96ae-476a-bbb2-c1742cfe7ee7" />
+
+Ik heb leren werken met een progressiebar. Met de code wordt de voortgang van de quiz berekent, het resultaat gedeeld door het aantal vragen en vermenigvuldigd met 100. Deze waarde wordt vervolgens aan de progressiebar toegekend zodat de balk bijgewerkt wordt. Hierna wordt met de saveAnwser() functie dat antwoord opgeslagen voor de volgende vraag. Hierbij laat hij de content van de huidige vraag niet meer zien, en gaat hij door naar de volgende vraag, waarbij de progressiebar veranderd. 
+
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
 - Automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. Index is meer ter inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. Hierbij is de carrousel op de homepagina dus een slideshow geworden met een animatie in JS. Na overleg met mijn groepje leek ons dat handiger op de homepagina, zodat je op de detailpagina er wel doorheen kan scrollen. Op de homepagina is die dus puur voor inspiratie. Ik had nog niet gewerkt met een carrousel dus dit was leuk om te onderzoeken. 
+- De carrousel bij de homepagina had eerst een optie om de details van planten te zien: 'see details', maar na overleg met mijn team heb ik die weggelaten. Aangezien de carrousel nu een slideshow is, leek het ons niet nodig daar die optie see details in te behouden. Ik heb wel de mogelijkheid gelaten om op een plant te klikken en dan direct naar de detailpagina te gaan. 
 - Ik heb ervoor gekozen geen forgot password vraag te doen bij het inloggen. 
+
+<img width="319" alt="Screenshot 2025-04-03 at 19 56 50" src="https://github.com/user-attachments/assets/b10f5f4e-bc0f-4b54-8d7f-cd08489372c9" />
+
+- Ik heb het dashboard/ gebruikersprofiel uitgewerkt. Hierbij heb ik gekozen voor drie hoofdcategorieën als acties die de gebruiker kan doen: de favorieten bekijken, de resultaten bekijken of de quiz opnieuw doen. Zo kan de gebruiker vanuit het dashboard de belangrijkste functionaliteiten van de app op een rijtje zien. Als secundaire opties heb ik toegevoegd dat de gebruiker kan uitloggen of het wachtwoord kan veranderen. Het gebruikersprofiel hoeft niet uitgebreid te zijn voor onze website. 
+
+<img width="315" alt="Screenshot 2025-04-03 at 16 42 36" src="https://github.com/user-attachments/assets/54ec4782-814a-4724-8d3c-6c351402598a" />
+
+- Op de homepagina heb ik een optie 'see all plants' toegevoegd. Deze heb ik onder de carrousel geplaatst zodat gebruikers eerst daarop focussen, maar ze wel de mogelijkheid geef om direct naar de resultatenpagina te gaan en alle planten te zien. Zo heb ik ook de button op de indexpagina 'start quiz' genoemd in plaats van 'start', zodat het duidelijk is dat er na de homepagina een quiz komt. 
 
 </details>
