@@ -25,7 +25,7 @@ Samen met Iris heb ik de API's die we hadden verder onderzocht, ook of deze übe
 Verder heb ik samen met Iris lo-fi wireframes gemaakt in Figma en vervolgens heb ik hiervan een wireflow gemaakt in Miro. Hier kwam ik er wel achter dat we een aantal elementen misten in de wireframes (zoals naar de favorieten pagina gaan en een pagina om in te loggen) en deze heb ik toegevoegd. Het was nog best wel puzzelen om de wireframes zo neer te zetten, dat de wireflow goed verliep. De wireflow en wireframes zijn te zien in de productbiografie.
 
 ### Javascript
-Als laatste heb ik samen met mijn groepje de regels van Javascript bedacht en verder gepraat over de regels van html, css en Github. Ook heb ik bekeken hoe we het beste kunnen starten in Github.
+Als laatste heb ik samen met mijn groepje de regels van Javascript bedacht en verder gepraat over de regels van html, css en Github. Ook heb ik bekeken hoe we het beste kunnen starten in Github. De regels voor Javascript die ik had opgezet zijn te zien in de productbiografie. Ik heb deze gevonden door naar regels te kijken bij andere projecten.
 
 # Week 5
 ### API
@@ -45,20 +45,25 @@ Gelukkig was ik vorige week een bruikbare API tegengekomen op Reddit die alleen 
 
 
 ### Github team
-Verder hebben we ook uitgevogeld hoe Github in een team precies werkt. We begonnen met in teamverband werken via Github Desktop, maar nadat we erachter kwamen (en te horen kregen) dat dit niet de beste manier was om ermee te werken, hebben we het via VSCode gedaan. Dat was nog een heel gepuzzel, omdat ik niet meteen begreep hoe ik op mijn VSCode kon laten verbinden met Github, maar het is uiteindelijk wel gelukt! Daarnaast zijn we bezig geweest met de branches en regels aanmaken voor pull requests en merging.
+Verder hebben we ook uitgevogeld hoe Github in een team precies werkt. We begonnen met in teamverband werken via Github Desktop, maar nadat we erachter kwamen (en te horen kregen) dat dit niet de beste manier was om ermee te werken, hebben we het via VSCode gedaan. Dat was nog een heel gepuzzel, omdat ik niet meteen begreep hoe ik op mijn VSCode kon laten verbinden met Github, maar het is uiteindelijk wel gelukt! Daarnaast zijn we bezig geweest met de branches en regels aanmaken voor pull requests en merging. Zo hebben we afgesproken dat, als je een pull request aanmaakt, je hem zelf niet mag accepteren. Iemand anders moet dat altijd doen.
 
 # Week 6
 ### API
-Deze week stond weer in het teken van API! Maandag konden we eindelijk een abonnement afsluiten bij de Houseplants API van RapidAPI en konden we echt aan de slag. Ik heb als eerste uitgezocht welke links van de API we nodig hadden per pagina:
+Deze week stond weer in het teken van API! Maandag konden we eindelijk een abonnement afsluiten bij de Houseplants API van RapidAPI en konden we echt aan de slag. Op RapidAPI waren verschillende manieren te zien hoe je de API kon fetchen. Deze waren verdeeld in een aantal categorieën:
 
 <img width="251" alt="Screenshot 2025-03-24 at 20 10 04" src="https://github.com/user-attachments/assets/29ded006-5d29-41df-8109-69633aecfcc2" />
 
-Hier kwam uit dat we voor nu 'GetAll' en 'GetById' nodig hadden; 'GetAll' voor de resultaten pagina, en 'GetById' voor de detailpagina. Echter, we hadden niet het juiste abonnement van de API om 'GetAll' te mogen gebruiken, alleen 'GetAllLite', waar nier de juiste informatie in zat. We moesten dus het abonnement verhogen. 
+Hier kwam uit dat we voor nu 'GetAll' en 'GetById' nodig hadden; 'GetAll' voor de resultaten pagina, en 'GetById' voor de detailpagina. Echter, we hadden niet het juiste abonnement van de API om 'GetAll' te mogen gebruiken, alleen 'GetAllLite'. Daar heb ik dus als eerste wat testen mee gedaan om te kijken welke functionaliteiten we daar allemaal bij hadden. Dit was het verschil tussen 'GetAll' en 'GetAllLite':
+
+![getallvsgetalllite](https://github.com/user-attachments/assets/8a09a7af-0532-488d-8ef9-122de3cce50c)
+
+Je kunt zien dat 'GetAll' echt de benodigde informatie heeft om het idee van onze website te laten werken. We moesten dus ons abonnement verhogen. Het hele groepje stemde hier gelukkig mee in.
 
 Vervolgens heb ik alle ejs pagina's verbonden met de API zodat deze data te gebruiken was in onze website.
 
 <img width="686" alt="Screenshot 2025-03-24 at 20 14 42" src="https://github.com/user-attachments/assets/d69eb058-78ff-4d4c-aa6e-69182a6ab522" />
 
+### Performance
 De site laadde nogal langzaam en ik dacht dat het aan de API lag, dus besloot ik alleen de sleutels in te laden die we nodig hadden voor de pagina. Samen met mijn groepje heb ik besloten welke we op de website wilden laten zien (dit is te zien bij het volgende kopje). De gekozen sleutels heb ik bij de asynchrone functie van de detailpagina in een const neergezet en anders genoemd, zodat het makkelijker was om aan te roepen.
 
 <img width="360" alt="Screenshot 2025-03-24 at 13 46 49" src="https://github.com/user-attachments/assets/f1bd6848-122b-4621-a247-71fea34830f7" />
@@ -80,6 +85,7 @@ Nee, want is zonde van de tijd om dat nog zelf erbij te schrijven.
 Rond de 255 zijn niet zo veel, ik zou het gewoon zo laten.
 
 # Week 7
+
 maandag:
 api werkt nu met detailpagina, array niet gedaan van api want het is toch alleen maar tekst wat hij geeft
 
