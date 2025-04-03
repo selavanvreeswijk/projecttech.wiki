@@ -193,6 +193,9 @@ Uit de feedback sessie bleek dat mensen het fijner vinden eerst de grid-view te 
 
 <img width="633" alt="Screenshot 2025-04-03 at 22 01 21" src="https://github.com/user-attachments/assets/a7460233-7513-4c12-b48c-d69a25aacc32" />
 
+![image](https://github.com/user-attachments/assets/ffe86bdd-01c3-4000-981d-bc16a172e445)
+
+
 </details>
 
 <details>
@@ -295,11 +298,17 @@ Feedback
 
 Ik heb de website responsive gemaakt. Enkele weken geleden hielp Sanne ’t Hooft me mijn portfolio te optimaliseren met minder code, wat ik nu heb toegepast op ‘Plant Match’.
 Ik heb alle pagina’s nagelopen en me vooral gericht op de breedte van elementen, de code hieronder is hier een voorbeeld van. Door Width: min(92%, 60em); toe te passen is het element met slechts één regel code responsive, gezien het kijkt naar het kleinste element. Veel elementen hadden voorheen een breedte met vaste waarde dit heb ik op deze manier veranderd. Hierdoor heb ik heel weinig media queries hoeven gebruiken.
+
+
 <img width="452" alt="image" src="https://github.com/user-attachments/assets/22e44bc7-2422-49a4-972a-29d73cfff60b" />
 
 
 Voor de grid-view heb ik wel een media query gebruikt. Oorspronkelijk bestond deze uit twee kolommen, maar vanaf een schermbreedte van 40em wordt dit uitgebreid naar drie kolommen.
+
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/8b5228a7-51ca-43fb-865b-50461fa261b4" />
+
+<img width="783" alt="Screenshot 2025-04-03 at 21 30 26" src="https://github.com/user-attachments/assets/b60b2bee-a6f4-4f06-9bd8-977fda473a97" />
+
 
 </details>
 
