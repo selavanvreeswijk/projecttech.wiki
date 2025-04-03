@@ -271,9 +271,12 @@ Hierbij ben ik erachter gekomen dat een gradient niet direct in css is te stylen
 
 
 <details>
-<summary>zoeken</summary>
+<summary>Zoeken</summary>
 
-In de partial container heb ik ook een zoekbalk geïmplementeerd. Hiervoor heb ik de documentatie van ListJS op dlo bekeken om de theorie te begrijpen, vervolgens ben ik met ChatGPT aan de slag gegaan om codes te schrijven. Ik ben hier lange tijd mee bezig geweest en schreef hier lange code voor. Het bleef maar niet werken, ik besloot dit te laten liggen en hier later even met Luna-Jay naar te kijken. De codes zijn volledig opnieuw geschreven vanaf het begin. Hier waren uiteindelijk helemaal geen lange code en ChatGPT voor nodig. De documentatie was genoeg. Dit was voor mij wel even een besef moment dat ik niet voor alles direct ChatGPT te hulp schiet, maar ook andere bronnen raadpleeg. ChatGPT schrijft namelijk vaak veel langere code dan nodig is
+### Zoeken
+In de partial container heb ik ook een zoekbalk geïmplementeerd. Hiervoor heb ik de documentatie van ListJS op dlo bekeken om de theorie te begrijpen, vervolgens ben ik met ChatGPT aan de slag gegaan om codes te schrijven. Ik ben hier lange tijd mee bezig geweest en schreef hier lange code voor. Het bleef maar niet werken, ik besloot dit te laten liggen en hier later even met Luna-Jay naar te kijken. 
+
+De codes zijn volledig opnieuw geschreven vanaf het begin. Hier waren uiteindelijk helemaal geen lange code en ChatGPT voor nodig. De documentatie was genoeg. Dit was voor mij wel even een besef moment dat ik niet voor alles direct ChatGPT te hulp schiet, maar ook andere bronnen raadpleeg. ChatGPT schrijft namelijk vaak veel langere code dan nodig is
 
 <img width="566" alt="Screenshot 2025-04-03 at 22 15 43" src="https://github.com/user-attachments/assets/a9a8bc97-4e17-4155-92da-f19be2da7d61" />
 
