@@ -240,6 +240,8 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 - Ook heb ik de mogelijkheid om te plant te delen toegevoegd. Dit kwam uit onze feedback ronde. 
 
 Bij de quiz heb ik de volgende keuzes gemaakt:
+<img width="912" alt="Screenshot 2025-04-03 at 20 41 38" src="https://github.com/user-attachments/assets/6ab734b1-a739-4d95-97de-5f2ab51315d9" />
+
 - Alleen maar checkboxes of radio boxes gebruikt als input ipv 'option' en 'range'. Ik heb heel lang lopen stoeien met die opties en ze wilden niet werken. 
 - Bij vraag 5 van de quiz checkboxes geselecteerd omdat je er daar meerdere wilt aanklikken. 
 - Gekozen voor alleen de 'next' button en niet meer de previous button. Na mijn onderzoek naar quiz UI Design/ mijn moodboard leek het me onnodig die daar te behouden. 
@@ -267,6 +269,7 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 - Ik heb de SetTimer functie die in seconden afloopt voor na het invullen van een formulier toegevoegd. Cijfers in beeld brengen die aflopen waren nieuw voor mij. Wanneer een gebruiker een formulier heeft ingevuld, krijgt deze nu feedback terug van het scherm over wat hij heeft ingevuld. Bij log-in bijvoorbeeld dat de gebruiker succesvol is ingelogd of dat het wachtwoord succesvol is veranderd bij wachtwoord veranderen. Ik heb bij dit icoon ook een kleine gradient animatie gemaakt voor een kleurenovergang. Wanneer de gebruiker nu feedback krijgt, verschijnt er een scherm en loopt daar in seconden af over hoeveel seconden het scherm wordt weggedaan. Zo hoeft de gebruiker niet op een knop te klikken wanneer de actie is voltooid, maar krijgt hij wel feedback.
 
 #### Waarmee heb ik geëxperimenteerd?
+<img width="792" alt="Screenshot 2025-04-03 at 20 40 02" src="https://github.com/user-attachments/assets/bc669d15-697c-4912-9d51-d93893fecd04" />
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/6526916c-5b9d-49cf-b801-6b4865df3f6e)
 
 - Carrousel oneindige animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna met JS heb gedaan.
@@ -301,11 +304,14 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 
 
 ![Screenshot 2025-04-02 at 20 00 45 (2)](https://github.com/user-attachments/assets/59f666d3-d105-4d04-b855-2bec6466d624)
+<img width="503" alt="Screenshot 2025-04-03 at 20 42 37" src="https://github.com/user-attachments/assets/3de8a30a-ae47-4794-858b-373588bdc1ab" />
+
 
 - Voor de quiz heb ik een pop-up gemaakt wanneer de gebruiker klikt op het overslaan van de quiz. De gebruiker heeft de optie om de quiz over te slaan als deze er toch geen behoefte aan heeft, en door middel van deze po-up wordt dat aan de gebruiker getoont. Dit heb ik geïmplementeerd voor een optimale gebruikerservaring. 
 
 <img width="320" alt="Screenshot 2025-04-03 at 20 12 46" src="https://github.com/user-attachments/assets/15ba716e-c149-43d2-85a6-190cd1f88ee3" />
 <img width="698" alt="Screenshot 2025-04-03 at 20 13 28" src="https://github.com/user-attachments/assets/18542f75-96ae-476a-bbb2-c1742cfe7ee7" />
+<img width="532" alt="Screenshot 2025-04-03 at 20 40 54" src="https://github.com/user-attachments/assets/a366ffc5-db58-4174-8e72-5d550cc2e837" />
 
 Ik heb leren werken met een progressiebar. Met de code wordt de voortgang van de quiz berekent, het resultaat gedeeld door het aantal vragen en vermenigvuldigd met 100. Deze waarde wordt vervolgens aan de progressiebar toegekend zodat de balk bijgewerkt wordt. Hierna wordt met de saveAnwser() functie dat antwoord opgeslagen voor de volgende vraag. Hierbij laat hij de content van de huidige vraag niet meer zien, en gaat hij door naar de volgende vraag, waarbij de progressiebar veranderd. 
 
@@ -328,6 +334,10 @@ Ik heb leren werken met een progressiebar. Met de code wordt de voortgang van de
 <img width="697" alt="Screenshot 2025-04-03 at 20 35 28" src="https://github.com/user-attachments/assets/bc2a5396-682f-4130-b101-64bf81f00e07" />
 
 - Bij de detailpagina kregen we als feedback om de knop die we daaronder hadden staan te benoemen naar 'share' en er dus een button van te maken dat gebruikers hun plant kunnen delen. Deze heb ik uitgewerkt.
+
+<img width="533" alt="Screenshot 2025-04-03 at 20 43 16" src="https://github.com/user-attachments/assets/761358e0-7c82-4e3e-991d-f059caf02582" />
+
+- De laatste 'next'-button bij quiz heb ik verandert naar 'finish' zodat de gebruiker weet dat de quiz klaar is. 
 
 
 </details>
