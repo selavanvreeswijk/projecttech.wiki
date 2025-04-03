@@ -235,7 +235,6 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 - Uit de API kwamen bij 'use' en 'color of leaf' en 'ideal light' er termen uit die niet altijd bruikbaar waren voor onze detailpagina. Dit kwam uit de feedback met klasgenoten. Hierom heb ik bij 'use' en 'color of leaf' bijvoorbeeld de tekst die in de html wordt weergeven aangepast, en bij 'ideal light' een verandering van het icoon aangemaakt. Hierin zijn twee opties vanuit de API: 'strong light' en 'full sun'. Ik heb ervoor gekozen dat bij 'full sun' je een zon ziet, en bij 'strong light' een wolk met een zon. De code daarvoor is hieronder te zien: 
 <img width="757" alt="Screenshot 2025-03-28 at 12 04 15" src="https://github.com/user-attachments/assets/78a0a468-0f68-4048-89cf-c24dbf7e78fd" />
 <img width="724" alt="Screenshot 2025-03-28 at 12 04 00" src="https://github.com/user-attachments/assets/79eefdc3-7c30-4ee6-bb0d-fcd4632000b8" />
-<img width="735" alt="Screenshot 2025-04-03 at 20 34 02" src="https://github.com/user-attachments/assets/76fbf4b6-74a9-4d72-9b64-c260f941283a" />
 
 
 - Ook heb ik de mogelijkheid om te plant te delen toegevoegd. Dit kwam uit onze feedback ronde. 
@@ -292,7 +291,6 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 <img width="147" alt="Screenshot 2025-04-03 at 19 51 09" src="https://github.com/user-attachments/assets/d7011643-2af3-452c-89a7-635db40d25a2" />
 <img width="559" alt="Screenshot 2025-04-03 at 20 33 19" src="https://github.com/user-attachments/assets/398f8c04-ae2d-426d-90cd-5f26f0c7319a" />
 
-
 - Vanuit de backend hoorden we dat voor de detailpagina er een loading icoon nodig was, dus heb ik deze gif van een plant gevonden. 
 
 
@@ -325,5 +323,11 @@ Ik heb leren werken met een progressiebar. Met de code wordt de voortgang van de
 <img width="315" alt="Screenshot 2025-04-03 at 16 42 36" src="https://github.com/user-attachments/assets/54ec4782-814a-4724-8d3c-6c351402598a" />
 
 - Op de homepagina heb ik een optie 'see all plants' toegevoegd. Deze heb ik onder de carrousel geplaatst zodat gebruikers eerst daarop focussen, maar ze wel de mogelijkheid geef om direct naar de resultatenpagina te gaan en alle planten te zien. Zo heb ik ook de button op de indexpagina 'start quiz' genoemd in plaats van 'start', zodat het duidelijk is dat er na de homepagina een quiz komt. 
+
+<img width="283" alt="Screenshot 2025-04-03 at 20 38 22" src="https://github.com/user-attachments/assets/c6eca9ae-4876-4077-82b0-377472fde128" />
+<img width="697" alt="Screenshot 2025-04-03 at 20 35 28" src="https://github.com/user-attachments/assets/bc2a5396-682f-4130-b101-64bf81f00e07" />
+
+- Bij de detailpagina kregen we als feedback om de knop die we daaronder hadden staan te benoemen naar 'share' en er dus een button van te maken dat gebruikers hun plant kunnen delen. Deze heb ik uitgewerkt.
+
 
 </details>
