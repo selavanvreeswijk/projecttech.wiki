@@ -235,6 +235,8 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 - Uit de API kwamen bij 'use' en 'color of leaf' en 'ideal light' er termen uit die niet altijd bruikbaar waren voor onze detailpagina. Dit kwam uit de feedback met klasgenoten. Hierom heb ik bij 'use' en 'color of leaf' bijvoorbeeld de tekst die in de html wordt weergeven aangepast, en bij 'ideal light' een verandering van het icoon aangemaakt. Hierin zijn twee opties vanuit de API: 'strong light' en 'full sun'. Ik heb ervoor gekozen dat bij 'full sun' je een zon ziet, en bij 'strong light' een wolk met een zon. De code daarvoor is hieronder te zien: 
 <img width="757" alt="Screenshot 2025-03-28 at 12 04 15" src="https://github.com/user-attachments/assets/78a0a468-0f68-4048-89cf-c24dbf7e78fd" />
 <img width="724" alt="Screenshot 2025-03-28 at 12 04 00" src="https://github.com/user-attachments/assets/79eefdc3-7c30-4ee6-bb0d-fcd4632000b8" />
+<img width="735" alt="Screenshot 2025-04-03 at 20 34 02" src="https://github.com/user-attachments/assets/76fbf4b6-74a9-4d72-9b64-c260f941283a" />
+
 
 - Ook heb ik de mogelijkheid om te plant te delen toegevoegd. Dit kwam uit onze feedback ronde. 
 
@@ -257,8 +259,6 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 ![Screenshot 2025-04-02 at 20 02 55 (2)](https://github.com/user-attachments/assets/9295df44-9456-4315-bbee-0b2ecc806ae4)
 <img width="319" alt="Screenshot 2025-04-03 at 20 09 04" src="https://github.com/user-attachments/assets/dfc35b22-1ace-4a30-9885-95067f5eaf69" />
 <img width="940" alt="Screenshot 2025-04-03 at 20 31 43" src="https://github.com/user-attachments/assets/ea9d3e72-0a38-4c42-970f-ddc02c68a441" />
-
-
 
 - Ik heb een carrousel bij de homepagina en detailpagina gemaakt. Dit kwam als tip uit feedback met klasgenoten. 
 
@@ -286,10 +286,12 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 
 <img width="308" alt="Screenshot 2025-04-03 at 19 49 01" src="https://github.com/user-attachments/assets/09c4267f-9452-413e-9321-14764b2c0a80" />
 
-- De buttons op alle pagina's heb ik gestijld naar de buttons voor in het stijlblad. 
+- De buttons op alle pagina's heb ik gestijld naar de buttons voor in het stijlblad. Deze heb ik in de algemene css gezet. 
 
 
 <img width="147" alt="Screenshot 2025-04-03 at 19 51 09" src="https://github.com/user-attachments/assets/d7011643-2af3-452c-89a7-635db40d25a2" />
+<img width="559" alt="Screenshot 2025-04-03 at 20 33 19" src="https://github.com/user-attachments/assets/398f8c04-ae2d-426d-90cd-5f26f0c7319a" />
+
 
 - Vanuit de backend hoorden we dat voor de detailpagina er een loading icoon nodig was, dus heb ik deze gif van een plant gevonden. 
 
