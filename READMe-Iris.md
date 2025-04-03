@@ -188,6 +188,11 @@ Het EJS-bestand is opgebouwd uit een ul met li-elementen, waarin de card-partial
 
 Vervolgens heb ik de radio-buttons voor het kiezen van een list-view of grid-view aan de praat gekregen met javascript. Deze code wisselt tussen een grid- en lijstweergave door CSS-klassen toe te voegen of te verwijderen.
 <img width="515" alt="Screenshot 2025-03-24 at 11 26 19" src="https://github.com/user-attachments/assets/5c3e576a-ed3a-4711-a86e-e2127f2849fe" />
+
+Uit de feedback sessie bleek dat mensen het fijner vinden eerst de grid-view te zien en later eventueel gerichter te kijken via list-view. Om deze reden heb ik deze omgedraaid, hiervoor moet de class in het ejs bestan ook worden veranderd naar grid-view.
+
+<img width="633" alt="Screenshot 2025-04-03 at 22 01 21" src="https://github.com/user-attachments/assets/a7460233-7513-4c12-b48c-d69a25aacc32" />
+
 </details>
 
 <details>
