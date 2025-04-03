@@ -1,10 +1,5 @@
 <details>
-<summary>Week 3</summary>
-
-## Fase 1: oriënteren
-
-
-## Fase 2: Conceptualiseren
+<summary>Conceptualiseren</summary>
 
 ### Jobstories
 
@@ -25,7 +20,7 @@ Na het uitwerken van ons app-concept als team, hebben we de eerste wireframes op
 ![filteren](https://github.com/user-attachments/assets/1a58b5bd-3c18-4509-abb3-6e574a6fd3aa)
 ![favorieten](https://github.com/user-attachments/assets/9d70c351-5e8f-42c6-843b-04033c17eba1)
 
-# Fase 4: Evalueren
+# Evalueren
 
 Ons concept werd erg positief ontvangen, maar na het presenteren van onze wireframes kwamen enkele onduidelijkheden naar voren. Zowel Berry als groep 2, met wie we deze week een feedbacksessie hadden, gaven aan dat de wireframes annotaties misten. Hoewel we ons concept mondeling goed konden toelichten, was de samenhang tussen de schermen niet direct duidelijk. Daarnaast stond op de detailpagina linksboven het label 'Home', wat voor verwarring zorgde over de functie van die pagina.
 
@@ -33,9 +28,7 @@ Voor de volgende week gaan we onze wireframes digitaliseren in Figma, wat direct
 
 </details>
 <details>
-<summary>Week 4</summary>
-
-## Fase 1: oriënteren
+<summary>Technische analyse</summary>
 
 ### Technische analyse
 Ik ben me gaan verdiepen in het vinden van een geschikte API voor onze plantenmatch. Bij de keuze voor een API is het belangrijk om te bepalen welke functionaliteiten en filteropties we nodig hebben. Voor onze app is het essentieel dat de API afbeeldingen van planten bevat, een korte beschrijving per plant biedt en beschikt over specifieke kenmerken die we kunnen integreren in ons filtersysteem.
@@ -82,10 +75,11 @@ Helaas is de Trefle API sinds 3 mei 2021 niet meer beschikbaar. Dit betekent dat
 Er is beperkte informatie beschikbaar over de Plant.id API, maar deze staat bekend om zijn geavanceerde plantidentificatietools en uitgebreide plantgegevens. Deze API biedt mogelijkheden voor het identificeren van planten en het verkrijgen van gedetailleerde informatie over verschillende soorten.
 
 Gezien onze vereisten voor filteropties zoals zonlicht, waterbehoefte en verzorgingsinstructies, lijkt de Perenual Plant API de meest geschikte keuze. Deze API biedt specifieke filtermogelijkheden die aansluiten bij onze behoeften en biedt daarnaast uitgebreide informatie en afbeeldingen van planten.
+</details>
 
-## Fase 2: Conceptualiseren
+<details>
+<summary>Stijlblad</summary>
 
-### Stijlblad
 De visuele identiteit van een app is erg belangrijk en bepaald erg de uitstraling van jouw app en bedrijf. Deze taak heb ik met liefde op mij genomen gezien dit iets is wat ik graag doe. 
 
 ### Mood board
@@ -123,12 +117,12 @@ Ik begon met de letters ‘P’ en ‘M’ van Plant Match als basis en experime
 
 
 ### Uiteindelijke stijlblad
-<img width="837" alt="Screenshot 2025-03-14 at 12 16 25" src="https://github.com/user-attachments/assets/3dd6ed1f-4428-4629-9507-3a42fdf349c9" />
+<img width="658" alt="Screenshot 2025-04-03 at 20 27 20" src="https://github.com/user-attachments/assets/5ff5502a-14ae-4795-a00f-decfd5895cc9" />
 
+</details>
 
-
-
-## Fase 3: Prototypen
+<details>
+<summary>Wireframes</summary>
 
 ### Wireframes 
 
@@ -157,6 +151,7 @@ Na het uitwerken van de wireframes en het stijldocument heb ik deze omgezet naar
 
 <img width="885" alt="Screenshot 2025-03-14 at 12 43 28" src="https://github.com/user-attachments/assets/6d6b7e49-bf81-4586-bcb2-08cd7f97da7d" />
 
+</details>
 
 
 ## Fase 4: Evalueren
