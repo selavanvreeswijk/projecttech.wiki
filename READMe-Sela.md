@@ -255,6 +255,8 @@ Bij de quiz heb ik de volgende keuzes gemaakt:
 Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die ik heb gemaakt: home, quiz, detailpagina, inloggen, registreren, je wachtwoord veranderen en de header & footer partials. 
 
 ![Screenshot 2025-04-02 at 20 02 55 (2)](https://github.com/user-attachments/assets/9295df44-9456-4315-bbee-0b2ecc806ae4)
+<img width="319" alt="Screenshot 2025-04-03 at 20 09 04" src="https://github.com/user-attachments/assets/dfc35b22-1ace-4a30-9885-95067f5eaf69" />
+
 
 - Ik heb een carrousel bij de homepagina en detailpagina gemaakt. Dit kwam als tip uit feedback met klasgenoten. 
 
