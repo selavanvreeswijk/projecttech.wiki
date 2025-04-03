@@ -264,7 +264,11 @@ Ik heb mij veel bezig gehouden met svg's, deze stonden er in eerste instantie in
 <img width="966" alt="Screenshot 2025-04-03 at 21 45 52" src="https://github.com/user-attachments/assets/0b0d66e4-cd29-4da8-993a-d43f3efd960e" />
 
 <img width="343" alt="Screenshot 2025-04-03 at 21 47 34" src="https://github.com/user-attachments/assets/27fb1009-d356-457b-8180-6af9b6e45d3b" />
+
 Hierbij ben ik erachter gekomen dat een gradient niet direct in css is te stylen in de in de path moet worden geïmplementeerd.
+
+![image](https://github.com/user-attachments/assets/1639b249-d2dd-452d-b257-3c10c6dc08be)
+
 
 
 </details>
