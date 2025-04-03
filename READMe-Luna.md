@@ -131,11 +131,49 @@ Nu moest er alleen nog code komen om deze favorieten te laten zien op de favorie
 Ik heb er daarnaast ook voor gezorgd dat MongoDB op UserId zoekt in plaats van username. Dat heb ik gekozen omdat dat veiliger is, maar ook sneller. Er is namelijk kans dat twee users dezelfde username hebben, maar dan hebben ze gegarandeerd niet hetzelfde Id.
 
 # Week 8
-maandag: 
-/dashboard veranderd naar /profile, error op inlogpagina als je gebruikersnaam/ww niet matchen, zoeken met list.js helpen met iris
-errors iedereen helpen met kleine dingen
-add to fav functie met groen hartje worden en je moet inloggen.
+### URL veranderd
+Deze week heb ik als allereerst ervoor gezorgd dat de /dashboard is veranderd naar /profile. Hier hebben we voor gekozen omdat _profile_ vaker wordt gebruikt dan _dashboard_ met de functionaliteiten die wij gebruiken zoals wachtwoord veranderen, uitloggen, eigen resultaten zien, etc. Een dashboard wordt vaker gebruikt om handelingen te doen die met de website te maken hebben. 
 
+### Zoekfunctie
+Iris had nogal wat gepuzzel met de zoekfunctie via List.js en had mij om hulp gevraagd. De berg code die ze had geschreven begreep ik niet helemaal, dus besloot ik eerst naar de basis te gaan. Ik ging kijken naar de uitleg op DLO en naar de code op de website van List.js zelf. Vervolgens zette ik die code op onze pagina (en dan Iris haar code tussen '//'), en dat werkte gelukkig al. Wel jammer voor Iris dat al haar code geschrapt kon worden.
+<img width="513" alt="zoekfunctie" src="https://github.com/user-attachments/assets/21b404ee-fb5a-4aec-8c75-270362ab56ad" />
+
+### Errors
+Ik heb er ook voor gezorgd dat errors te zien zijn tijdens het inloggen, registreren en het veranderen van je wachtwoord. Dit moest ik doen door de backend code die Camiel had geschreven aan te passen naar dat er _succes: true_ of _success: false_ staat. Vervolgens moest ik bij elk van de drie routes deze fetchen in de functie op de EJS pagina zelf. Vervolgens heb ik van de error elementen binnen de forms (die Sela had gemaakt) constantes aangemaakt en deze laten zien zodra de backend _success: false_ doorgaf.
+
+Javascript op de EJS pagina's
+![errors](https://github.com/user-attachments/assets/ca1e62dd-b458-49c4-8a25-f8a50da996c3)
+
+Javascript op de server.js (voorbeelden, bijna helemaal gemaakt door Camiel):
+
+<img width="586" alt="Screenshot 2025-04-03 at 22 11 30" src="https://github.com/user-attachments/assets/a96fd37c-50dd-4d75-bbf2-fc0f46c0e544" />
+<img width="760" alt="Screenshot 2025-04-03 at 22 11 37" src="https://github.com/user-attachments/assets/762388d4-4b69-43d9-8c18-2a60ae15145e" />
+
+### Related plants
+Na feedback hebben we te horen gekregen dat we nog wat missen op de detail en home pagina: de meest populaire planten en de planten die andere gebruikers hebben 'geliked'. Als eerste begon ik aan de planten die andere gebruikers ook hadden geliked. Hiervoor moest ik van de desbetreffende plant op de detailpagina kijken welke gebruikers die plant ook hadden geliked en vervolgens welke planten die gebruikers ook hadden geliked. Dit kon gelukkig allemaal via aggregate in MongoDB:
+<img width="710" alt="Screenshot 2025-04-03 at 22 15 32" src="https://github.com/user-attachments/assets/b397da7b-4e73-4433-b9c1-050a697bcb8b" />
+
+
+Achter de '//' staat de uitleg van wat alles doet, het duurde nog even voordat ik het helemaal begreep. Toen ik de _related plants_ had opgeslagen kon ik deze laten zien in de detailpagina:
+<img width="743" alt="Screenshot 2025-04-03 at 22 17 20" src="https://github.com/user-attachments/assets/e4832340-1aa9-4569-886c-8e8418d987e6" />
+
+Deze heb ik vervolgens met een forEach toegevoegd aan de detailpagina samen met Sela. Ik heb de code van de _cards_ gekopieerd en hierin geplakt. Het werkte gelukkig best snel.
+<img width="976" alt="Screenshot 2025-04-03 at 22 18 29" src="https://github.com/user-attachments/assets/8ee3e71f-3e87-4126-ada1-3168f23e7fcd" />
+
+### Most popular plants
+De meest populaire planten kon ik ook via aggregate verkrijgen van MongoDB, deze functie lijkt een beetje op de functie van de meest gelikete planten, alleen moet je alle favplants groeperen en sorteren van meest naar laagst frequent om zo een overzichtje te krijgen:
+<img width="699" alt="Screenshot 2025-04-03 at 22 20 06" src="https://github.com/user-attachments/assets/c8457d46-d762-4452-bfd6-2f4faf2b81b7" />
+
+Deze is ook met een forEach op de index pagina laten zien, een beetje hetzelfde als bij de detailpagina, alleen kan je deze planten niet toevoegen aan favorieten:
+<img width="441" alt="Screenshot 2025-04-03 at 22 21 52" src="https://github.com/user-attachments/assets/dcc24587-9aeb-4db6-8e3f-22fb6b569fb7" />
+
+
+### Add to favorites functie verbeteren
+De 'Add to favorites' functie verliep nog niet helemaal lekker omdat er veel verschillende 'event listeners' aan de button gekoppeld waren. Daarnaast werden de hartjes op de resultaten ook niet meer groen als je deze had ingedrukt, dus moest ik er op de laatste dag voor zorgen dat dit wel lukte. Dit heb ik gedaan door de verschillende functies die aan die button waren gekoppeld te 'smelten' tot één functie.
+<img width="477" alt="Screenshot 2025-04-03 at 22 25 03" src="https://github.com/user-attachments/assets/ed5b1ccb-8912-4486-9c53-e9f35deb63cc" />
+
+Deze functie is bij elke EJS pagina nét even anders, maar komt op hetzelde neer. 
 
 # Verbeterpunten toekomst
 - detail url hoeft eig neit
+- history back anders
