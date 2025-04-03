@@ -191,10 +191,10 @@ Vervolgens heb ik de radio-buttons voor het kiezen van een list-view of grid-vie
 </details>
 
 <details>
-<summary>Filtreren en sorteren dropdown</summary>
+<summary>Filtreren en sorteren</summary>
 
 
-### filtreren en sorteren
+### dropdown
 Ik heb een sorteerbutton geïmplementeerd en deze gestyled met CSS. De button is echter nog niet functioneel, omdat ik moet wachten tot de connectie met de API verder is ontwikkeld.
 
 <img width="124" alt="Screenshot 2025-03-24 at 11 29 45" src="https://github.com/user-attachments/assets/e8e34140-3e77-4bd5-ac61-83098820d878" />
@@ -219,13 +219,22 @@ Het bijbehorende menu (sorteren of filteren) wordt geopend of gesloten, de knop 
 De volgende code sluit het sorteer- of filtermenu wanneer je buiten de knoppen of opties klikt. Hierdoor blijft de UI netjes en overzichtelijk.
 <img width="658" alt="Screenshot 2025-04-03 at 21 20 10" src="https://github.com/user-attachments/assets/7c2cc193-ba79-4dd0-a5cf-f9476f361f9e" />
 
+### form
+
+In de dropdown heb ik een form gemaakt die over dezelfde informatie beschikt als de quiz die Sela aan het maken is. Ik heb hier gekozen voor het gebruik van radio-buttons, gezien de gebruiker zo maar één optie kan selecteren. Elke span heeft meerdere labels met dezelfde naam, zo kun je één radio-button kiezen uit de labels met de zelfde naam.
+
+<img width="919" alt="Screenshot 2025-04-03 at 21 56 04" src="https://github.com/user-attachments/assets/17d261cd-1c95-44bf-bb1b-04854717e7ac" />
+
+
+
 </details>
 
 
 <details>
 
 <summary>Code efficiënter schrijven</summary>
-Na het ontwikkelen van zowel de resultaten- als de favorietenpagina, bleek er veel code-overlap te zijn, aangezien het design vrijwel identiek was. Om dit te vermijden, heb ik veel gebruikgemaakt van herbruikbare classes, zodat ik dezelfde code op beide pagina's kon toepassen zonder duplicatie. De styles en JavaScript had ik in eerste instatie rechtstreeks in het EJS-bestand verwerkt. De styles heb ik geïmplementeerd in onze style.css, daarnaast heb ik een script.js bestand aangemaakt in de statische map om de JavaScript-code voor de front-end uit te voeren. Oorspronkelijk had ik het script toegevoegd aan de server.js, maar dit werkte natuurlijk niet, omdat de server geen DOM-elementen herkent.
+
+Na het ontwikkelen van zowel de resultaten- als de favorieten pagina, bleek er veel code-overlap te zijn, aangezien het design vrijwel identiek was. Om dit te vermijden, heb ik veel gebruikgemaakt van herbruikbare classes, zodat ik dezelfde code op beide pagina's kon toepassen zonder duplicatie. De styles en JavaScript had ik in eerste instatie rechtstreeks in het EJS-bestand verwerkt. De styles heb ik geïmplementeerd in onze style.css, daarnaast heb ik een script.js bestand aangemaakt in de statische map om de JavaScript-code voor de front-end uit te voeren. Oorspronkelijk had ik het script toegevoegd aan de server.js, maar dit werkte natuurlijk niet, omdat de server geen DOM-elementen herkent.
 
 
 
