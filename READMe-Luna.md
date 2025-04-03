@@ -98,6 +98,7 @@ Rond de 255 zijn niet zo veel, ik zou het gewoon zo laten.
 # Week 7
 ### API map
 Deze week heb ik weer de performance geprobeerd te verbeteren door als eerst per EJS pagina de benodigde sleutels te  registreren. Zo was bij de resultatenpagina alleen de naam, foto en het id van de plant nodig. Dit had ik zo in de code neergezet:
+
 <img width="625" alt="array per ejs pagina api" src="https://github.com/user-attachments/assets/68ca4865-e7e2-4337-bdf2-14235780f4c7" />
 
 Ik had een nieuwe constante aangemaakt met de _map+ functie van de _plants constante_, daarbij had ik dan dus alleen de drie sleutels nodig die ik op de resultatenpagina wilde laten zien. Deze constante moest ik ook meegeven bij het renderen van de pagina.
@@ -105,26 +106,32 @@ Ik had een nieuwe constante aangemaakt met de _map+ functie van de _plants const
 ### Prefetchen
 Berry vertelde mij bij een feedbackgesprek dat de API eigenlijk alleen maar tekst geeft, dus de website niet langzaam kan zijn doordat er te veel tekst wordt 'gefetched'. Hierdoor ging ik 'op onderzoek uit' waardoor de site wel langzaam was. Aan de hand van de console.time() Method kon ik erachter komen waardoor de website lang moest laden als hij naar een nieuwe pagina ging. Na op veel verschillende plekken checken waar het kon gebeuren kwam ik erachter dat het fetchen API zelf gewoon heel lang duurde, soms wel 4 seconden. Aangezien we dit niet konden oplossen met de website heb ik ervoor gekozen alle informatie van de API te 'prefetchen'.
 Alle informatie van de planten wordt zodra de website wordt geladen gefetched zodat de gebruiker niet op elke pagina hoeft te wachten:
+
 <img width="699" alt="prefetchen" src="https://github.com/user-attachments/assets/a9e8d8ee-91a9-49de-969c-9a7c5ef6a292" />
 
 Dit was alleen niet mogelijk voor de detailpagina omdat we daarbij een aparte URL van de API gingen gebruiken, dus hebben we gekozen om een animatie te gebruiken bij het laden van de pagina. Dit heeft Sela gedaan.
 
 ### Add to favorites functie
 We wilden het ook mogelijk maken om planten toe te voegen aan favorieten, dit moest ook opgeslagen worden per gebruiker. Hiervoor moest een nieuwe 'sleutel' worden toegevoegd aan de users in de mongoDB collection. Dit was uiteindelijk relatief simpel te doen; er moest zowat één extra woord toegevoegd worden aan de code:
+
 <img width="713" alt="favplant toegevoegd code" src="https://github.com/user-attachments/assets/a3af4b3e-6c6f-4192-b9ce-767d9190a5ae" />
 
 Vervolgens moest er een POST route worden toegevoegd in de backend om ook echt de desbetreffende plant toe te voegen aan de gebruiker in mongoDB. 
 Als eerste moet er worden gecheckt of de gebruiker wel echt ingelogd is. Als dit het geval is wordt de user en diens Id opgehaald en opgeslagen in een constante. Als het plantId (te halen uit de 'body' in het EJS bestand) al tussen de _favplant_ array staat, wordt deze eruit gehaald ($pull). Als dit niet het geval is, wordt de plantId toegevoegd:
+
 <img width="767" alt="addtofav code" src="https://github.com/user-attachments/assets/06955083-38dd-4fe5-8497-d219810bf4d9" />
 
 Vervolgens heb ik een functie toegevoegd aan het EJS dat, zodra het hartje wordt aangeklikt, de POST route wordt geactiveerd en dus de bijbehorende plant aan favorieten wordt toegevoegd. De HTML staat verbonden met deze functie via een 'onclick'.
+
 <img width="744" alt="addtofav in ejs" src="https://github.com/user-attachments/assets/5f6b4e1e-f786-4234-b4c4-931949436930" />
 Iris heeft daarbij ervoor gezorgd dat het hartje groen wordt zodra deze wordt aangeklikt.
 
 Na testen was te zien dat het werkte! De favorieten worden aan MongoDB toegevoegd:
+
 <img width="722" alt="fav is teoegevoegd aan mongodb" src="https://github.com/user-attachments/assets/174c7565-799e-40f5-8b07-c9ed31884d5b" />
 
 Nu moest er alleen nog code komen om deze favorieten te laten zien op de favorietenpagina. In de server.js heb ik een GET functie aangemaakt als je op de favorietenpagina komt. Als eerste checkt hij weer of de gebruiker is ingelogd. Dan zoekt hij deze gebruiker op in MongoDB en zoekt hij alle PlantId's, die hij dan stopt in een favoriteplants constante:
+
 <img width="652" alt="backend fav pagina" src="https://github.com/user-attachments/assets/c5650a20-0396-440c-8618-225ea9088702" />
 
 
@@ -136,12 +143,14 @@ Deze week heb ik als allereerst ervoor gezorgd dat de /dashboard is veranderd na
 
 ### Zoekfunctie
 Iris had nogal wat gepuzzel met de zoekfunctie via List.js en had mij om hulp gevraagd. De berg code die ze had geschreven begreep ik niet helemaal, dus besloot ik eerst naar de basis te gaan. Ik ging kijken naar de uitleg op DLO en naar de code op de website van List.js zelf. Vervolgens zette ik die code op onze pagina (en dan Iris haar code tussen '//'), en dat werkte gelukkig al. Wel jammer voor Iris dat al haar code geschrapt kon worden.
+
 <img width="513" alt="zoekfunctie" src="https://github.com/user-attachments/assets/21b404ee-fb5a-4aec-8c75-270362ab56ad" />
 
 ### Errors
 Ik heb er ook voor gezorgd dat errors te zien zijn tijdens het inloggen, registreren en het veranderen van je wachtwoord. Dit moest ik doen door de backend code die Camiel had geschreven aan te passen naar dat er _succes: true_ of _success: false_ staat. Vervolgens moest ik bij elk van de drie routes deze fetchen in de functie op de EJS pagina zelf. Vervolgens heb ik van de error elementen binnen de forms (die Sela had gemaakt) constantes aangemaakt en deze laten zien zodra de backend _success: false_ doorgaf.
 
 Javascript op de EJS pagina's
+
 ![errors](https://github.com/user-attachments/assets/ca1e62dd-b458-49c4-8a25-f8a50da996c3)
 
 Javascript op de server.js (voorbeelden, bijna helemaal gemaakt door Camiel):
@@ -151,10 +160,12 @@ Javascript op de server.js (voorbeelden, bijna helemaal gemaakt door Camiel):
 
 ### Related plants
 Na feedback hebben we te horen gekregen dat we nog wat missen op de detail en home pagina: de meest populaire planten en de planten die andere gebruikers hebben 'geliked'. Als eerste begon ik aan de planten die andere gebruikers ook hadden geliked. Hiervoor moest ik van de desbetreffende plant op de detailpagina kijken welke gebruikers die plant ook hadden geliked en vervolgens welke planten die gebruikers ook hadden geliked. Dit kon gelukkig allemaal via aggregate in MongoDB:
+
 <img width="710" alt="Screenshot 2025-04-03 at 22 15 32" src="https://github.com/user-attachments/assets/b397da7b-4e73-4433-b9c1-050a697bcb8b" />
 
 
 Achter de '//' staat de uitleg van wat alles doet, het duurde nog even voordat ik het helemaal begreep. Toen ik de _related plants_ had opgeslagen kon ik deze laten zien in de detailpagina:
+
 <img width="743" alt="Screenshot 2025-04-03 at 22 17 20" src="https://github.com/user-attachments/assets/e4832340-1aa9-4569-886c-8e8418d987e6" />
 
 Deze heb ik vervolgens met een forEach toegevoegd aan de detailpagina samen met Sela. Ik heb de code van de _cards_ gekopieerd en hierin geplakt. Het werkte gelukkig best snel.
@@ -162,18 +173,30 @@ Deze heb ik vervolgens met een forEach toegevoegd aan de detailpagina samen met 
 
 ### Most popular plants
 De meest populaire planten kon ik ook via aggregate verkrijgen van MongoDB, deze functie lijkt een beetje op de functie van de meest gelikete planten, alleen moet je alle favplants groeperen en sorteren van meest naar laagst frequent om zo een overzichtje te krijgen:
+
 <img width="699" alt="Screenshot 2025-04-03 at 22 20 06" src="https://github.com/user-attachments/assets/c8457d46-d762-4452-bfd6-2f4faf2b81b7" />
 
 Deze is ook met een forEach op de index pagina laten zien, een beetje hetzelfde als bij de detailpagina, alleen kan je deze planten niet toevoegen aan favorieten:
+
 <img width="441" alt="Screenshot 2025-04-03 at 22 21 52" src="https://github.com/user-attachments/assets/dcc24587-9aeb-4db6-8e3f-22fb6b569fb7" />
 
 
 ### Add to favorites functie verbeteren
 De 'Add to favorites' functie verliep nog niet helemaal lekker omdat er veel verschillende 'event listeners' aan de button gekoppeld waren. Daarnaast werden de hartjes op de resultaten ook niet meer groen als je deze had ingedrukt, dus moest ik er op de laatste dag voor zorgen dat dit wel lukte. Dit heb ik gedaan door de verschillende functies die aan die button waren gekoppeld te 'smelten' tot één functie.
+
 <img width="477" alt="Screenshot 2025-04-03 at 22 25 03" src="https://github.com/user-attachments/assets/ed5b1ccb-8912-4486-9c53-e9f35deb63cc" />
 
-Deze functie is bij elke EJS pagina nét even anders, maar komt op hetzelde neer. 
+Deze functie is bij elke EJS pagina nét even anders, maar komt op hetzelfde neer. De class 'clicked' zorgt ervoor dat het hartje gevuld raakt. Bij de 'else' is het probleem dat de gebruiker nog niet is ingelogd, dus wordt deze doorverwezen naar de login pagina.
+
+Als laatste heb ik ook nog ervoor gezorgd dat de server.js checkt of een plant al toegevoegd is aan de gebruiker zijn favorieten, als dit het geval is, wordt de class 'clicked' ook toegevoegd aan het hartje en is deze dus al groen gekleurd.
+
+<img width="543" alt="Screenshot 2025-04-03 at 22 29 42" src="https://github.com/user-attachments/assets/a4031231-c820-42fb-a1b0-522172687893" />
+
+<img width="505" alt="Screenshot 2025-04-03 at 22 30 18" src="https://github.com/user-attachments/assets/150b2982-da40-428f-a413-167d15178c06" />
+
+Hij checkt dus of het plantId al bij de gebruiker staat in MongoDB, als dit het geval is geeft hij _isFavorite: true_ door en gaat de javascript in de frontend hier reactie op geven door de class 'clicked' toe te voegen of niet.
 
 # Verbeterpunten toekomst
-- detail url hoeft eig neit
-- history back anders
+Als we nog wat meer tijd hadden gehad, had ik ervoor gezorgd dat het fetchen van de API met de andere URL niet hoefde maar gewoon met de URL om alle planten te gebruiken, want eigenlijk staat daar ook alle informatie in. Ik besefte mij dit pas te laat en had toen al andere prioriteiten gesteld om dit te fixen.
+
+Ook heb ik ervoor gezorgd dat de 'terugknop' werkt door history.back() toe te voegen, alleen werkt dit niet optimaal. Als je bijvoorbeeld binnen de detailpagina gaat doorlinken naar andere planten bij Related Plants, en je dan op de terugknop drukt, ga je weer terug naar de vorige plant. Terwijl je eigenlijk naar de resultatenpagina terug had willen gaan.
