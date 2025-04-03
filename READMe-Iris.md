@@ -175,15 +175,8 @@ Minder belangrijk:
 
 
 </details>
+<summary>Grid- en list-vier</summary>
 
-
-</details>
-<details>
-<summary>Week 5</summary>
-</details>
-<details>
-<summary>Week 6</summary>
-</details>
 Deze week heb ik gewerkt aan de resultaten- en favorietenpagina. Aangezien we besloten hadden de gebruiker de keuze te geven om de planten op deze pagina in een lijst- of gridweergave te tonen, ben ik me gaan verdiepen in ListJS. De standaard radio buttons heb ik verborgen met display: none en daarna volledig gestyled volgens het Figma-ontwerp.
 
 <img width="78" alt="Screenshot 2025-03-24 at 11 26 55" src="https://github.com/user-attachments/assets/d791a335-675c-465e-8b09-329d0f4b2056" />
@@ -213,6 +206,18 @@ Na het ontwikkelen van zowel de resultaten- als de favorietenpagina, bleek er ve
 Naast het maken van deze pagina's heb ik ook de svg's in de footer aangepast. Deze svg's stonden er in eerste instantie in met het img element. Deze heb ik er met het svg path in verwerkt. Hierdoor heb ik het kunnen stylen in css.
 
 <img width="318" alt="Screenshot 2025-03-24 at 12 21 13" src="https://github.com/user-attachments/assets/8db74c1b-89f4-4d6b-84c9-d5c683791497" />
+
+
+
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+</details>
+<details>
+<summary>Week 6</summary>
+</details>
 
 
 
