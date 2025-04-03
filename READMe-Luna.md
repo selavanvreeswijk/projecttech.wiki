@@ -104,14 +104,38 @@ Ik had een nieuwe constante aangemaakt met de _map+ functie van de _plants const
 
 ### Prefetchen
 Berry vertelde mij bij een feedbackgesprek dat de API eigenlijk alleen maar tekst geeft, dus de website niet langzaam kan zijn doordat er te veel tekst wordt 'gefetched'. Hierdoor ging ik 'op onderzoek uit' waardoor de site wel langzaam was. Aan de hand van de console.time() Method kon ik erachter komen waardoor de website lang moest laden als hij naar een nieuwe pagina ging. Na op veel verschillende plekken checken waar het kon gebeuren kwam ik erachter dat het fetchen API zelf gewoon heel lang duurde, soms wel 4 seconden. Aangezien we dit niet konden oplossen met de website heb ik ervoor gekozen alle informatie van de API te 'prefetchen'.
-Alle informatie van de planten 
+Alle informatie van de planten wordt zodra de website wordt geladen gefetched zodat de gebruiker niet op elke pagina hoeft te wachten:
+<img width="699" alt="prefetchen" src="https://github.com/user-attachments/assets/a9e8d8ee-91a9-49de-969c-9a7c5ef6a292" />
 
-woesndag:
-favorieten toevoegen aan gebruiker met camiel, dit donderdag ook gedaan, zoeken op username in mongodb verandert naar zoeken op _id, wanr dat is sneller en 'more secure'
+Dit was alleen niet mogelijk voor de detailpagina omdat we daarbij een aparte URL van de API gingen gebruiken, dus hebben we gekozen om een animatie te gebruiken bij het laden van de pagina. Dit heeft Sela gedaan.
 
-vrijdag: favorieten werkt nu via mongodb, probleem was dat mijn ip nog niet was bevoegd, ik mag nu mijn ip's bevoegen via mongodb. Favorieten zijn nu ook te zien op favorieten pagina en je krijgt popups dat het werkt.
+### Add to favorites functie
+We wilden het ook mogelijk maken om planten toe te voegen aan favorieten, dit moest ook opgeslagen worden per gebruiker. Hiervoor moest een nieuwe 'sleutel' worden toegevoegd aan de users in de mongoDB collection. Dit was uiteindelijk relatief simpel te doen; er moest zowat één extra woord toegevoegd worden aan de code:
+<img width="713" alt="favplant toegevoegd code" src="https://github.com/user-attachments/assets/a3af4b3e-6c6f-4192-b9ce-767d9190a5ae" />
 
+Vervolgens moest er een POST route worden toegevoegd in de backend om ook echt de desbetreffende plant toe te voegen aan de gebruiker in mongoDB. 
+Als eerste moet er worden gecheckt of de gebruiker wel echt ingelogd is. Als dit het geval is wordt de user en diens Id opgehaald en opgeslagen in een constante. Als het plantId (te halen uit de 'body' in het EJS bestand) al tussen de _favplant_ array staat, wordt deze eruit gehaald ($pull). Als dit niet het geval is, wordt de plantId toegevoegd:
+<img width="767" alt="addtofav code" src="https://github.com/user-attachments/assets/06955083-38dd-4fe5-8497-d219810bf4d9" />
+
+Vervolgens heb ik een functie toegevoegd aan het EJS dat, zodra het hartje wordt aangeklikt, de POST route wordt geactiveerd en dus de bijbehorende plant aan favorieten wordt toegevoegd. De HTML staat verbonden met deze functie via een 'onclick'.
+<img width="744" alt="addtofav in ejs" src="https://github.com/user-attachments/assets/5f6b4e1e-f786-4234-b4c4-931949436930" />
+Iris heeft daarbij ervoor gezorgd dat het hartje groen wordt zodra deze wordt aangeklikt.
+
+Na testen was te zien dat het werkte! De favorieten worden aan MongoDB toegevoegd:
+<img width="722" alt="fav is teoegevoegd aan mongodb" src="https://github.com/user-attachments/assets/174c7565-799e-40f5-8b07-c9ed31884d5b" />
+
+Nu moest er alleen nog code komen om deze favorieten te laten zien op de favorietenpagina. In de server.js heb ik een GET functie aangemaakt als je op de favorietenpagina komt. Als eerste checkt hij weer of de gebruiker is ingelogd. Dan zoekt hij deze gebruiker op in MongoDB en zoekt hij alle PlantId's, die hij dan stopt in een favoriteplants constante:
+<img width="652" alt="backend fav pagina" src="https://github.com/user-attachments/assets/c5650a20-0396-440c-8618-225ea9088702" />
+
+
+Ik heb er daarnaast ook voor gezorgd dat MongoDB op UserId zoekt in plaats van username. Dat heb ik gekozen omdat dat veiliger is, maar ook sneller. Er is namelijk kans dat twee users dezelfde username hebben, maar dan hebben ze gegarandeerd niet hetzelfde Id.
 
 # Week 8
 maandag: 
 /dashboard veranderd naar /profile, error op inlogpagina als je gebruikersnaam/ww niet matchen, zoeken met list.js helpen met iris
+errors iedereen helpen met kleine dingen
+add to fav functie met groen hartje worden en je moet inloggen.
+
+
+# Verbeterpunten toekomst
+- detail url hoeft eig neit
