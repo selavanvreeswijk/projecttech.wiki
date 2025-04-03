@@ -93,7 +93,7 @@ Voor de concurrentie analyse heb ik drie onderdelen concurrenten gevonden die ee
 
 ##### Onze conceptnaam
 ![Untitled - Frame 1](https://github.com/user-attachments/assets/fe4cdf8f-e2bd-4d42-a029-2d50da48b917)
-Voor onze conceptnaam heb ik na overleg met mijn groepje verschillende mogelijkheden onderzocht en uitgewerkt. Hierna kozen we unaniem de naam PlantMatch.
+Voor onze conceptnaam heb ik verschillende mogelijkheden onderzocht en uitgewerkt. Hierna kozen we unaniem de naam PlantMatch.
 
 ##### User Persona
 ![(Inglés)](https://github.com/user-attachments/assets/f47e60f3-e2a4-4784-8a1f-072c0d1c46a1)
@@ -111,18 +111,17 @@ Ik heb het storyboard gemaakt. Hierbij heb ik ervoor gekozen om het hele proces 
 
 ### Product 
 #### Wat heb ik onderzocht?
-- Localhost goed laten werken
 <img width="1512" alt="Screenshot 2025-03-16 at 16 49 57" src="https://github.com/user-attachments/assets/2a1984fc-e992-4cb0-8a54-3a3ccd230c64" />
-Het duurde even voordat localhost bij mij weer werkte zoals in de lesopdracht. Wanneer ik die opdracht wederom volgde, lukte het maar niet om het in mijn url te krijgen. Hier heb ik veel tijd aan besteed omdat dit mij verkeerd was geadviseerd. Ga ik nog even navragen. 
+Het duurde even voordat localhost bij mij weer werkte zoals in de lesopdracht. Wanneer ik die opdracht wederom volgde, lukte het maar niet om het in mijn url te krijgen. Hier heb ik veel tijd aan besteed.
 
 - De juiste bestandsstructuur aanmaken
 <img width="190" alt="Screenshot 2025-03-16 at 16 54 12" src="https://github.com/user-attachments/assets/ba5b9846-c906-498f-a139-dc495ffe0aa1" />
-Hierbij heb ik ook de juiste bestandsstructuur aangemaakt, die die we eerst hadden klopte niet. Nu kunnen mijn partials zichtbaar zijn op de index pagina.
+Hierbij heb ik ook de juiste bestandsstructuur aangemaakt, die die we eerst hadden klopte niet. Nu zijn mijn partials zichtbaar op de index pagina.
 
 - De syntax van EJS bestanden importeren
 <img width="1512" alt="Screenshot 2025-03-16 at 16 55 13" src="https://github.com/user-attachments/assets/ba9d9928-7d1e-424d-90c0-68d4d1c4f800" />
 <img width="1096" alt="Screenshot 2025-03-16 at 16 55 59" src="https://github.com/user-attachments/assets/61b42879-3c51-4a9c-88ff-92b59d2e2c52" />
-En uiteindelijk heb ik met de juiste syntax mijn gemaakte header en footer live kunnen krijgen op de homepagina. Deze moeten wel nog aangepast worden maar het is een begin! 
+En uiteindelijk heb ik met de juiste syntax mijn gemaakte header en footer live kunnen krijgen op de homepagina. Deze moeten wel nog aangepast worden maar het is een begin.
 
 #### Waarmee heb ik geëxperimenteerd?
 - De header en footer maken
@@ -173,10 +172,10 @@ Ook voor de favicon, was het nu nodig om een ico-bestand te importeren om het te
 Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API te koppelen. Na twee dagen hiermee te stoeien, heb ik dit losgelaten en overgedragen aan de backend. 
 
 ### Feedback tijdens feedbacksessie 
-- [ ] Op de homepagina ook een overzicht maken van de mogelijke planten, het aantrekkelijk maken voor gebruikers
-- [ ] Niet direct beginnen met de quiz op de homepagina
+- [x] Op de homepagina ook een overzicht maken van de mogelijke planten, het aantrekkelijk maken voor gebruikers
+- [x] Niet direct beginnen met de quiz op de homepagina
 - [x] Bij registreren alleen het mailadres en wachtwoord qua optie. Het zou evt ook alleen de username kunnen zijn, alleen zou de gebruiker dan niet het wachtwoord kunnen veranderen
-- [ ] Na de quiz pas het inloggen aanbieden. Wel de knop in de inlogbalk onderaan laten staan 
+- [x] Na de quiz pas het inloggen aanbieden. Wel de knop in de inlogbalk onderaan laten staan 
 - [x] Beschrijving van de plant is niet nodig
 - [x] Op de detailpagina met icoontjes bijvoorbeeld de drie belangrijkste aantonen en dan een optie eronder met 'zie meer' waar je dan meer details ziet 
 
@@ -188,7 +187,7 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
 
 ### Product 
 #### Wat heb ik onderzocht?
-- Ik heb de detailpagina, quiz en het dashboard gemaakt. 
+- Ik heb de detailpagina, quiz en het dashboard/ gebruikersprofiel gemaakt. 
 
 <img width="1112" alt="Screenshot 2025-03-25 at 14 49 17" src="https://github.com/user-attachments/assets/9e11c20b-41b8-45e7-9d33-c9e73712a467" />
 - Inspiratie bij Helix Sleep voor het opstellen van verschillende quiz vragen
@@ -199,7 +198,8 @@ https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-br
   en https://stackoverflow.com/questions/63392447/how-to-style-input-type-range. 
 
 ![image](https://github.com/user-attachments/assets/27f2c246-ad0a-4d31-bf00-189bbdf9eac9)
-- Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Voor de quiz heb ik een moodboard gemaakt.
+- Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Ik liep er op vast dat we hiervoor nog niks hadden, dus heb ik een moodboard gemaakt er inspiratie. 
+
 
 #### Waarmee heb ik geëxperimenteerd?
 - ![Screenshot 2025-03-25 at 11 55 11 (2)](https://github.com/user-attachments/assets/10a0a1b4-87b4-48b3-a4a6-b9bc83a43a9d)
@@ -229,9 +229,9 @@ Het gebruiken van een toggle op mijn svg om een drop-down te visualiseren.
 - Ook heb ik de mogelijkheid om te plant te delen toegevoegd. Dit kwam uit onze feedback ronde. 
 
 Bij de quiz heb ik de volgende keuzes gemaakt:
-- Alleen maar checkboxes or radio boxes gebruikt als input ipv 'option' en 'range'. Ik heb heel lang lopen stoeien met die opties en ze wilden niet werken. 
+- Alleen maar checkboxes of radio boxes gebruikt als input ipv 'option' en 'range'. Ik heb heel lang lopen stoeien met die opties en ze wilden niet werken. 
 - Bij vraag 5 van de quiz checkboxes geselecteerd omdat je er daar meerdere wilt aanklikken. 
-- Gekozen voor alleen de 'next' button en niet meer de previous button. Na mijn onderzoek naar quiz UI Design leek het me onnodig die daar te behouden. 
+- Gekozen voor alleen de 'next' button en niet meer de previous button. Na mijn onderzoek naar quiz UI Design/ mijn moodboard leek het me onnodig die daar te behouden. 
 - Ik had een errorfunctie geïmplementeerd wanneer je op de next-button klikte, maar die werkte moeizaam en ik heb er uiteindelijk voor gekozen de next button te laten verschijnen wanneer je op een inputveld hebt geklikt. Na onderzoek in mijn moodboard, bleek dat bij veel UI's ze geen previous button implementeren, dus leek dat me ook niet meer nodig. 
 
 </details>
@@ -244,28 +244,29 @@ Bij de quiz heb ik de volgende keuzes gemaakt:
 #### Wat heb ik onderzocht?
 
 ![Screenshot 2025-04-02 at 20 02 55 (2)](https://github.com/user-attachments/assets/9295df44-9456-4315-bbee-0b2ecc806ae4)
-- Carrousels bij index en detail
+- Carrousels bij index en detail. 
 
 <img width="468" alt="Screenshot 2025-04-02 at 20 02 16" src="https://github.com/user-attachments/assets/a8fa9b34-2364-4eaa-a8d0-35ca55bd85ef" />
 
-- SetTimer functie die in seconden afloopt voor na het invullen van een formulier. 
+- SetTimer functie die in seconden afloopt voor na het invullen van een formulier. Dit was ook nieuw voor mij. Wanneer een gebruiker een formulier heeft ingevuld, krijgt deze nu feedback terug van het scherm over wat hij heeft ingevuld. Bij log-in bijvoorbeeld dat de gebruiker succesvol is ingelogd of dat het wachtwoord succesvol is veranderd bij wachtwoord veranderen. Ik heb bij dit icoon ook een kleine gradient animatie gemaakt voor een kleurenovergang. Wanneer de gebruiker nu feedback krijgt, verschijnt er een scherm en loopt daar in seconden af over hoeveel seconden het scherm wordt weggedaan. 
 
 #### Waarmee heb ik geëxperimenteerd?
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/6526916c-5b9d-49cf-b801-6b4865df3f6e)
 
-- Carrousel animatie
+- Carrousel animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna in JS heb gedaan.
+
 
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/d18326f3-a82d-4c92-b3db-b1b8364cad86)
-- Gradient svg animatie met kleurenovergang 
+- Gradient svg animatie met kleurenovergang. Al onze iconen hebben een gradient, maar de iconen op de index, quiz homepagina, het dashboard nadat je bent ingelogd en de succespagina wanneer het inloggen is gelukt heb ik een kleurenanimatie gegeven. Op de index is die heel opvallend, omdat het de indexpagina is. Op de andere pagina's heb ik die minder opvallend gemaakt zodat de gebruiker zich meer op de content focust, maar deze wel ziet. 
 
 
 ![Screenshot 2025-04-02 at 20 00 45 (2)](https://github.com/user-attachments/assets/59f666d3-d105-4d04-b855-2bec6466d624)
 
-- Pop-up gemaakt voor quiz
+- Voor de quiz heb ik een pop-up gemaakt wanneer de gebruiker klikt op het overslaan van de quiz. De gebruiker heeft de optie om de quiz over te slaan als deze er toch geen behoefte aan heeft, en door middel van deze po-up wordt dat aan de gebruiker getoont. 
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
-- Automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. index is meer inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. 
-- Geen forgot password vraag bij inloggen.
+- Automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. Index is meer ter inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. Hierbij is de carrousel op de homepagina dus een slideshow geworden met een animatie in JS. Na overleg met mijn groepje leek ons dat handiger op de homepagina, zodat je op de detailpagina er wel doorheen kan scrollen. Op de homepagina is die dus puur voor inspiratie. Ik had nog niet gewerkt met een carrousel dus dit was leuk om te onderzoeken. 
+- Ik heb ervoor gekozen geen forgot password vraag te doen bij het inloggen. 
 
 </details>
