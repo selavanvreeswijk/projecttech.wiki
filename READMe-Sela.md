@@ -268,7 +268,7 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 #### Waarmee heb ik geëxperimenteerd?
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/6526916c-5b9d-49cf-b801-6b4865df3f6e)
 
-- Carrousel animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna met JS heb gedaan.
+- Carrousel oneindige animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna met JS heb gedaan.
 
 
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/d18326f3-a82d-4c92-b3db-b1b8364cad86)
@@ -310,7 +310,7 @@ Ik heb leren werken met een progressiebar. Met de code wordt de voortgang van de
 
 ### Proces
 #### Welke keuzes heb ik gemaakt en waarom? 
-- Automatische carrousel bij index en bij detail kan je er zelf doorheen scrollen voor gemak. Index is meer ter inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. Hierbij is de carrousel op de homepagina dus een slideshow geworden met een animatie in JS. Na overleg met mijn groepje leek ons dat handiger op de homepagina, zodat je op de detailpagina er wel doorheen kan scrollen. Op de homepagina is die dus puur voor inspiratie. Ik had nog niet gewerkt met een carrousel dus dit was leuk om te onderzoeken. 
+- Bij de homepagina heb ik een automatische en oneindige carrousel gemaakt. Bij detail kan je er zelf doorheen scrollen voor gemak. Index is meer ter inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. Hierbij is de carrousel op de homepagina dus een slideshow geworden met een animatie in JS. Na overleg met mijn groepje leek ons dat handiger op de homepagina, zodat je op de detailpagina er wel doorheen kan scrollen. Op de homepagina is die dus puur voor inspiratie. Ik had nog niet gewerkt met een carrousel dus dit was leuk om te onderzoeken. 
 - De carrousel bij de homepagina had eerst een optie om de details van planten te zien: 'see details', maar na overleg met mijn team heb ik die weggelaten. Aangezien de carrousel nu een slideshow is, leek het ons niet nodig daar die optie see details in te behouden. Ik heb wel de mogelijkheid gelaten om op een plant te klikken en dan direct naar de detailpagina te gaan. 
 - Ik heb ervoor gekozen geen forgot password vraag te doen bij het inloggen. 
 
