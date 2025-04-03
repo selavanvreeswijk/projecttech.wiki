@@ -544,8 +544,36 @@ Het is mogelijk om de resultaten van de quiz op te slaan. Zou je dit na de quiz 
 _"Irritant als dat op de quiz-pagina is. Misschien een andere feature dat je een account moet aanmaken. Bijvoorbeeld bij favorieten. Hoeft niet per se bij quiz of resultaten. -> Nu wanneer je op een plant aan favorieten toevoegen klikt een pop-up met “Wil je je plant aan favorieten toevoegen? Log dan in”. Dáár de optie ingeven om in te loggen."_
 
 #### Team 6 
+Hieronder volgt de feedback die uit het testen met team 6 kwam:
+- Schuifbalk bij de quiz begrijpen ze, is goed idee.
+- Progress bar verwarrend omdat het lijkt alsof er twee sliders zijn.
+- Het was nog een beetje vaag dat er in de quiz een 'text field' was, deze was namelijk nog erg kort.
+- Radio button is makkelijker dan een slider of 'text field'.
+- Resultaten pagina ziet er goed uit.
+- Beginnen met een grid view in plaats van de list view op de resultatenpagina.
+- Detailpagina: Taal is nog onduidelijk, klikt als jargon.
+- Detailpagina: Bullet points nog een beetje vaag qua hiërarchie.
+- Na het registreren niet meer opnieuw hoeven inloggen -> direct naar profielpagina.
 
-Luna <3
+Antwoorden op de vragen:
+
+Wil je op de homepagina een voorbeeld van mogelijke planten zien?
+_"Beetje sfeerproefje, iets meer een vibe afgeven. Het is nu nog vrij leeg."_
+
+
+Hoe lang zou je willen dat de quiz duurt?
+_"Het was al een goede lengte"_
+
+
+Soort vragen voor de website oké?
+_"Ja, zeker!"_
+
+
+Wil je de optie vanuit je dashboard dat je de quiz opnieuw kan doen? 
+_"Ja, is wel handig" _
+
+Het is mogelijk om de resultaten van de quiz op te slaan. Zou je dit na de quiz pagina willen, vóór de resultaten. Of op de resultatenpagina, na de quiz?
+_"Bij de resultaten de knop om het op te slaan (maakt wel een opmerking over dat het hoogstwaarschijnlijk niet veel gebruikt gaat worden)"_
 
 We zullen al deze feedback meenemen en verwerken in ons prototype. 
 </details>
