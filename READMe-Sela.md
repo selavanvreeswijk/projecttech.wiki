@@ -270,6 +270,7 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 
 #### Waarmee heb ik geëxperimenteerd?
 <img width="792" alt="Screenshot 2025-04-03 at 20 40 02" src="https://github.com/user-attachments/assets/bc669d15-697c-4912-9d51-d93893fecd04" />
+
 ![Screenshot 2025-04-02 at 19 59 35 (2)](https://github.com/user-attachments/assets/6526916c-5b9d-49cf-b801-6b4865df3f6e)
 
 - Carrousel oneindige animatie maken. Dit had ik eerst via CSS gedaan, maar qua lay-out klopte dat niet meer, waarna ik het daarna met JS heb gedaan.
@@ -287,6 +288,7 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 
 
 <img width="308" alt="Screenshot 2025-04-03 at 19 49 01" src="https://github.com/user-attachments/assets/09c4267f-9452-413e-9321-14764b2c0a80" />
+<img width="474" alt="Screenshot 2025-04-03 at 20 47 16" src="https://github.com/user-attachments/assets/8a3333bb-f46f-41c7-9a54-2d70c8f368d0" />
 
 - De buttons op alle pagina's heb ik gestijld naar de buttons voor in het stijlblad. Deze heb ik in de algemene css gezet. 
 
@@ -294,7 +296,7 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 <img width="147" alt="Screenshot 2025-04-03 at 19 51 09" src="https://github.com/user-attachments/assets/d7011643-2af3-452c-89a7-635db40d25a2" />
 <img width="559" alt="Screenshot 2025-04-03 at 20 33 19" src="https://github.com/user-attachments/assets/398f8c04-ae2d-426d-90cd-5f26f0c7319a" />
 
-- Vanuit de backend hoorden we dat voor de detailpagina er een loading icoon nodig was, dus heb ik deze gif van een plant gevonden. 
+- Vanuit de backend hoorden we dat voor de detailpagina er een loading icoon nodig was, dus heb ik deze gif van een plant gevonden en geïmplementeerd in de website. 
 
 
 <img width="281" alt="Screenshot 2025-04-03 at 19 52 50" src="https://github.com/user-attachments/assets/40f0c161-2448-4876-945f-6a5b623db785" />
@@ -305,7 +307,6 @@ Deze week heb ik me vooral beziggehouden met de pagina's finaliseren/ stylen die
 
 ![Screenshot 2025-04-02 at 20 00 45 (2)](https://github.com/user-attachments/assets/59f666d3-d105-4d04-b855-2bec6466d624)
 <img width="503" alt="Screenshot 2025-04-03 at 20 42 37" src="https://github.com/user-attachments/assets/3de8a30a-ae47-4794-858b-373588bdc1ab" />
-
 
 - Voor de quiz heb ik een pop-up gemaakt wanneer de gebruiker klikt op het overslaan van de quiz. De gebruiker heeft de optie om de quiz over te slaan als deze er toch geen behoefte aan heeft, en door middel van deze po-up wordt dat aan de gebruiker getoont. Dit heb ik geïmplementeerd voor een optimale gebruikerservaring. 
 
@@ -321,6 +322,13 @@ Ik heb leren werken met een progressiebar. Met de code wordt de voortgang van de
 - Bij de homepagina heb ik een automatische en oneindige carrousel gemaakt. Bij detail kan je er zelf doorheen scrollen voor gemak. Index is meer ter inspiratie en bij details kan je de plant dan écht bekijken. Zo kan de gebruiker op index het meer laten opvallen en bij detail er dieper op ingaan. Hierbij is de carrousel op de homepagina dus een slideshow geworden met een animatie in JS. Na overleg met mijn groepje leek ons dat handiger op de homepagina, zodat je op de detailpagina er wel doorheen kan scrollen. Op de homepagina is die dus puur voor inspiratie. Ik had nog niet gewerkt met een carrousel dus dit was leuk om te onderzoeken. 
 - De carrousel bij de homepagina had eerst een optie om de details van planten te zien: 'see details', maar na overleg met mijn team heb ik die weggelaten. Aangezien de carrousel nu een slideshow is, leek het ons niet nodig daar die optie see details in te behouden. Ik heb wel de mogelijkheid gelaten om op een plant te klikken en dan direct naar de detailpagina te gaan. 
 - Ik heb ervoor gekozen geen forgot password vraag te doen bij het inloggen. 
+
+<img width="522" alt="Screenshot 2025-04-03 at 20 48 20" src="https://github.com/user-attachments/assets/5a5620c0-1e67-4a92-8b86-edaec81b623e" />
+<img width="474" alt="Screenshot 2025-04-03 at 20 47 16" src="https://github.com/user-attachments/assets/fc1750c5-7bc1-4362-b83e-25b74ef2bd2c" />
+<img width="608" alt="Screenshot 2025-04-03 at 20 49 56" src="https://github.com/user-attachments/assets/b708b2e5-8b9c-4a54-bf4f-dac5af63d9c3" />
+
+
+- Styling voor functionaliteiten als de styling voor de formulieren, de buttons of de carrousels heb ik in de algemene css gezet. 
 
 <img width="319" alt="Screenshot 2025-04-03 at 19 56 50" src="https://github.com/user-attachments/assets/b10f5f4e-bc0f-4b54-8d7f-cd08489372c9" />
 
