@@ -199,7 +199,9 @@ Ik ben met de detailpagina aan de slag gegaan, alleen het lukte maar niet de API
    - https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
    - https://stackoverflow.com/questions/63392447/how-to-style-input-type-range. 
 
-![image](https://github.com/user-attachments/assets/27f2c246-ad0a-4d31-bf00-189bbdf9eac9)
+
+![TECH - Frame 1](https://github.com/user-attachments/assets/63c4aeaf-689a-445f-8541-2a3ee2b3068e)
+
 - Voor het dashboard en de quiz hadden we nog geen/ weinig styling dus heb ik daar onderzoek naar gedaan. Ik liep er op vast dat we hiervoor nog niks hadden, dus heb ik een moodboard gemaakt er inspiratie. 
 
 
