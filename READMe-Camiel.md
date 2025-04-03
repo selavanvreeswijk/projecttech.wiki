@@ -1,7 +1,9 @@
 # WIKI Camiel Kors
 
 ## Week 3
+Deze week was voor mij vooral een week voor het begrijpen van alle nieuwe stof, aangezien ik nog nooit iets met backend hat gedaan. Het was vooral na de les nog even goed de stof doornemen op DLO en als je iets niet begreep kon ik het altijd vragen aan mijn teamgenoten! 
 
+Wat ieder teamgenoot wel deze week had gedaan was het maken van 10 jobstories om een beetje een idee te krijgen wat wijn nou eigenlijk verwachten van onze eigen website:
 
 1. **Wanneer** ik op zoek ben naar een kamerplant die weinig onderhoud nodig heeft, **wil ik** kunnen filteren op planten die weinig water en schaduw nodig hebben, **zodat ik** een plant kan kiezen die past bij mijn drukke levensstijl.
 	
