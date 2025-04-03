@@ -193,7 +193,9 @@ Vervolgens heb ik de radio-buttons voor het kiezen van een list-view of grid-vie
 <details>
 <summary>Filtreren en sorteren dropdown</summary>
 
-Vervolgens heb ik een sorteerbutton geïmplementeerd en deze gestyled met CSS. De button is echter nog niet functioneel, omdat ik moet wachten tot de connectie met de API verder is ontwikkeld.
+
+### filtreren en sorteren
+Ik heb een sorteerbutton geïmplementeerd en deze gestyled met CSS. De button is echter nog niet functioneel, omdat ik moet wachten tot de connectie met de API verder is ontwikkeld.
 
 <img width="124" alt="Screenshot 2025-03-24 at 11 29 45" src="https://github.com/user-attachments/assets/e8e34140-3e77-4bd5-ac61-83098820d878" />
 
@@ -204,6 +206,7 @@ Dit is hoe deze pagina's eruit zien:
 <img width="320" alt="Screenshot 2025-03-24 at 12 12 00" src="https://github.com/user-attachments/assets/cf6d063a-b0ba-462c-a013-6c9e408afe08" />
 
 Na het zien van andere mensen hun werk raakte ik geïnspireerd om met iconen te werken voor deze buttons. Dit ben ik gaan implementeren in ons ontwerp. Voor zowel het sorteren als filtreren heb ik een icoon gezocht dat dit simpel, maar duidelijk weergeeft. Dit zijn de iconen, die ik heb gestyled volgens het stijlblad
+
 <img width="102" alt="Screenshot 2025-04-03 at 21 11 53" src="https://github.com/user-attachments/assets/5a689b6b-80a5-43a0-b21e-a9c8e372b774" />
 
 
@@ -216,20 +219,19 @@ Het bijbehorende menu (sorteren of filteren) wordt geopend of gesloten, de knop 
 De volgende code sluit het sorteer- of filtermenu wanneer je buiten de knoppen of opties klikt. Hierdoor blijft de UI netjes en overzichtelijk.
 <img width="658" alt="Screenshot 2025-04-03 at 21 20 10" src="https://github.com/user-attachments/assets/7c2cc193-ba79-4dd0-a5cf-f9476f361f9e" />
 
-
-
-
-
-
 </details>
 
 
+<details>
 
+<summary>Code efficiënter schrijven</summary>
 Na het ontwikkelen van zowel de resultaten- als de favorietenpagina, bleek er veel code-overlap te zijn, aangezien het design vrijwel identiek was. Om dit te vermijden, heb ik veel gebruikgemaakt van herbruikbare classes, zodat ik dezelfde code op beide pagina's kon toepassen zonder duplicatie. De styles en JavaScript had ik in eerste instatie rechtstreeks in het EJS-bestand verwerkt. De styles heb ik geïmplementeerd in onze style.css, daarnaast heb ik een script.js bestand aangemaakt in de statische map om de JavaScript-code voor de front-end uit te voeren. Oorspronkelijk had ik het script toegevoegd aan de server.js, maar dit werkte natuurlijk niet, omdat de server geen DOM-elementen herkent.
 
 Naast het maken van deze pagina's heb ik ook de svg's in de footer aangepast. Deze svg's stonden er in eerste instantie in met het img element. Deze heb ik er met het svg path in verwerkt. Hierdoor heb ik het kunnen stylen in css.
 
 <img width="318" alt="Screenshot 2025-03-24 at 12 21 13" src="https://github.com/user-attachments/assets/8db74c1b-89f4-4d6b-84c9-d5c683791497" />
+
+</details>
 
 
 
